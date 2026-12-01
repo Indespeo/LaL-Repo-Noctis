@@ -1187,22 +1187,42 @@
 	<page>1</page>
 	<notes>If ever your Magic rating changes, you must remove and re-add this quality to ensure your power points are properly calculated.</notes>
 </quality>
-	
+
+<quality>
+    <id>b26d5972-e0d9-4d90-8587-1756082c6de3</id>
+      <name>Always Watching</name>
+      <karma>5</karma>
+      <category>Positive</category>
+	  <canbuywithspellpoints>True</canbuywithspellpoints>
+	  <required>
+		  <allof>
+			<quality>Aware</quality>
+			<quality>Explorer</quality>
+			<quality>Seer</quality>
+		  </allof>
+	  </required>
+	  <doublecareer>False</doublecareer>
+      <source>SR5</source>
+    <page>5</page>
+</quality>
+
 <quality>
     <id>d8b93f2c-eebd-4158-86a6-e73bb5526c58</id>
       <name>Scouring</name>
       <karma>5</karma>
       <category>Positive</category>
+	  <canbuywithspellpoints>True</canbuywithspellpoints>
 	  <required>
-	  <allof>
-		<quality>Null Wizard</quality>
-		<metamagic>Cleansing</metamagic>
-	  </allof>
+		  <allof>
+			<quality>Null Wizard</quality>
+			<metamagic>Cleansing</metamagic>
+		  </allof>
 	  </required>
+	  <doublecareer>False</doublecareer>
       <source>SR5</source>
     <page>5</page>
 </quality>
-	
+
 <quality>
   <id>ac880589-2c21-4045-b190-0e47a9434951</id>
   <name>Aspected Disenchantng Mastery</name>
@@ -1258,7 +1278,47 @@
   <source>SR5</source>
   <page>1</page>
 </quality>
-	
+
+<quality>
+  <id>bbc6879e-b50d-4862-b85c-a86c5b7e8d26</id>
+  <name>Dedicated Alchemist (Disable Spellcasting)</name>
+  <karma>10</karma>
+  <category>Positive</category>
+  <canbuywithspellpoints>True</canbuywithspellpoints>
+  <costdiscount>
+	<required>
+	  <oneof>
+		<quality>Apprentice</quality>
+		<quality>Aspected Magician</quality>
+		<quality>Enchanter</quality>
+	  </oneof>
+	</required>
+	<value>-5</value>
+  </costdiscount>
+  <doublecareer>False</doublecareer>
+  <bonus>
+	<freespells skill="Alchemy" />
+	<newspellkarmacost type="Preparations">-1</newspellkarmacost>
+	<skilldisable>Spellcasting</skilldisable>
+  </bonus>
+  <required>
+	<allof>
+	  <attribute>
+		<name>MAG</name>
+		<total>1</total>
+	  </attribute>
+	</allof>
+	<oneof>
+	  <skill>
+		<name>Alchemy</name>
+		<val>1</val>
+	  </skill>
+	</oneof>
+  </required>
+  <source>SR5</source>
+  <page>1</page>
+</quality>
+
 <quality>
     <id>2533106b-1ec7-4c20-b834-b026a6bb9f9d</id>
       <name>That Little Spark</name>

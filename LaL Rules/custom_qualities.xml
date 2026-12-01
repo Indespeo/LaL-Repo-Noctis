@@ -1189,6 +1189,32 @@
 </quality>
 
 <quality>
+    <id>2d3b65c8-8fbc-4ed7-ba2c-6c86d018e8cb</id>
+      <name>Aspected Counterspelling Mastery</name>
+      <karma>8</karma>
+      <category>Positive</category>
+	  <canbuywithspellpoints>True</canbuywithspellpoints>
+	  <required>
+		  <allof>
+		    <skill>
+              <name>Alchemy</name>
+              <val>1</val>
+            </skill>
+			<quality>Aspected Magician</quality>
+		  </allof>
+	  </required>
+	  <forbidden>
+		  <oneof>
+		    <quality>Adept</quality>
+		    <quality>Mystic Adept</quality>
+		  <oneof>
+	  </forbidden>
+	  <doublecareer>False</doublecareer>
+      <source>SR5</source>
+    <page>5</page>
+</quality>
+
+<quality>
     <id>b26d5972-e0d9-4d90-8587-1756082c6de3</id>
       <name>Always Watching</name>
       <karma>5</karma>

@@ -1200,8 +1200,12 @@
               <name>Counterspelling</name>
               <val>1</val>
             </skill>
-			<quality>Aspected Magician</quality>
 		  </allof>
+		  <oneof>
+			<quality>Aspected Magician</quality>
+			<quality>Null Wizard</quality>
+			<tradition>Pariah</tradition>
+		  </oneof>
 	  </required>
 	  <forbidden>
 		  <oneof>
@@ -1268,6 +1272,29 @@
 </quality>
 
 <quality>
+    <id>70d00d3f-d188-4c8d-ae39-4d8c8cfaa2f1</id>
+      <name>Aspected Artificing Mastery</name>
+      <karma>4</karma>
+      <category>Positive</category>
+	  <canbuywithspellpoints>True</canbuywithspellpoints>
+	  <required>
+		  <allof>
+		    <skill>
+              <name>Artificing</name>
+              <val>1</val>
+            </skill>
+		  </allof>
+		  <oneof>
+			<quality>Aspected Magician</quality>
+			<quality>Enchanter</quality>
+		  </oneof>
+	  </required>
+	  <doublecareer>False</doublecareer>
+      <source>SR5</source>
+    <page>5</page>
+</quality>
+
+<quality>
     <id>e12eb97f-c2d5-4293-9404-4525c4d1d9fa</id>
       <name>Aspected Alchemy Mastery</name>
       <karma>4</karma>
@@ -1279,8 +1306,11 @@
               <name>Alchemy</name>
               <val>1</val>
             </skill>
-			<quality>Aspected Magician</quality>
 		  </allof>
+		  <oneof>
+			<quality>Aspected Magician</quality>
+			<quality>Enchanter</quality>
+		  </oneof>
 	  </required>
 	  <doublecareer>False</doublecareer>
       <source>SR5</source>
@@ -1613,9 +1643,9 @@
       <category>Positive</category>
 		<required>
 			<oneof>
-          <quality>Magician</quality>
-          <quality>Aspected Magician</quality>
-          <quality>Explorer</quality>	  
+	          <quality>Magician</quality>
+	          <quality>Aspected Magician</quality>
+	          <quality>Explorer</quality>	  
 			</oneof>
 		</required>		
       <source>SR5</source>

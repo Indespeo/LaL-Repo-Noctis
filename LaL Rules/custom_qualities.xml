@@ -1237,6 +1237,39 @@
 </quality>
 
 <quality>
+    <id>40cea2a1-409e-42f5-9a97-3165f34c0150</id>
+      <name>Mastery of the Astral Form</name>
+      <karma>10</karma>
+      <category>Positive</category>
+	  <canbuywithspellpoints>True</canbuywithspellpoints>
+	  <required>
+		  <allof>
+			<quality>Explorer</quality>
+		  </allof>
+	  </required>
+	  <doublecareer>False</doublecareer>
+      <source>SR5</source>
+    <page>5</page>
+</quality>
+
+<quality>
+    <id>2c5b12f9-22a8-4386-aa28-bcb25aca47d7</id>
+      <name>Unraveling</name>
+      <karma>5</karma>
+      <category>Positive</category>
+	  <canbuywithspellpoints>True</canbuywithspellpoints>
+	  <required>
+		  <allof>
+			<quality>Null Wizard</quality>
+			<metamagic>Cleansing</metamagic>
+		  </allof>
+	  </required>
+	  <doublecareer>False</doublecareer>
+      <source>SR5</source>
+    <page>5</page>
+</quality>
+
+<quality>
     <id>d8b93f2c-eebd-4158-86a6-e73bb5526c58</id>
       <name>Scouring</name>
       <karma>5</karma>

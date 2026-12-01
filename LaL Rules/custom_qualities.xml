@@ -1224,6 +1224,44 @@
 </quality>
 
 <quality>
+    <id>358cbf45-41e9-4c05-9d18-9c16edda3241</id>
+      <name>Two World Fighter</name>
+      <karma>8</karma>
+      <category>Positive</category>
+	  <canbuywithspellpoints>True</canbuywithspellpoints>
+	  <required>
+		  <allof>
+			<quality>Aware</quality>
+			<quality>Explorer</quality>
+			<quality>Seer</quality>
+		  </allof>
+	  </required>
+	  <doublecareer>False</doublecareer>
+      <source>SR5</source>
+    <page>5</page>
+</quality>
+
+<quality>
+    <id>e12eb97f-c2d5-4293-9404-4525c4d1d9fa</id>
+      <name>Aspected Alchemy Mastery</name>
+      <karma>4</karma>
+      <category>Positive</category>
+	  <canbuywithspellpoints>True</canbuywithspellpoints>
+	  <required>
+		  <allof>
+		    <skill>
+              <name>Alchemy</name>
+              <val>1</val>
+            </skill>
+			<quality>Aspected Magician</quality>
+		  </allof>
+	  </required>
+	  <doublecareer>False</doublecareer>
+      <source>SR5</source>
+    <page>5</page>
+</quality>
+
+<quality>
   <id>ac880589-2c21-4045-b190-0e47a9434951</id>
   <name>Aspected Disenchantng Mastery</name>
   <karma>4</karma>
@@ -1231,11 +1269,17 @@
   <doublecareer>False</doublecareer>
   <canbuywithspellpoints>True</canbuywithspellpoints>
   <required>
-        <oneof>
+	<oneof>
 		<quality>Aspected Magician</quality>
 		<quality>Null Wizard</quality>
-	  </oneof>
-	</required>
+	</oneof>
+	<allof>
+		<skill>
+			<name>Alchemy</name>
+			<val>1</val>
+		</skill>
+	</allof>
+  </required>
   <source>SR5</source>
   <page>1</page>
 </quality>

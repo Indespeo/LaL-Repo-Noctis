@@ -1228,6 +1228,8 @@
   <name>Aspected Disenchantng Mastery</name>
   <karma>4</karma>
   <category>Positive</category>
+  <doublecareer>False</doublecareer>
+  <canbuywithspellpoints>True</canbuywithspellpoints>
   <required>
         <oneof>
 		<quality>Aspected Magician</quality>

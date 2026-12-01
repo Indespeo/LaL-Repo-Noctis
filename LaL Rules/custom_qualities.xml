@@ -1197,7 +1197,7 @@
 	  <required>
 		  <allof>
 		    <skill>
-              <name>Alchemy</name>
+              <name>Counterspelling</name>
               <val>1</val>
             </skill>
 			<quality>Aspected Magician</quality>
@@ -1289,7 +1289,7 @@
 
 <quality>
   <id>ac880589-2c21-4045-b190-0e47a9434951</id>
-  <name>Aspected Disenchantng Mastery</name>
+  <name>Aspected Disenchanting Mastery</name>
   <karma>4</karma>
   <category>Positive</category>
   <doublecareer>False</doublecareer>
@@ -1301,7 +1301,7 @@
 	</oneof>
 	<allof>
 		<skill>
-			<name>Alchemy</name>
+			<name>Disenchanting</name>
 			<val>1</val>
 		</skill>
 	</allof>

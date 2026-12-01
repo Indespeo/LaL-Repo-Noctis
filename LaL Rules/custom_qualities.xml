@@ -1211,7 +1211,7 @@
 		  <oneof>
 		    <quality>Adept</quality>
 		    <quality>Mystic Adept</quality>
-		  <oneof>
+		  </oneof>
 	  </forbidden>
 	  <doublecareer>False</doublecareer>
       <source>SR5</source>

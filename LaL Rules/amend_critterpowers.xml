@@ -2,7 +2,6 @@
 
 <!--This file is part of Chummer5a.Chummer5a is free software: you can redistribute it and/or modifyit under the terms of the GNU General Public License as published bythe Free Software Foundation, either version 3 of the License, or(at your option) any later version.Chummer5a is distributed in the hope that it will be useful,but WITHOUT ANY WARRANTY; without even the implied warranty ofMERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See theGNU General Public License for more details.You should have received a copy of the GNU General Public Licensealong with Chummer5a. If not, see <http://www.gnu.org/licenses/>.You can obtain the full source code for Chummer5a athttps://github.com/chummer5a/chummer5a -->
 
-
 <!-- Removes powers available to Drakes. -->
 
 <chummer>
@@ -38,7 +37,13 @@
       <category amendoperation="remove">Drake</category>
       <category amendoperation="append">Naga</category>
     </power>
-  <!-- Allow new Infected types to select advanced powers -->
+<!-- Changes Transcend Form's Cost to 15 Karma. -->
+    <power>
+      <id>5a08fa16-afcb-4fc9-b772-12a8f3dc96a8</id>
+      <name>Transcend Form</name>
+        <karma amendoperation="replace">15</karma>
+    </power>
+<!-- Allow new Infected types to select advanced powers -->
     <power>
       <id>c3e2ee0c-7c4d-479f-997d-7079cb4dee7a</id>
       <name>Desire Reflection</name>
@@ -59,5 +64,3 @@
     </power>
   </powers>
 </chummer>
-
-<!-- Changes Transcend Form's Cost to 15 Karma. -->

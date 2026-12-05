@@ -127,7 +127,22 @@
       <avail>8</avail>
       <cost>5000</cost>
     </gear>		
-	
+
+	<!-- Software -->
+
+    <gear>
+      <id>b6c9f531-59ca-4d9e-8bd5-4759a1939998</id>
+      <name>Accessibility Software</name>
+      <category>Software</category>
+      <rating>0</rating>
+      <source>DT</source>
+      <page>61</page>
+      <avail>0</avail>
+      <cost>200</cost>
+      <addoncategory>Custom</addoncategory>
+      <hide />
+    </gear>
+
 	<!-- Commlink Accessories -->
 	
     <gear>

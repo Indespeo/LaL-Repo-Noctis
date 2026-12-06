@@ -20,6 +20,31 @@
 <chummer>
 	<cyberwares>
 
+	<cyberware>
+		<id>4eeaaadc-61f6-475f-a33d-95395593ecc4</id>
+		<name>Implanted RCC</name>
+		<limit>False</limit>
+		<category>Headware</category>
+		<ess>0.6</ess>
+		<capacity>[5]</capacity>
+		<avail>8R</avail>
+		<cost>8000 + RCC</cost>
+		<source>SR5</source>
+		<page>5</page>
+	</cyberware>
+
+	<cyberware>
+		<id>cd025a86-4ccf-4dae-ab92-a157c83812c1</id>
+		<name>Gastric Pulverizer</name>
+		<limit>False</limit>
+		<category>Bodyware</category>
+		<ess>0.2</ess>
+		<avail>8R</avail>
+		<cost>2000</cost>
+		<source>SR5</source>
+		<page>5</page>
+	</cyberware>
+
 		<cyberware>
 		  <id>29679a2b-c231-4d07-a279-e14c1f5f79ba</id>
 		  <name>Offline Marksman Suite</name>

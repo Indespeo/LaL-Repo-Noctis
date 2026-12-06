@@ -1,7 +1,1303 @@
 <chummer>
-<!--End of the World Almanac-->
-<!-- Mundane Mastery --> 
 <qualities>
+<!--EOTWA 2 Assorted Positive-->
+<quality>
+	<id>9b45ce0b-ac86-4294-89db-0c09dc5bc778</id>
+	<name>Muscles</name>
+	<karma>6</karma>
+	<category>Positive</category>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>c6bba4a6-d0e8-4f30-8070-f8fe69dbcca5</id>
+	<name>Voice of Experience</name>
+	<karma>5</karma>
+	<category>Positive</category>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>d6b13981-fbc0-4cfe-a1d1-81434d73e5c7</id>
+	<name>I Shot First </name>
+	<karma>10</karma>
+	<category>Positive</category>
+	<doublecareer>False</doublecareer>
+	<forbidden>
+		<oneof>
+			<magenabled/>
+			<resenabled/>
+			<depenabled/>
+		</oneof>
+	</forbidden>
+	<required>
+		<allof>
+			<quality>Pistol Parry</quality>
+			<skill>
+				<name>Pistols</name>
+				<val>10</val>
+			</skill>
+		</allof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>aa6d240d-43c3-402e-bff4-8fc00981a9c2</id>
+	<name>This Might Come as a Shocker </name>
+	<karma>10</karma>
+	<category>Positive</category>
+	<doublecareer>False</doublecareer>
+	<forbidden>
+		<oneof>
+			<magenabled/>
+			<resenabled/>
+			<depenabled/>
+		</oneof>
+	</forbidden>
+	<required>
+		<allof>
+			<quality>Sharpshooter</quality>
+		</allof>
+		<oneof>
+			<skill>
+				<name>Pistols</name>
+				<val>8</val>
+				<spec>Tasers</spec>
+			</skill>
+		</oneof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>ec239c8e-cb9f-49bd-8271-f0f42764b715</id>
+	<name>Skeet Shooting</name>
+	<karma>10</karma>
+	<category>Positive</category>
+	<doublecareer>False</doublecareer>
+	<forbidden>
+		<oneof>
+			<magenabled/>
+			<resenabled/>
+			<depenabled/>
+		</oneof>
+	</forbidden>
+	<required>
+		<oneof>
+			<skill>
+				<name>Longarms</name>
+				<val>7</val>
+				<spec>Shotguns</spec>
+			</skill>
+		</oneof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>85f0ce8a-ba8c-4b66-b54c-49729c66098c</id>
+	<name>Big Game Hunter</name>
+	<karma>10</karma>
+	<category>Positive</category>
+	<doublecareer>False</doublecareer>
+	<forbidden>
+		<oneof>
+			<magenabled/>
+			<resenabled/>
+			<depenabled/>
+		</oneof>
+	</forbidden>
+	<required>
+		<allof>
+			<skill>
+			<name>Longarms</name>
+			<val>6</val>
+			<spec>Sporting Rifles</spec>
+			</skill>
+		</allof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>f87a39ec-f45a-4861-998a-28996f8f9b5d</id>
+	<name>The Most Dangerous Game</name>
+	<karma>10</karma>
+	<category>Positive</category>
+	<doublecareer>False</doublecareer>
+	<forbidden>
+		<oneof>
+			<magenabled/>
+			<resenabled/>
+			<depenabled/>
+		</oneof>
+	</forbidden>
+	<required>
+		<allof>
+			<quality>Supernatural Pursuer</quality>
+			<skill>
+				<name>Longarms</name>
+				<val>12</val>
+			</skill>
+		</allof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>00aa6499-a1cd-40ca-abd4-3739eec01a9e</id>
+	<name>Dual-Stream Fire</name>
+	<karma>10</karma>
+	<category>Positive</category>
+	<doublecareer>False</doublecareer>
+	<forbidden>
+		<oneof>
+			<magenabled/>
+			<resenabled/>
+			<depenabled/>
+		</oneof>
+	</forbidden>
+	<required>
+		<oneof>
+			<skill>
+				<name>Automatics</name>
+				<val>8</val>
+				<spec>Submachine Guns</spec>
+			</skill>
+			<skill>
+				<name>Automatics</name>
+				<val>8</val>
+				<spec>Machine Pistols</spec>
+			</skill>
+		</oneof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>956d71f2-c52c-4acb-bc44-3bbc753dd2e1</id>
+	<name>Fakeout</name>
+	<karma>10</karma>
+	<category>Positive</category>
+	<doublecareer>False</doublecareer>
+	<forbidden>
+		<oneof>
+			<magenabled/>
+			<resenabled/>
+			<depenabled/>
+		</oneof>
+	</forbidden>
+	<required>
+		<oneof>
+			<skill>
+				<name>Automatics</name>
+				<val>8</val>
+				<spec>Assault Rifles</spec>
+			</skill>
+			<skill>
+				<name>Automatics</name>
+				<val>8</val>
+				<spec>Carbines</spec>
+			</skill>
+			<skill>
+				<name>Con</name>
+				<val>4</val>
+			</skill>
+		</oneof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>b809d925-49b9-46fb-9680-1089fb3bd637</id>
+	<name>Overcharge</name>
+	<karma>15</karma>
+	<category>Positive</category>
+	<doublecareer>False</doublecareer>
+	<forbidden>
+		<oneof>
+			<magenabled/>
+			<resenabled/>
+			<depenabled/>
+		</oneof>
+	</forbidden>
+	<required>
+		<allof>
+			<skill>
+				<name>Heavy Weapons</name>
+				<val>8</val>
+			<spec>Energy Weapons</spec>
+			</skill>
+			<skill>
+				<name>Heavy Weapons</name>
+				<val>8</val>
+			<spec>Lasers</spec>
+			</skill>
+		</allof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>11dca903-afd5-49e9-ba26-a1eeceda6bab</id>
+	<name>Overcharge</name>
+	<karma>15</karma>
+	<category>Positive</category>
+	<doublecareer>False</doublecareer>
+	<forbidden>
+		<oneof>
+			<magenabled/>
+			<resenabled/>
+			<depenabled/>
+		</oneof>
+	</forbidden>
+	<required>
+		<allof>
+			<skill>
+				<name>Heavy Weapons</name>
+				<val>8</val>
+			</skill>
+		</allof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>b82ddcde-1083-4085-8fd6-e3610f87a0ef</id>
+	<name>More Dakka </name>
+	<karma>10</karma>
+	<category>Positive</category>
+	<doublecareer>False</doublecareer>
+	<forbidden>
+		<oneof>
+			<magenabled/>
+			<resenabled/>
+			<depenabled/>
+		</oneof>
+	</forbidden>
+	<required>
+		<oneof>
+			<skill>
+				<name>Heavy Weapons</name>
+				<val>8</val>
+				<spec>Miniguns</spec>
+			</skill>
+			<skill>
+				<name>Heavy Weapons</name>
+				<val>8</val>
+				<spec>Machineguns</spec>
+			</skill>
+		</oneof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>362040b1-f47e-493a-b2b2-c2a64ee59cdb</id>
+	<name>Heavy Penetration</name>
+	<karma>10</karma>
+	<category>Positive</category>
+	<doublecareer>False</doublecareer>
+	<forbidden>
+		<oneof>
+			<magenabled/>
+			<resenabled/>
+			<depenabled/>
+		</oneof>
+	</forbidden>
+	<required>
+		<allof>
+			<skill>
+				<name>Heavy Weapons</name>
+				<val>8</val>
+				<spec>Assault Cannons</spec>
+			</skill>
+		</allof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>ca6cbff8-6f50-47a5-9b61-93eddf52c165</id>
+	<name>Road Pirate</name>
+	<karma>5</karma>
+	<category>Positive</category>
+	<doublecareer>True</doublecareer>
+	<limit>2</limit>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>ecc065c9-573d-4800-b8cb-d047d24b3f8a</id>
+	<name>Power Leak</name>
+	<karma>4</karma>
+	<category>Positive</category>
+	<doublecareer>True</doublecareer>
+	<required>
+		<oneof>
+			<resenabled/>
+		</oneof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>dcc3212a-bf08-42d8-ab08-d63f1281fe60</id>
+	<name>Rapid Tuning</name>
+	<karma>10</karma>
+	<category>Positive</category>
+	<doublecareer>False</doublecareer>
+	<forbidden>
+		<oneof>
+			<magenabled/>
+			<resenabled/>
+			<depenabled/>
+		</oneof>
+	</forbidden>
+	<required>
+		<allof>
+			<skill>
+				<name>Armorer</name>
+				<val>4</val>
+			</skill>
+			<quality>The Perfected Arsenal</quality>
+		</allof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>ee286266-669e-4c13-bb57-3543f61ec678</id>
+	<name>Toy Master</name>
+	<karma>10</karma>
+	<category>Positive</category>
+	<doublecareer>False</doublecareer>
+	<forbidden>
+		<oneof>
+			<magenabled/>
+			<resenabled/>
+			<depenabled/>
+		</oneof>
+	</forbidden>
+	<required>
+		<allof>
+			<skill>
+				<name>Armorer</name>
+				<val>8</val>
+			</skill>
+			<quality>The Perfected Arsenal</quality>
+		</allof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+
+<quality>
+	<id>58113868-5bcb-4630-87c8-994ad6cc66f4</id>
+	<name>BFB</name>
+	<karma>5</karma>
+	<category>Positive</category>
+	<doublecareer>False</doublecareer>
+	<forbidden>
+		<oneof>
+			<magenabled/>
+			<resenabled/>
+			<depenabled/>
+		</oneof>
+	</forbidden>
+	<required>
+		<allof>
+			<skill>
+				<name>Armorer</name>
+				<val>6</val>
+			</skill>
+			<skill>
+				<name>Demolitions</name>
+				<val>6</val>
+			</skill>
+			<quality>The Perfected Arsenal</quality>
+		</allof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>42e32e59-6cc0-456f-8894-4a1b07419b8e	</id>
+	<name>Of Course I can Fly it, I designed it</name>
+	<karma>10</karma>
+	<category>Positive</category>
+	<doublecareer>False</doublecareer>
+	<limit>5</limit>
+	<forbidden>
+		<oneof>
+			<magenabled/>
+			<resenabled/>
+			<depenabled/>
+		</oneof>
+	</forbidden>
+	<required>
+		<allof>
+			<quality>Handyman</quality>
+		</allof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>ad8e15c4-952a-4f20-bb6b-edafd3a758a4</id>
+	<name>Hey, Shoot that Guy</name>
+	<karma>10</karma>
+	<category>Positive</category>
+	<doublecareer>False</doublecareer>
+	<forbidden>
+		<oneof>
+			<magenabled/>
+			<resenabled/>
+			<depenabled/>
+		</oneof>
+	</forbidden>
+	<required>
+		<allof>
+			<skill>
+				<name>Gunnery 8</name>
+				<val>8</val>
+			</skill>
+		</allof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>6602af99-6693-418d-a112-41ef7f3cbded</id>
+	<name>Energy Nova </name>
+	<karma>10</karma>
+	<category>Positive</category>
+	<doublecareer>False</doublecareer>
+	<forbidden>
+		<oneof>
+			<magenabled/>
+			<resenabled/>
+			<depenabled/>
+		</oneof>
+	</forbidden>
+	<required>
+		<allof>
+			<skill>
+				<name>Gunnery</name>
+				<val>10</val>
+				<spec>Energy Weapons</spec>
+			</skill>
+		</allof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>b9e0cb08-7a65-4bc3-b3fc-4192aa05310b</id>
+	<name>Strikeout</name>
+	<karma>10</karma>
+	<category>Positive</category>
+	<doublecareer>False</doublecareer>
+	<forbidden>
+		<oneof>
+			<magenabled/>
+			<resenabled/>
+			<depenabled/>
+		</oneof>
+	</forbidden>
+	<required>
+		<allof>
+			<skill>
+				<name>Throwing Weapons</name>
+				<val>6</val>
+				<spec>Improvised</spec>
+			</skill>
+		</allof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>0c0f8152-04eb-4db7-857c-f0139a4f027b</id>
+	<name>Light Touch</name>
+	<karma>10</karma>
+	<category>Positive</category>
+	<doublecareer>False</doublecareer>
+	<forbidden>
+		<oneof>
+			<magenabled/>
+			<resenabled/>
+			<depenabled/>
+		</oneof>
+	</forbidden>
+	<required>
+		<allof>
+			<skill>
+				<name>Throwing Weapons</name>
+				<val>8</val>
+			</skill>
+		</allof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>a7536b36-9b73-46b6-b772-085fb6ee6880</id>
+	<name>Bonecrushing Throw</name>
+	<karma>10</karma>
+	<category>Positive</category>
+	<doublecareer>False</doublecareer>
+	<forbidden>
+		<oneof>
+			<magenabled/>
+			<resenabled/>
+			<depenabled/>
+		</oneof>
+	</forbidden>
+	<required>
+		<allof>
+			<skill>
+				<name>Throwing Weapons</name>
+				<val>8</val>
+			</skill>
+		</allof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+
+<quality>
+	<id>aaf45673-cdf4-47bf-866c-1cc18a9efd87</id>
+	<name>Steel Crusher</name>
+	<karma>10</karma>
+	<category>Positive</category>
+	<doublecareer>False</doublecareer>
+	<forbidden>
+		<oneof>
+			<magenabled/>
+			<resenabled/>
+			<depenabled/>
+		</oneof>
+	</forbidden>
+	<required>
+		<oneof>
+			<skill>
+				<name>Clubs</name>
+				<val>10</val>
+				<spec>Hammers</spec>
+			</skill>
+			<skill>
+				<name>Clubs</name>
+				<val>10</val>
+				<spec>Maces</spec>
+			</skill>
+		</oneof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>21208d19-10b7-4e57-8eb5-39b455bf5ef5</id>
+	<name>While You Were Out Partying</name>
+	<karma>10</karma>
+	<category>Positive</category>
+	<doublecareer>False</doublecareer>
+	<forbidden>
+		<oneof>
+			<magenabled/>
+			<resenabled/>
+			<depenabled/>
+		</oneof>
+	</forbidden>
+	<required>
+		<allof>
+			<skill>
+				<name>Blades</name>
+				<val>10</val>
+				<spec>Swords</spec>
+			</skill>
+		</allof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>6cf717dd-0160-41bf-8b44-76c786b3f587</id>
+	<name>Phalanx</name>
+	<karma>10</karma>
+	<category>Positive</category>
+	<doublecareer>False</doublecareer>
+	<forbidden>
+		<oneof>
+			<magenabled/>
+			<resenabled/>
+			<depenabled/>
+		</oneof>
+	</forbidden>
+	<required>
+		<allof>
+			<skill>
+				<name>Blades</name>
+				<val>8</val>
+				<spec>Spears</spec>
+			</skill>
+		</allof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>b511ebb5-9d82-473a-a720-d625f21398fd</id>
+	<name>The Old One-Two</name>
+	<karma>10</karma>
+	<category>Positive</category>
+	<doublecareer>False</doublecareer>
+	<forbidden>
+		<oneof>
+			<magenabled/>
+			<resenabled/>
+			<depenabled/>
+		</oneof>
+	</forbidden>
+	<required>
+		<oneof>
+			<skill>
+				<name>Unarmed Combat</name>
+				<val>8</val>
+				<spec>Boxing</spec>
+			</skill>
+			<skill>
+				<name>Unarmed Combat</name>
+				<val>8</val>
+				<spec>Drunken Boxing</spec>
+			</skill>
+		</oneof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>b1291e66-b156-428c-bc24-562c2caff026</id>
+	<name>Saturday Night Slammer</name>
+	<karma>10</karma>
+	<category>Positive</category>
+	<doublecareer>False</doublecareer>
+	<forbidden>
+		<oneof>
+			<magenabled/>
+			<resenabled/>
+			<depenabled/>
+		</oneof>
+	</forbidden>
+	<required>
+		<allof>
+			<skill>
+				<name>Unarmed Combat</name>
+				<val>8</val>
+				<spec>Wrestling</spec>
+			</skill>
+		</allof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>6427bbee-b985-49f7-9721-0d45d23a124d</id>
+	<name>Mandinga</name>
+	<karma>10</karma>
+	<category>Positive</category>
+	<doublecareer>False</doublecareer>
+	<forbidden>
+		<oneof>
+			<magenabled/>
+			<resenabled/>
+			<depenabled/>
+		</oneof>
+	</forbidden>
+	<required>
+		<allof>
+			<skill>
+				<name>Unarmed Combat</name>
+				<val>8</val>
+				<spec>Capoeira</spec>
+			</skill>
+		</allof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>76f82541-ce5c-4328-95d9-0e15c6aba796</id>
+	<name>Vines</name>
+	<karma>2</karma>
+	<category>Positive</category>
+	<metagenic>True</metagenic> 
+	<required>
+		<oneof>
+			<quality>Changeling (Class I SURGE)</quality>
+			<quality>Changeling (Class II SURGE)</quality>
+			<quality>Changeling (Class III SURGE)</quality>
+		</oneof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>feac475f-ebf8-4a6c-bdfb-825199c499d9</id>
+	<name>Magical Amplifier</name>
+	<karma>5</karma>
+	<doublecareer>False</doublecareer>
+	<forbidden>
+		<oneof>
+			<magenabled/>
+			<resenabled/>
+			<depenabled/>
+		</oneof>
+	</forbidden>
+	<category>Positive</category>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>86468e68-053a-4229-aef7-9746aeb64897</id>
+	<name>Leafy Mane</name>
+	<karma>1</karma>
+	<category>Positive</category>
+	<metagenic>True</metagenic> 
+	<required>
+		<oneof>
+			<quality>Changeling (Class I SURGE)</quality>
+			<quality>Changeling (Class II SURGE)</quality>
+			<quality>Changeling (Class III SURGE)</quality>
+		</oneof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>a035dfbb-144b-4be3-9f1a-d494fa53191f</id>
+	<name>Mycelium Connection</name>
+	<karma>1</karma>
+	<category>Positive</category>
+	<metagenic>True</metagenic> 
+	<required>
+		<oneof>
+			<quality>Changeling (Class I SURGE)</quality>
+			<quality>Changeling (Class II SURGE)</quality>
+			<quality>Changeling (Class III SURGE)</quality>
+		</oneof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>c6762c8e-52ea-45c6-bd22-d1663e1a8f5d</id>
+	<name>Dimming the Lantern</name>
+	<karma>15</karma>
+	<category>Positive</category>
+	<doublecareer>False</doublecareer>
+	<forbidden>
+		<oneof>
+			<magenabled/>
+			<resenabled/>
+			<depenabled/>
+		</oneof>
+	</forbidden>
+	<required>
+		<allof>
+			<skill>
+				<name>Sneaking</name>
+				<val>8</val>
+			</skill>
+		</allof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>281dc6bf-5384-4ac8-84f5-2e8cf7ebdb85</id>
+	<name>Point and Click</name>
+	<karma>8</karma>
+	<category>Positive</category>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>23c79f70-ac1f-42c5-9e1d-94f72ae58a33</id>
+	<name>Strong Voice</name>
+	<karma>8</karma>
+	<category>Positive</category>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>5a6eaca3-4c12-413c-8367-4951c6b6fe86</id>
+	<name>Musical Focus</name>
+	<karma>2</karma>
+	<category>Positive</category>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>f7af1720-844e-45d0-a1e3-7e2ca6a606b8</id>
+	<name>Delicious Fruits</name>
+	<karma>8</karma>
+	<category>Positive</category>
+	<metagenic>True</metagenic> 
+	<forbidden>
+		<oneof>
+			<magenabled/>
+			<resenabled/>
+			<depenabled/>
+		</oneof>
+	</forbidden>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>89f06779-1197-409c-ba82-1ca63637093a</id>
+	<name>Delicious Fruits</name>
+	<karma>12</karma>
+	<category>Positive</category>
+	<metagenic>True</metagenic> 
+	<required>
+		<oneof>
+			<magenabled/>
+			<resenabled/>
+		</oneof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+<id>56762bc1-760c-475a-bf32-c08d3bce8fa7</id>
+	<name>Every 3rd Bullet</name>
+	<karma>10</karma>
+	<category>Positive</category>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>6e2a55e1-fde4-45cd-b7e8-fc87263241a1</id>
+	<name>Bulging Biceps</name>
+	<karma>15</karma>
+	<category>Positive</category>
+	<doublecareer>False</doublecareer>
+	<forbidden>
+		<oneof>
+			<magenabled/>
+			<resenabled/>
+			<depenabled/>
+		</oneof>
+	</forbidden>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>5701474b-6f66-47b0-8e55-f87fd94028a7</id>
+	<name>Atmospheric Tunnelling</name>
+	<karma>10</karma>
+	<category>Positive</category>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>d804dd96-b2ec-45fd-b5aa-0c78d87ace82</id>
+	<name>Atmospheric Tunnelling</name>
+	<karma>15</karma>
+	<category>Positive</category>
+	<required>
+		<allof>
+			<skill>
+				<name>Animal Handling</name>
+				<val>6</val>
+			</skill>
+		</allof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<id>096e273a-d2b8-4d66-be0b-d69f87aa243d</id>
+	<name>Crystal Heart</name>
+	<karma>10</karma>
+	<category>Positive</category>
+	<contributetolimit>False</contributetolimit>
+	<doublecareer>False</doublecareer>
+	<limit>False</limit>
+	<bonus>
+		<conditionmonitor>
+		<physical>-1</physical>
+		<stun>-1</stun>
+		</conditionmonitor>
+		<essencepenaltyt100>-100</essencepenaltyt100>
+		<essencepenaltymagonlyt100>100</essencepenaltymagonlyt100>
+		<fatigueresist>2</fatigueresist>
+		<armor>1</armor>
+		<specificattribute>
+			<name>BOD</name>
+			<val>1</val>
+		</specificattribute>
+	</bonus>
+	<required>
+		<allof>
+			<attribute>
+				<name>MAG</name>
+				<total>1</total>
+			</attribute>
+		</allof>
+	</required>
+	<source>SR5</source>
+<page>5</page>
+
+<quality>
+	<id>6a64e57b-5a17-4e06-9c97-70605e23d9a2</id>
+	<name>Crystalline Will</name>
+	<karma>10</karma>
+	<category>Positive</category>
+	<required>
+		<oneof>
+			<quality>Crystal Heart</quality>
+		</oneof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>51620c67-9447-4961-b5cb-05fd56f27683</id>
+	<name>Crystalline Integration</name>
+	<karma>5</karma>
+	<category>Positive</category>
+	<required>
+		<allof>
+			<attribute>
+				<name>MAG</name>
+				<total>1</total>
+			</attribute>
+		</allof>
+	</required>
+	<notes>Specific bonuses should be added as Improvements manually.</notes>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>bde59f08-ec81-4187-a282-0dd33f2d3446</id>
+	<name>Crystalline Lattice</name>
+	<karma>5</karma>
+	<limit>4</limit>
+	<category>Positive</category>
+	<required>
+		<allof>
+			<attribute>
+				<name>MAG</name>
+				<total>1</total>
+			</attribute>
+			<quality>Crystalline Integration</quality>
+		</allof>
+	</required>
+	<bonus>
+		<armor>1</armor>
+	</bonus>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>b556777e-f9ab-45b9-ae25-cb834bf146b4</id>
+	<name>Sharp Tongue</name>
+	<karma>4</karma>
+	<category>Positive</category>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>39d9d98e-a26c-4889-8189-142931f6b778</id>
+	<name>Efficient AR Overlay</name>
+	<karma>10</karma>
+	<category>Positive</category>
+	<doublecareer>False</doublecareer>
+	<forbidden>
+		<oneof>
+			<magenabled/>
+			<resenabled/>
+			<depenabled/>
+		</oneof>
+	</forbidden>
+	<required>
+		<oneof>
+			<quality>I C U</quality>
+		</oneof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>7f6c284e-0c41-484c-976f-4af31aa141e3</id>
+	<name>Human Privilege</name>
+	<karma>2</karma>
+	<category>Positive</category>
+	<required>
+		<oneof>
+			<metatype>Human</metatype>
+			<quality>Human Looking</quality>
+		</oneof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>16babb5c-77b3-4e2c-b8d5-c53980f547fd</id>
+	<name>Smasher</name>
+	<karma>13</karma>
+	<category>Positive</category>
+	<required>
+		<oneof>
+			<attribute>
+				<name>STR</name>
+				<total>11</total>
+			</attribute>
+		</oneof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>24be2b25-8330-4797-b701-5048444021d0</id>
+	<name>Crashing the Temple Gates</name>
+	<karma>15</karma>
+	<category>Positive</category>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>7b5ef559-aa90-43bd-9647-6c1e0a4c31ef</id>
+	<name>I Know A Lotta Guys</name>
+	<karma>10</karma>
+	<category>Positive</category>
+	<required>
+		<oneof>
+			<attribute>
+				<name>CHA</name>
+				<total>4</total>
+			</attribute>
+		</oneof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>67f1ead8-e187-4ddc-8541-63d6337e2245</id>
+	<name>Body of Quicksilver</name>
+	<karma>5</karma>
+	<category>Positive</category>
+	<required>
+	<allof>
+		<critterpower>Shift (Metahuman Form)</critterpower>
+	</allof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>56332d01-6b03-40a0-99c5-aef0092dc55e</id>
+	<name>The Metahuman Advantage</name>
+	<karma>5</karma>
+	<category>Positive</category>
+	<required>
+		<allof>
+			<critterpower>Shift (Metahuman Form)</critterpower>
+		</allof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>17c7e79b-de37-4548-9f30-a443f8ed6109</id>
+	<name>Echoes of the Astral Beast</name>
+	<karma>5</karma>
+	<doublecareer>False</doublecareer>
+	<category>Positive</category>
+	<required>
+		<allof>
+			<critterpower>Shift (Metahuman Form)</critterpower>
+			<skill>
+				<name>Assensing</name>
+				<val>4</val>
+			</skill>
+		</allof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>6ff75433-8814-4c10-9944-6601eaf8094e</id>
+	<name>Eyes of Vernya</name>
+	<doublecareer>False</doublecareer>
+	<karma>15</karma>
+	<category>Positive</category>
+	<required>
+		<allof>
+			<critterpower>Shift (Metahuman Form)</critterpower>
+		</allof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>80664e2f-5ac4-47b5-b8cb-a450b46d3a7e</id>
+	<name>Primordial Lizard Brain</name>
+	<karma>3</karma>
+	<category>Positive</category>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>4cf6a4b9-7387-4683-b301-f943ca138eb6</id>
+	<name>Counting Coup</name>
+	<karma>3</karma>
+	<category>Positive</category>
+	<forbidden>
+		<oneof>
+			<quality>Pacifist</quality>
+		</oneof>
+	</forbidden>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>cc42dc7e-e661-46ad-a73e-a5e5c725c48c</id>
+	<name>Tunnel Ghost</name>
+	<karma>10</karma>
+	<category>Positive</category>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>de61a2bf-f37a-41dd-9a64-b3c45a4a48a2</id>
+	<name>Highway Raider</name>
+	<karma>10</karma>
+	<category>Positive</category>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>de967e63-a1c6-45bc-8396-b0ca46e39e32</id>
+	<name>Nomad</name>
+	<karma>10</karma>
+	<category>Positive</category>
+	<required>
+		<allof>
+			<quality>Tunnel Ghost</quality>
+			<quality>Highway Raider</quality>
+		</allof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>71c31d95-a7ea-445e-8d64-5541c1d87bdf</id>
+	<name>Expanded Master of Taijiquan</name>
+	<doublecareer>False</doublecareer>
+	<karma>15</karma>
+	<category>Positive</category>
+	<required>
+		<allof>
+		<attribute>
+			<name>MAG</name>
+			<total>1</total>
+		</attribute>
+		<metamagic>Master of Taijiquan</metamagic>
+		</allof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>22301c7c-75d5-4431-9811-5fd0bd824698</id>
+	<name>Qi Suppression</name>
+	<karma>8</karma>
+	<category>Positive</category>
+	<doublecareer>False</doublecareer>
+	<required>
+		<allof>
+			<attribute>
+				<name>MAG</name>
+				<total>1</total>
+			</attribute>
+			<skill>
+				<name>Arcana</name>
+				<val>4</val>
+			</skill>
+		</allof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<!--End of the World Almanac-->
+<!-- Mundane Mastery -->
 <quality>
     <id>63257aff-e7fa-448f-833f-4c370d124ac4</id>
       <name>Chemical Attunement</name>
@@ -1847,6 +3143,32 @@
 	<!-- Additional Positive SURGE Qualities -->
 
 	<quality>
+      <id>0d4115c1-df81-4fe1-a176-19e871712b19</id>
+      <name>Lone Mutation</name>
+      <karma>5</karma>
+      <category>Positive</category>
+	<!-- It is specifically not metagenic, but goes here anyway -->
+      <doublecareer>False</doublecareer>
+      <forbidden>
+        <oneof>
+          <quality>Changeling (Class I SURGE)</quality>
+          <quality>Changeling (Class II SURGE)</quality>
+          <quality>Changeling (Class III SURGE)</quality>
+        </oneof>
+      </forbidden>
+	  <bonus>
+        <selectquality>
+          <quality contributetobp="True" forced="True">Lorg</quality>
+          <quality contributetobp="True" forced="True">Decidious</quality>
+          <quality contributetobp="True" forced="True">Roots</quality>
+        </selectquality>
+      </bonus>
+      <metagenic>True</metagenic>
+      <source>SR5</source>
+      <page>5</page>
+    </quality>
+
+	<quality>
       <id>18a912c1-46d0-4064-926f-cbd751253384</id>
       <name>Lorg</name>
       <karma>15</karma>
@@ -2153,7 +3475,7 @@
       <karma>-6</karma>
       <category>Negative</category>
 	  <metagenic>True</metagenic>
-	  <bonus />      
+	  <bonus />
       <required>
         <oneof>
           <quality>Changeling (Class I SURGE)</quality>
@@ -2171,7 +3493,7 @@
       <karma>-3</karma>
       <category>Negative</category>
 	  <metagenic>True</metagenic>
-	  <bonus />      
+	  <bonus />
       <required>
         <oneof>
           <quality>Changeling (Class I SURGE)</quality>
@@ -2207,7 +3529,7 @@
       <karma>-10</karma>
       <category>Negative</category>
       <metagenic>True</metagenic>
-	  <bonus />  
+	  <bonus />
       <required>
         <oneof>
           <quality>Changeling (Class I SURGE)</quality>
@@ -2357,6 +3679,188 @@
       <source>SR5</source>
       <page>5</page>
     </quality>	
+
+<!-- EOTWA 2 Assorted Negative -->
+
+<quality>
+	<id>e5e6e86e-6ef3-47ef-9ba9-d51046aca259</id>
+	<name>Fed Magnet</name>
+	<karma>-3</karma>
+	<category>Negative</category>
+	<limit>False</limit>
+	<source>SR5</source>
+	<page>5</page>
+</quality>	
+
+<quality>
+	<id>b15bb490-34a9-46d1-83eb-a10f3610931e</id>
+	<name>Herbicide Hater</name>
+	<karma>-12</karma>
+	<category>Negative</category>
+	<metagenic>True</metagenic> 
+	<required>
+		<oneof>
+			<quality>Changeling (Class I SURGE)</quality>
+			<quality>Changeling (Class II SURGE)</quality>
+			<quality>Changeling (Class III SURGE)</quality>
+		</oneof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>2f6a6dde-2218-46ec-8f44-6d65e9974c61</id>
+	<name>Freak Poser</name>
+	<karma>-6</karma>
+	<category>Negative</category>
+	<limit>False</limit>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>f9b9c05c-fcee-4c9d-b157-c65a594eac36</id>
+	<name>Glutton</name>
+	<karma>-7</karma>
+	<category>Negative</category>
+	<limit>False</limit>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>7db5fd67-f244-495f-b9e7-12550a9a95c2</id>
+	<name>Chronic Pain</name>
+	<karma>-15</karma>
+	<category>Negative</category>
+	<limit>False</limit>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>c218365a-4952-48f6-931b-8a05c3062a53</id>
+	<name>Sweet Scent</name>
+	<karma>-8</karma>
+	<category>Negative</category>
+	<metagenic>True</metagenic> 
+	<required>
+		<oneof>
+			<quality>Changeling (Class I SURGE)</quality>
+			<quality>Changeling (Class II SURGE)</quality>
+			<quality>Changeling (Class III SURGE)</quality>
+		</oneof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>43725864-2acd-487c-ac43-2b80ed441184</id>
+	<name>Fruity</name>
+	<karma>-6</karma>
+	<category>Negative</category>
+	<metagenic>True</metagenic> 
+	<required>
+		<oneof>
+			<quality>Changeling (Class I SURGE)</quality>
+			<quality>Changeling (Class II SURGE)</quality>
+			<quality>Changeling (Class III SURGE)</quality>
+		</oneof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>f5745077-bf3c-4d6d-9faf-be88ef72be5f</id>
+	<name>Something’s Off</name>
+	<karma>-1</karma>
+	<category>Negative</category>
+	<metagenic>True</metagenic> 
+	<required>
+		<oneof>
+			<quality>Changeling (Class I SURGE)</quality>
+			<quality>Changeling (Class II SURGE)</quality>
+			<quality>Changeling (Class III SURGE)</quality>
+		</oneof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>334b61c4-9810-4ed4-9117-1e8b3fc5e04a</id>
+	<name>Horse Girl</name>
+	<karma>-5</karma>
+	<category>Negative</category>
+	<limit>False</limit>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>f9ef0194-ebe0-467f-83a9-0232692c77b0</id>
+	<name>WHO THE F#@$ ARE YOU?</name>
+	<karma>-10</karma>
+	<category>Negative</category>
+	<limit>False</limit>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>353a6f6b-6d2a-43a0-93c8-9577f13c1cce</id>
+	<name>Glass Jaw</name>
+	<karma>-4</karma>
+	<category>Negative</category>
+	<limit>3</limit>
+	<bonus>
+		<conditionmonitor>
+			<stun>-1</stun>
+		</conditionmonitor>
+	</bonus>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>84646ee0-bd10-4114-b3e2-037d70cac02f</id>
+	<name>Born This Way</name>
+	<karma>-4</karma>
+	<category>Negative</category>
+	<limit>False</limit>
+	<required>
+		<oneof>
+			<quality>Infected: Bandersnatch</quality>
+			<quality>Infected: Fomoraig</quality>
+			<quality>Infected: Gnawer</quality>
+			<quality>Infected: Goblin</quality>
+			<quality>Infected: Grendel</quality>
+			<quality>Infected: Harvester</quality>
+			<quality>Infected: Loup-Garou</quality>
+			<quality>Infected: Ghoul (Dwarf)</quality>
+			<quality>Infected: Ghoul (Elf)</quality>
+			<quality>Infected: Ghoul (Human)</quality>
+			<quality>Infected: Ghoul (Ork)</quality>
+			<quality>Infected: Ghoul (Sasquatch)</quality>
+			<quality>Infected: Ghoul (Troll)</quality>
+		</oneof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>48f8442f-cf9f-4d4f-aeb4-acbb39767ac9</id>
+	<name>"Pew"</name>
+	<karma>-2</karma>
+	<category>Negative</category>
+	<limit>False</limit>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
 
 <!-- Negative Qualities -->
 

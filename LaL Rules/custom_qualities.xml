@@ -3158,12 +3158,152 @@
       </forbidden>
 	  <bonus>
         <selectquality>
-          <quality contributetobp="True" forced="True">Lorg</quality>
-          <quality contributetobp="True" forced="True">Decidious</quality>
-          <quality contributetobp="True" forced="True">Roots</quality>
+			<quality contributetobp="True" forced="True">360-degree Eyesight</quality>
+			<quality contributetobp="True" forced="True">Adiposis</quality>
+			<quality contributetobp="True" forced="True">Animal Pelage (Camo Fur)</quality>
+			<quality contributetobp="True" forced="True">Animal Pelage (Insulating Pelt)</quality>
+			<quality contributetobp="True" forced="True">Animal Pelage (Quills)</quality>
+			<quality contributetobp="True" forced="True">Arcane Arrester</quality>
+			<quality contributetobp="True" forced="True">Astral Hazing</quality>
+			<quality contributetobp="True" forced="True">Astral Hazing (Mundane)</quality>
+			<quality contributetobp="True" forced="True">Aural Helix Dysmorphia (AHD)</quality>
+			<quality contributetobp="True" forced="True">Balance Receptor</quality>
+			<quality contributetobp="True" forced="True">Beak</quality>
+			<quality contributetobp="True" forced="True">Berserker</quality>
+			<quality contributetobp="True" forced="True">Bicardiac</quality>
+			<quality contributetobp="True" forced="True">Bioluminescence</quality>
+			<quality contributetobp="True" forced="True">Biosonar</quality>
+			<quality contributetobp="True" forced="True">Bone Spikes</quality>
+			<quality contributetobp="True" forced="True">Broad Feet</quality>
+			<quality contributetobp="True" forced="True">Broadened Auditory System (Infrasound)</quality>
+			<quality contributetobp="True" forced="True">Broadened Auditory System (Ultrasound)</quality>
+			<quality contributetobp="True" forced="True">Camouflage</quality>
+			<quality contributetobp="True" forced="True">Celerity</quality>
+			<quality contributetobp="True" forced="True">Cephalopod Skull</quality>
+			<quality contributetobp="True" forced="True">Claws</quality>
+			<quality contributetobp="True" forced="True">Climate Adaptation (Arctic)</quality>
+			<quality contributetobp="True" forced="True">Climate Adaptation (Desert)</quality>
+			<quality contributetobp="True" forced="True">Cold-blooded</quality>
+			<quality contributetobp="True" forced="True">Corrosive Spit</quality>
+			<quality contributetobp="True" forced="True">Critter Spook</quality>
+			<quality contributetobp="True" forced="True">Cutaneous Hydration</quality>
+			<quality contributetobp="True" forced="True">Cyclopean Eye</quality>
+			<quality contributetobp="True" forced="True">Defensive Secretion</quality>
+			<quality contributetobp="True" forced="True">Deformity (Picasso)</quality>
+			<quality contributetobp="True" forced="True">Deformity (Quasimodo)</quality>
+			<quality contributetobp="True" forced="True">Delicious Fruits</quality>
+			<quality contributetobp="True" forced="True">Dermal Alteration (Bark Skin)</quality>
+			<quality contributetobp="True" forced="True">Dermal Alteration (Blubber)</quality>
+			<quality contributetobp="True" forced="True">Dermal Alteration (Dragon Skin)</quality>
+			<quality contributetobp="True" forced="True">Dermal Alteration (Rhino Hide)</quality>
+			<quality contributetobp="True" forced="True">Dermal Alteration (Granite Shell)</quality>
+			<quality contributetobp="True" forced="True">Dermal Deposits</quality>
+			<quality contributetobp="True" forced="True">Dynamic Coloration</quality>
+			<quality contributetobp="True" forced="True">Electroreception (Electrosense)</quality>
+			<quality contributetobp="True" forced="True">Electroreception (Technosense)</quality>
+			<quality contributetobp="True" forced="True">Electrogenesis</quality>
+			<quality contributetobp="True" forced="True">Elongated Limbs</quality>
+			<quality contributetobp="True" forced="True">Fangs</quality>
+			<quality contributetobp="True" forced="True">Feathers</quality>
+			<quality contributetobp="True" forced="True">Frog Tongue</quality>
+			<quality contributetobp="True" forced="True">Functional Tail (Balance)</quality>
+			<quality contributetobp="True" forced="True">Functional Tail (Paddle)</quality>
+			<quality contributetobp="True" forced="True">Functional Tail (Prehensile)</quality>
+			<quality contributetobp="True" forced="True">Functional Tail (Thagomizer)</quality>
+			<quality contributetobp="True" forced="True">Gills (Air)</quality>
+			<quality contributetobp="True" forced="True">Gills (Aqua)</quality>
+			<quality contributetobp="True" forced="True">Gills (Full)</quality>
+			<quality contributetobp="True" forced="True">Glamour</quality>
+			<quality contributetobp="True" forced="True">Goring Horns</quality>
+			<quality contributetobp="True" forced="True">Greasy Skin</quality>
+			<quality contributetobp="True" forced="True">Hairless</quality>
+			<quality contributetobp="True" forced="True">Impaired Attribute (Agility)</quality>
+			<quality contributetobp="True" forced="True">Impaired Attribute (Body)</quality>
+			<quality contributetobp="True" forced="True">Impaired Attribute (Charisma)</quality>
+			<quality contributetobp="True" forced="True">Impaired Attribute (Intuition)</quality>
+			<quality contributetobp="True" forced="True">Impaired Attribute (Logic)</quality>
+			<quality contributetobp="True" forced="True">Impaired Attribute (Reaction)</quality>
+			<quality contributetobp="True" forced="True">Impaired Attribute (Strength)</quality>
+			<quality contributetobp="True" forced="True">Impaired Attribute (Willpower)</quality>
+			<quality contributetobp="True" forced="True">Ink</quality>
+			<quality contributetobp="True" forced="True">Insectoid Features</quality>
+			<quality contributetobp="True" forced="True">Keen-Eared</quality>
+			<quality contributetobp="True" forced="True">Lamia Body</quality>
+			<quality contributetobp="True" forced="True">Larger Tusks</quality>
+			<quality contributetobp="True" forced="True">Leafy Mane</quality>
+			<quality contributetobp="True" forced="True">Lone Mutation</quality>
+			<quality contributetobp="True" forced="True">Lorg</quality>
+			<quality contributetobp="True" forced="True">Low-light Vision (Changeling)</quality>
+			<quality contributetobp="True" forced="True">Low-light Vision (Feline)</quality>
+			<quality contributetobp="True" forced="True">Mad Eyes</quality>
+			<quality contributetobp="True" forced="True">Magic Sense</quality>
+			<quality contributetobp="True" forced="True">Magnetoreception</quality>
+			<quality contributetobp="True" forced="True">Marsupial Pouch</quality>
+			<quality contributetobp="True" forced="True">Metagenic Improvement (Agility)</quality>
+			<quality contributetobp="True" forced="True">Metagenic Improvement (Body)</quality>
+			<quality contributetobp="True" forced="True">Metagenic Improvement (Charisma)</quality>
+			<quality contributetobp="True" forced="True">Metagenic Improvement (Intuition)</quality>
+			<quality contributetobp="True" forced="True">Metagenic Improvement (Logic)</quality>
+			<quality contributetobp="True" forced="True">Metagenic Improvement (Reaction)</quality>
+			<quality contributetobp="True" forced="True">Metagenic Improvement (Strength)</quality>
+			<quality contributetobp="True" forced="True">Metagenic Improvement (Willpower)</quality>
+			<quality contributetobp="True" forced="True">Metahuman Traits</quality>
+			<quality contributetobp="True" forced="True">Monkey Paws</quality>
+			<quality contributetobp="True" forced="True">Mood Hair</quality>
+			<quality contributetobp="True" forced="True">Mycelium Connection</quality>
+			<quality contributetobp="True" forced="True">Nasty Vibe</quality>
+			<quality contributetobp="True" forced="True">Natural Venom (Exhaled, Deadly)</quality>
+			<quality contributetobp="True" forced="True">Natural Venom (Exhaled, Mild)</quality>
+			<quality contributetobp="True" forced="True">Natural Venom (Exhaled, Moderate)</quality>
+			<quality contributetobp="True" forced="True">Natural Venom (Exhaled, Serious)</quality>
+			<quality contributetobp="True" forced="True">Natural Venom (Injection, Deadly)</quality>
+			<quality contributetobp="True" forced="True">Natural Venom (Injection, Mild)</quality>
+			<quality contributetobp="True" forced="True">Natural Venom (Injection, Moderate)</quality>
+			<quality contributetobp="True" forced="True">Natural Venom (Injection, Serious)</quality>
+			<quality contributetobp="True" forced="True">Natural Venom (Spat, Deadly)</quality>
+			<quality contributetobp="True" forced="True">Natural Venom (Spat, Mild)</quality>
+			<quality contributetobp="True" forced="True">Natural Venom (Spat, Moderate)</quality>
+			<quality contributetobp="True" forced="True">Natural Venom (Spat, Serious)</quality>
+			<quality contributetobp="True" forced="True">Neoteny</quality>
+			<quality contributetobp="True" forced="True">Nocturnal</quality>
+			<quality contributetobp="True" forced="True">Ogre Stomach</quality>
+			<quality contributetobp="True" forced="True">Photometabolism</quality>
+			<quality contributetobp="True" forced="True">Proboscis</quality>
+			<quality contributetobp="True" forced="True">Progeria</quality>
+			<quality contributetobp="True" forced="True">Raptor Beak</quality>
+			<quality contributetobp="True" forced="True">Razor Claws</quality>
+			<quality contributetobp="True" forced="True">Reflective Eyes</quality>
+			<quality contributetobp="True" forced="True">Regrowth</quality>
+			<quality contributetobp="True" forced="True">Retractable Claws</quality>
+			<quality contributetobp="True" forced="True">Roots</quality>
+			<quality contributetobp="True" forced="True">Satyr Legs</quality>
+			<quality contributetobp="True" forced="True">Scales</quality>
+			<quality contributetobp="True" forced="True">Scent Glands</quality>
+			<quality contributetobp="True" forced="True">Setae</quality>
+			<quality contributetobp="True" forced="True">Shark Trance</quality>
+			<quality contributetobp="True" forced="True">Shiva Arms (Pair)</quality>
+			<quality contributetobp="True" forced="True">Slime Coating</quality>
+			<quality contributetobp="True" forced="True">Slow Healer</quality>
+			<quality contributetobp="True" forced="True">Striking Sclera</quality>
+			<quality contributetobp="True" forced="True">Striking Skin Pigmentation</quality>
+			<quality contributetobp="True" forced="True">Stubby Arms</quality>
+			<quality contributetobp="True" forced="True">Symbiosis</quality>
+			<quality contributetobp="True" forced="True">Tentacles</quality>
+			<quality contributetobp="True" forced="True">Thermal Sensitivity</quality>
+			<quality contributetobp="True" forced="True">Thermographic Vision (SURGE)</quality>
+			<quality contributetobp="True" forced="True">Third Eye</quality>
+			<quality contributetobp="True" forced="True">Thorns</quality>
+			<quality contributetobp="True" forced="True">Underwater Vision</quality>
+			<quality contributetobp="True" forced="True">Unusual Hair</quality>
+			<quality contributetobp="True" forced="True">Vestigial Tail</quality>
+			<quality contributetobp="True" forced="True">Vines</quality>
+			<quality contributetobp="True" forced="True">Vomeronasal Organ</quality>
+			<quality contributetobp="True" forced="True">Webbed Digits</quality>
+			<quality contributetobp="True" forced="True">Wings I</quality>
+			<quality contributetobp="True" forced="True">Wings II</quality>
+			<quality contributetobp="True" forced="True">Wings III</quality>
         </selectquality>
       </bonus>
-      <metagenic>True</metagenic>
       <source>SR5</source>
       <page>5</page>
     </quality>

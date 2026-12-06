@@ -20,6 +20,45 @@
 <chummer>
 	<biowares>
 
+	<bioware>
+		<id>8fb828af-a62b-4dde-86fc-7797b58e96dc</id>
+		<name>Bio-Setae</name>
+		<category>Basic</category>
+		<ess>0.1</ess>
+		<capacity>0</capacity>
+		<avail>10</avail>
+		<cost>12000</cost>
+		<rating>0</rating>
+		<source>SR5</source>
+		<page>5</page>
+	</bioware>
+
+	<bioware>
+		<id>77a7ae01-739d-40fb-9b69-3151d5ac035a</id>
+		<name>Bio-Wings</name>
+		<category>Cultured Bioware</category>
+		<ess>1.5</ess>
+		<capacity>0</capacity>
+		<avail>10</avail>
+		<cost>100000</cost>
+		<rating>0</rating>
+		<source>SR5</source>
+		<page>5</page>
+	</bioware>
+
+	<bioware>
+		<id>f8f02013-2d2b-4412-8359-36fe329db3e6</id>
+		<name>Biogene Bionic Heart</name>
+		<category>Cultured Bioware</category>
+		<ess>0.5</ess>
+		<capacity>0</capacity>
+		<avail>4</avail>
+		<cost>8000</cost>
+		<rating>0</rating>
+		<source>SR5</source>
+		<page>5</page>
+	</bioware>
+
     <bioware>
       <id>46e8a137-5b40-4a56-b994-2cc783faf975</id>
       <name>Spicy Red</name>

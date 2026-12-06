@@ -4384,6 +4384,24 @@
       <seats>2</seats>
     </vehicle>
 
+	<vehicle>
+		<id>20549914-90f4-46a6-8662-4f7c527b7d5b</id>
+		<name>SpinRad Global Street Rocket Ex</name>
+		<page>5</page>
+		<source>SR5</source>
+		<accel>4</accel>
+		<armor>1</armor>
+		<avail>2</avail>
+		<body>3</body>
+		<category>Air</category>
+		<cost>6000</cost>
+		<handling>3</handling>
+		<pilot>2</pilot>
+		<sensor>2</sensor>
+		<speed>4</speed>
+		<seats>1</seats>
+	</vehicle>
+
   </vehicles>
 
   <mods>
@@ -4407,7 +4425,43 @@
       </required>	  
     </mod>
 	<!-- Normal Vehicle Mods -->
-	
+
+    <mod>
+		<id>4341e055-e9c5-49fd-a0bb-809f6632f2c5</id>
+		<name>Special Armor Modification: Grey Mana</name>
+		<page>5</page>
+		<source>SR5</source>
+		<avail>10F</avail>
+		<category>Protection</category>
+		<cost>Rating * 2500</cost>
+		<rating>body</rating>
+		<slots>2</slots>
+    </mod>
+
+    <mod>
+		<id>14648a17-b703-4598-b4b2-09ab568bd20d</id>
+		<name>Aegis</name>
+		<page>5</page>
+		<source>SR5</source>
+		<avail>12F</avail>
+		<category>Protection</category>
+		<cost>2000</cost>
+		<rating>0</rating>
+		<slots>3</slots>
+    </mod>
+
+    <mod>
+		<id>380e4013-56cb-4321-9776-95e87e890791</id>
+		<name>The Astral Bind that Kills You</name>
+		<page>5</page>
+		<source>SR5</source>
+		<avail>16R</avail>
+		<category>Protection</category>
+		<cost>20000</cost>
+		<rating>0</rating>
+		<slots>3</slots>
+    </mod>
+
     <mod>
       <id>86522c80-46d1-4f8a-81aa-ce7ac9d5ef8e</id>
       <name>Winch (Grappling Hook)</name>

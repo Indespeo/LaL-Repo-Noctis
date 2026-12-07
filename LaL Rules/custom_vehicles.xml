@@ -4,7 +4,76 @@
 
 <!-- New ground vehicles and drones and their mods. -->
 <chummer>
-  <vehicles> 
+  <vehicles>
+
+	<vehicle>
+		<id>db1f8814-0eaa-4866-a887-9149f349da06</id>
+		<name>Audex</name>
+		<page>5</page>
+		<source>SR5</source>
+		<accel>5</accel>
+		<armor>8</armor>
+		<avail>20F</avail>
+		<body>8</body>
+		<category>Walker</category>
+		<cost>150000</cost>
+		<handling>8</handling>
+		<pilot>1</pilot>
+		<sensor>5</sensor>
+		<speed>8</speed>
+		<gears>
+			<gear>
+				<name>Sensor Array</name>
+				<rating>5</rating>
+				<maxrating>7</maxrating>
+			</gear>
+		</gears>
+		<mods>
+			<name>Secondary Propulsion (Rotor)</name>
+			<name>Removed Manual Controls</name>
+			<name>Lightweight Frame</name>
+			<name>Hydraulic Jacks</name>
+			<name>Seismic Sensor</name>
+		</mods>
+		<seats>1</seats>
+		<weaponmounts>
+			<weaponmount>
+				<control>Remote</control>
+				<flexibility>Flexible</flexibility>
+				<size>Built-In</size>
+				<visibility>External</visibility>
+				<allowedweapons>Audex Fang</allowedweapons>
+			</weaponmount>
+			<weaponmount>
+				<control>Remote</control>
+				<flexibility>Flexible</flexibility>
+				<size>Built-In</size>
+				<visibility>External</visibility>
+				<allowedweapons>Audex Fang</allowedweapons>
+			</weaponmount>
+			<weaponmount>
+				<control>Remote</control>
+				<flexibility>Fixed</flexibility>
+				<size>Built-In</size>
+				<visibility>External</visibility>
+			</weaponmount>
+		</weaponmounts>
+		<weapons>
+			<weapon>
+				<name>Audex Fang</name>
+			</weapon>
+			<weapon>
+				<name>Audex Fang</name>
+			</weapon>
+			<weapon>
+				<name>Knightmare Cable-Blade</name>
+			</weapon>
+			<weapon>
+				<name>Knightmare Cable-Blade</name>
+			</weapon>
+		</weapons>
+	</vehicle>
+
     <vehicle>
       <id>0ac64781-a390-4c11-b95e-31cb1849f654</id>
       <name>Schwinn Bike Trailer</name>

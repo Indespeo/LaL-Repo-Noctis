@@ -21,6 +21,46 @@
 <!-- Mods -->
 
 <mods>
+
+	<mod>
+		<id>c46a1ab2-9918-403f-b363-f743ab2658de</id>
+		<name>FAB I Pocket</name>
+		<category>General</category>
+		<armor>0</armor>
+		<maxrating>1</maxrating>
+		<armorcapacity>[1]</armorcapacity>
+		<avail>10</avail>
+		<cost>500</cost>
+		<source>SR5</source>
+		<page>5</page>
+	</mod>
+
+	<mod>
+		<id>946e5bca-2da8-4ba2-8ea8-ebe8cc921893</id>
+		<name>FAB II Lining</name>
+		<category>General</category>
+		<armor>0</armor>
+		<maxrating>1</maxrating>
+		<armorcapacity>[6]</armorcapacity>
+		<avail>16R</avail>
+		<cost>8000</cost>
+		<source>SR5</source>
+		<page>5</page>
+	</mod>
+
+	<mod>
+		<id>bbe1ae40-d571-48c6-ac4a-855ebd121fef</id>
+		<name>Adaptive Size Modifications</name>
+		<category>General</category>
+		<armor>0</armor>
+		<maxrating>1</maxrating>
+		<armorcapacity>[0]</armorcapacity>
+		<avail>+6R</avail>
+		<cost>Armor * .2</cost>
+		<source>SR5</source>
+		<page>5</page>
+	</mod>
+
     <mod>
       <id>f6217c58-cc5d-4abd-8985-9872044914af</id>
       <name>Razor Plates</name>

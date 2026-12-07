@@ -3877,14 +3877,190 @@
 <!-- EOTWA 2 Assorted Negative -->
 
 <quality>
+	<id>251fc087-c115-410d-9658-9b0c1eaa378b</id>
+	<name>No Will to Live</name>
+	<karma>-3</karma>
+	<category>Negative</category>
+	<limit>3</limit>
+	<bonus>
+		<conditionmonitor>
+			<overflow>-1</overflow>
+		</conditionmonitor>
+	</bonus>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>2f1f1e1b-25a0-4e75-9504-b56f495e6772</id>
+	<name>Amputee (Elbow)</name>
+	<karma>-2</karma>
+	<category>Negative</category>
+	<limit>3</limit>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>d2b0b55b-d3fc-4e08-8d39-3fbdbf1ed286</id>
+	<name>Amputee (Shoulder)</name>
+	<karma>-4</karma>
+	<category>Negative</category>
+	<limit>3</limit>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>fffe20b5-b1a9-42ea-9134-a30ef3a69c37</id>
+	<name>Amputee (Leg)</name>
+	<karma>-8</karma>
+	<category>Negative</category>
+	<limit>3</limit>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>e6a88aab-8795-4118-9c41-cfebb9d05ec5</id>
+	<name>Promiscuous Twin I</name>
+	<karma>-5</karma>
+	<category>Negative</category>
+	<bonus>
+		<notoriety>2</notoriety>
+	</bonus>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>9f888a49-702a-4b2c-b819-a72d76f73d63</id>
+	<name>Promiscuous Twin II</name>
+	<karma>-6</karma>
+	<category>Negative</category>
+	<bonus>
+		<notoriety>2</notoriety>
+	</bonus>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>1f876449-103f-4ab7-8d23-60869f386627</id>
+	<name>Essence Loss</name>
+	<karma>-20</karma>
+	<category>Negative</category>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>b606d5ed-eaad-4e99-a73e-8630177f7984</id>
+	<name>Unbound</name>
+	<karma>-15</karma>
+	<required>
+		<allof>
+			<skill>
+				<name>spellcasting</name>
+				<val>4</val>
+			</skill>
+		</allof>
+	</required>
+	<category>Negative</category>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>31d80df8-59a7-4d01-8a6c-088669a7366c</id>
+	<name>Cop At Every Stop</name>
+	<karma>-6</karma>
+	<required>
+		<allof>
+			<quality>Driving While Trog</quality>
+			<quality>Fed Magnet</quality>
+		</allof>
+	</required>
+	<category>Negative</category>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>ddad4f29-58d6-4c6f-8919-30cb676c17aa</id>
+	<name>The Singing of the Spheres</name>
+	<karma>-15</karma>
+	<required>
+		<allof>
+			<attribute>
+				<name>ESS</name>
+				<total>6</total>
+			</attribute>
+			<attribute>
+				<name>MAG</name>
+				<total>6</total>
+			</attribute>
+		</allof>
+	</required>
+	<category>Negative</category>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>39d82912-439a-4de9-85ea-e697f30d33b5</id>
+	<name>Tailored Subserviences (Focused)</name>
+	<karma>-1</karma>
+	<required>
+		<allof>
+			<quality>Prototype Transhuman</quality>
+		</allof>
+	</required>
+	<category>Negative</category>
+	<limit>3</limit>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>75c56c9b-a105-4b57-8bf0-2111730e5ead</id>
+	<name>Tailored Subserviences (Advanced)</name>
+	<karma>-2</karma>
+	<required>
+		<allof>
+			<quality>Prototype Transhuman</quality>
+		</allof>
+	</required>
+	<category>Negative</category>
+	<limit>3</limit>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>de4db8b0-3cd5-4610-b106-8ad2209d98d6</id>
+	<name>Tailored Subserviences (Broad)</name>
+	<karma>-3</karma>
+	<required>
+		<allof>
+			<quality>Prototype Transhuman</quality>
+		</allof>
+	</required>
+	<category>Negative</category>
+	<limit>3</limit>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
 	<id>e5e6e86e-6ef3-47ef-9ba9-d51046aca259</id>
-	<name>Fed Magnet</name>
+	<name>Firearm Diplomacy</name>
 	<karma>-3</karma>
 	<category>Negative</category>
 	<limit>False</limit>
 	<source>SR5</source>
 	<page>5</page>
-</quality>	
+</quality>
 
 <quality>
 	<id>b15bb490-34a9-46d1-83eb-a10f3610931e</id>

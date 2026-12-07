@@ -23,6 +23,23 @@
     <category blackmarket="Weapons" type="cannon" gunneryspec="Ballistic">Vehicle Weapons</category>
  </categories>
   <weapons>
+
+	<weapon>
+		<id>d2b0b55b-d3fc-4e08-8d39-3fbdbf1ed286</id>
+		<name>Audex Fang</name>
+		<category>Blades</category>
+		<type>Melee</type>
+		<conceal>+4</conceal>
+		<accuracy>8</accuracy>
+		<reach>3</reach>
+		<damage>18P</damage>
+		<ap>-5</ap>
+		<source>SR5</source>
+		<page>5</page>
+		<spec>Audex Fang</spec>
+		<useskill>Blades</useskill>
+	</weapon>
+
     <weapon>
       <id>95f69e18-09f8-4a94-b7ec-6b0e9a28761e</id>
       <name>Heckler-Koch G10</name>

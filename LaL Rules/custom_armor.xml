@@ -66,6 +66,101 @@
 </mods>	
 
 <armors>
+
+	<armor>
+		<id>cd32ffa8-c69b-4040-b60f-9c6ec1eb2fe5</id>
+		<name>Chroma-Cling Interface</name>
+		<category>Armor</category>
+		<armor>12</armor>
+		<armorcapacity>9</armorcapacity>
+		<avail>13R</avail>
+		<cost>1700</cost>
+		<mods>
+			<name>Custom Fit</name>
+			<name>Electrochromatic Clothing</name>
+			<name>Faraday Pocket</name>
+			<name>Biofiber Pocket</name>
+			<name>Gear Access</name>
+			<name>Biomonitor</name>
+		</mods>
+		<source>SR5</source>
+		<page>5</page>
+	</armor>
+
+	<armor>
+		<id>02689849-17a9-4d16-84ba-9c22ef13de56</id>
+		<name>Cat Carrier Mark 1</name>
+		<category>High-Fashion Armor Clothing</category>
+		<armor>9</armor>
+		<armoroverride>+2</armoroverride>
+		<armorcapacity>8</armorcapacity>
+		<avail>8</avail>
+		<cost>3000</cost>
+		<mods>
+			<name>Drag Handle</name>
+		</mods>
+		<source>SR5</source>
+		<page>5</page>
+	</armor>
+
+	<armor>
+		<id>0cb9c1b3-4bf5-40b0-b845-2c59433fc379</id>
+		<name>Cat Carrier Mark 2</name>
+		<category>High-Fashion Armor Clothing</category>
+		<armor>12</armor>
+		<armoroverride>+3</armoroverride>
+		<armorcapacity>10</armorcapacity>
+		<avail>12</avail>
+		<cost>5000</cost>
+		<mods>
+			<name>Drag Handle</name>
+			<name>Chemical Seal</name>
+			<name>Special Hands</name>
+		</mods>
+		<source>SR5</source>
+		<page>5</page>
+	</armor>
+
+	<armor>
+		<id>10c54281-f2d9-4101-a399-c35d467c8348</id>
+		<name>Cat Carrier Mark 3</name>
+		<category>High-Fashion Armor Clothing</category>
+		<armor>18</armor>
+		<armoroverride>+4</armoroverride>
+		<armorcapacity>12</armorcapacity>
+		<avail>14F</avail>
+		<cost>10000</cost>
+		<mods>
+			<name>Drag Handle</name>
+			<name>Chemical Seal</name>
+			<name>Elemental Seal</name>
+			<name>Faraday Pocket</name>
+			<name>Biofiber Pocket </name>
+		</mods>
+		<source>SR5</source>
+		<page>5</page>
+	</armor>
+
+	<armor>
+		<id>cd32ffa8-c69b-4040-b60f-9c6ec1eb2fe5</id>
+		<name>Chroma-Cling Interface Helmet </name>
+		<category>Armor/category>
+		<armor>+2</armor>
+		<armorcapacity>6</armorcapacity>
+		<avail>13R</avail>
+		<cost>100</cost>
+		<mods>
+			<name>Custom Fit</name>
+			<name>Electrochromatic Clothing</name>
+			<name>Faraday Pocket</name>
+			<name>Biofiber Pocket</name>
+			<name>Gear Access</name>
+			<name>Biomonitor</name>
+		</mods>
+		<source>SR5</source>
+		<page>5</page>
+	</armor>
+
     <armor>
       <id>36b2c802-9199-404c-83e8-d26057089a8b</id>
       <name>S.H.I.E.L.D (Armor Component)</name>

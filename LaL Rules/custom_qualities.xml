@@ -1,6 +1,60 @@
 <chummer>
 <qualities>
 <!--EOTWA 2 Assorted Positive-->
+
+<quality>
+	<id>700f860c-91ba-41eb-b0a5-f978a751855c</id>
+	<name>Tentacles (Strange Tendril)</name>
+	<karma>2</karma>
+	<category>Positive</category>
+	<metagenic>True</metagenic> 
+	<required>
+		<oneof>
+			<quality>Changeling (Class I SURGE)</quality>
+			<quality>Changeling (Class II SURGE)</quality>
+			<quality>Changeling (Class III SURGE)</quality>
+		</oneof>
+	</required>
+	<limit>4</limit>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>7635c01f-f2d7-4f64-b5b8-f14631dda6ad</id>
+	<name>Tentacles (Prehensile Tentacle)</name>
+	<karma>4</karma>
+	<category>Positive</category>
+	<metagenic>True</metagenic> 
+	<required>
+		<oneof>
+			<quality>Changeling (Class I SURGE)</quality>
+			<quality>Changeling (Class II SURGE)</quality>
+			<quality>Changeling (Class III SURGE)</quality>
+		</oneof>
+	</required>
+	<limit>2</limit>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
+	<id>3ec3a6a7-0ecf-49e0-a735-d6b107a87987</id>
+	<name>Titan-Grip</name>
+	<karma>5</karma>
+	<required>
+		<allof>
+			<attribute>
+				<name>STR</name>
+				<total>5</total>
+			</attribute>
+		</allof>
+	</required>
+	<category>Positive</category>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
 <quality>
 	<id>9b45ce0b-ac86-4294-89db-0c09dc5bc778</id>
 	<name>Muscles</name>

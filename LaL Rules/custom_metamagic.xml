@@ -22,6 +22,21 @@
          xsi:schemaLocation="http://www.w3.org/2001/XMLSchema metamagic.xsd">
 
 	<metamagics>
+
+		<metamagic>
+		  <id>4b969ff1-0134-4fb2-b0c2-a319265deed5</id>
+		  <name>Tripcasting</name>
+		  <adept>False</adept>
+		  <magician>True</magician>
+		  <required>
+			<allof>
+			  <tradition>Chrome Shamanism</tradition>
+			</allof>
+		  </required>	  
+		  <source>SR5</source>
+		  <page>5</page>
+		</metamagic>
+
     <metamagic>
       <id>ca243655-e266-4bb3-9bcc-788589478b6b</id>
       <name>Extended Cleansing</name>

@@ -2507,6 +2507,46 @@
 </quality>
 
 <!-- Awakened Mastery Qualities-->
+
+<quality>
+  <id>b1eb7906-0edf-430e-b308-62bd543bd3e3</id>
+  <name>Forgemaster Adept</name>
+  <karma>10</karma>
+  <category>Positive</category>
+  <canbuywithspellpoints>True</canbuywithspellpoints>
+  <doublecareer>False</doublecareer>
+  <bonus useselected="False">
+        <allowspellrange>T</allowspellrange>
+        <allowspellrange>T (A)</allowspellrange>
+        <allowspellrange>LoS</allowspellrange>
+        <allowspellrange>LoS (A)</allowspellrange>
+	<freespells attribute="MAG" limit="half" />
+  </bonus>
+  <required>
+	<allof>
+	  <magenabled />
+	</allof>
+	<oneof>
+	  <group>
+		<quality>Adept</quality>
+		<skill>
+		  <name>Armorer</name>
+		  <val>6</val>
+		</skill>
+	  </group>
+	  <group>
+		<quality>Mystic Adept</quality>
+		<skill>
+		  <name>Armorer</name>
+		  <val>6</val>
+		</skill>
+	  </group>
+	</oneof>
+  </required>
+  <source>SR5</source>
+  <page>5</page>
+</quality>
+
 <quality>
 	<id>fabe5461-999f-4066-8e18-3a5768d009f2</id>
 	<name>Purity Bonus (Adept)</name>

@@ -24,6 +24,529 @@
  </categories>
   <weapons>
 
+	<!-- START Assorted EOTWA2 Weapons -->
+	<id>8a4958cc-00f3-4fef-9ad0-828e3ddfac15</id>
+		<name>Ares Hyperborean Fire Extinguisher </name>
+		<category>Flamethrowers</category>
+		<type>Ranged</type>
+		<conceal>6</conceal>
+		<accuracy>5</accuracy>
+		<reach>0</reach>
+		<damage>10P(c)</damage>
+		<ap>-6</ap>
+		<mode>SS</mode>
+		<rc>-6</rc>
+		<ammo>4(c)</ammo>
+		<avail>15R</avail>
+		<cost>5000</cost>
+		<source>SR5</source>
+		<page>5</page>
+		<accessorymounts>
+		<mount>Under</mount>
+		<mount>Side</mount>		
+		</accessorymounts>
+		<range>Heavy Pistols</range>
+	</weapon>
+
+	<weapon>
+		<id>5e1835ea-ef7a-48b0-961e-d0df9640f26a</id>
+		<name>Krime Chaos Slugger</name>
+		<category>Shotguns</category>
+		<type>Ranged</type>
+		<conceal>6</conceal>
+		<accuracy>4</accuracy>
+		<damage>10P</damage>
+		<ap>-1</ap>
+		<mode>SA</mode>
+		<rc>0</rc>
+		<ammo>20(m)</ammo>
+		<avail>15F</avail>
+		<cost>1500</cost>
+		<source>SR5</source>
+		<page>5</page>
+		<accessories>
+			<accessory>
+				<name>Krime Dual-Mode External Smartgun Link</name>
+			</accessory>
+		</accessories>
+		<accessorymounts>
+			<mount>Stock</mount>
+			<mount>Side</mount>
+			<mount>Barrel</mount>
+			<mount>Top</mount>
+			<mount>Under</mount>
+		</accessorymounts>
+		<alternaterange>Shotguns (flechette)</alternaterange>
+	</weapon>
+
+	<weapon>
+		<id>b01e0611-4d8a-4914-b056-5ea5337d5739</id>
+		<name>HK Urban Assassin</name>
+		<category>Light Pistols</category>
+		<type>Ranged</type>
+		<conceal>-2</conceal>
+		<accuracy>6</accuracy>
+		<damage>7P</damage>
+		<ap>0</ap>
+		<mode>SA</mode>
+		<rc>0</rc>
+		<ammo>8(c)</ammo>
+		<avail>18F</avail>
+		<cost>3000</cost>
+		<source>SR5</source>
+		<page>5</page>
+		<spec>Semi-Automatics</spec>
+		<useskill>Pistols</useskill>
+		<accessories>
+			<accessory>
+				<name>Smartgun System, Internal</name>
+			</accessory>	
+			<accessory>
+				<name>Silencer/Suppressor</name>
+			</accessory>
+		</accessories>
+		<accessorymounts>
+			<mount>Side</mount>
+			<mount>Barrel</mount>
+			<mount>Top</mount>
+			<mount>Under</mount>
+		</accessorymounts>	  
+		<range>Light Pistols</range>  
+	</weapon>
+
+	<weapon>
+		<id>f917aef4-720a-41a5-9d1e-d47e041a58f8</id>
+		<name>Monoedge Gyro-scythe</name>
+		<category>Ranged Weapons</category>
+		<type>Ranged</type>
+		<conceal>-4</conceal>
+		<accuracy>Physical</accuracy>
+		<damage>{STR}P</damage>
+		<ap>-8</ap>
+		<mode>0</mode>
+		<avail>6R</avail>
+		<source>SR5</source>
+		<page>5</page>
+		<spec>Aerodynamic</spec>
+		<useskill>Throwing Weapons</useskill>
+		<range>Thrown Knife</range>  
+	</weapon>
+
+	<weapon>
+		<id>a4f94cf6-27d9-4741-b819-aa0eb58be53e</id>
+		<name>Ares Arch Devil</name>
+		<category>Heavy Pistols</category>
+		<type>Ranged</type>
+		<conceal>+8</conceal>
+		<accuracy>5</accuracy>
+		<damage>12P</damage>
+		<ap>-3</ap>
+		<mode>SA</mode>
+		<rc>-6</rc>
+		<ammo>15(c)</ammo>
+		<avail>18F</avail>
+		<cost>15000</cost>
+		<source>SR5</source>
+		<page>5</page>
+		<spec>Semi-Automatics</spec>
+		<useskill>Pistols</useskill>
+		<accessories>
+			<accessory>
+				<name>Smartgun System, Internal</name>
+				<mount>Internal</mount>
+			</accessory>
+		</accessories>	  
+		<accessorymounts>
+			<mount>Side</mount>
+			<mount>Barrel</mount>
+			<mount>Top</mount>
+			<mount>Under</mount>
+		</accessorymounts>	  
+		<range>Light Pistols</range>  
+	</weapon>
+
+	<weapon>
+		<id>c1a4c325-00e4-47f7-9775-b9ccf8ee060e</id>
+		<name>Grenade: HEAT Grenade</name>
+		<category>Gear</category>
+		<type>Ranged</type>
+		<conceal>0</conceal>
+		<accuracy>Physical</accuracy>
+		<reach>0</reach>
+		<damage>18P</damage>
+		<ap>-2</ap>
+		<mode>0</mode>
+		<rc>0</rc>
+		<ammo>0</ammo>
+		<avail>14F</avail>
+		<cost>100</cost>
+		<source>SR5</source>
+		<page>5</page>
+		<range>Standard Grenade</range>
+		<spec>Non-Aerodynamic</spec>
+		<useskill>Throwing Weapons</useskill>
+	</weapon>
+
+	<weapon>
+		<id>f79d76ab-4316-45a1-8f30-6c3e3faece59</id>
+		<name>Minigrenade: HESH Grenade</name>
+		<category>Gear</category>
+		<type>Ranged</type>
+		<conceal>-2</conceal>
+		<accuracy>0</accuracy>
+		<reach>0</reach>
+		<damage>16P</damage>
+		<ap>-2</ap>
+		<mode>0</mode>
+		<rc>0</rc>
+		<ammo>0</ammo>
+		<avail>14F</avail>
+		<cost>100</cost>
+		<source>SR5</source>
+		<page>5</page>
+		<range>50</range>
+		<spec>Grenade Launcher</spec>
+		<useskill>Heavy Weapons</useskill>
+	</weapon>
+
+	<weapon>
+		<id>6915195d-9156-43be-ae41-962f9bca2edd</id>
+		<name>Grenade: HESH Grenade</name>
+		<category>Gear</category>
+		<type>Ranged</type>
+		<conceal>0</conceal>
+		<accuracy>Physical</accuracy>
+		<reach>0</reach>
+		<damage>16P</damage>
+		<ap>-2</ap>
+		<mode>0</mode>
+		<rc>0</rc>
+		<ammo>0</ammo>
+		<avail>14F</avail>
+		<cost>150</cost>
+		<source>SR5</source>
+		<page>5</page>
+		<range>Standard Grenade</range>
+		<spec>Non-Aerodynamic</spec>
+		<useskill>Throwing Weapons</useskill>
+	</weapon>
+
+	<weapon>
+		<id>1f17b2e0-46b5-4e1f-95eb-36ee7b5f85d7</id>
+		<name>Minigrenade: HESH Grenade</name>
+		<category>Gear</category>
+		<type>Ranged</type>
+		<conceal>-2</conceal>
+		<accuracy>0</accuracy>
+		<reach>0</reach>
+		<damage>16P</damage>
+		<ap>-2</ap>
+		<mode>0</mode>
+		<rc>0</rc>
+		<ammo>0</ammo>
+		<avail>14F</avail>
+		<cost>200</cost>
+		<source>SR5</source>
+		<page>5</page>
+		<range>50</range>
+		<spec>Grenade Launcher</spec>
+		<useskill>Heavy Weapons</useskill>
+	</weapon>
+
+	<weapon>
+		<id>6c8e0fff-101a-43a8-aaad-08360ded6aca</id>
+		<name>Grenade: HEDP Grenade</name>
+		<category>Gear</category>
+		<type>Ranged</type>
+		<conceal>0</conceal>
+		<accuracy>Physical</accuracy>
+		<reach>0</reach>
+		<damage>16P</damage>
+		<ap>-2</ap>
+		<mode>0</mode>
+		<rc>0</rc>
+		<ammo>0</ammo>
+		<avail>14F</avail>
+		<cost>200</cost>
+		<source>SR5</source>
+		<page>5</page>
+		<range>Standard Grenade</range>
+		<spec>Non-Aerodynamic</spec>
+		<useskill>Throwing Weapons</useskill>
+	</weapon>
+
+	<weapon>
+		<id>355cb1f7-0e15-44f9-8a79-b9813f12f345</id>
+		<name>Minigrenade: HEDP Grenade</name>
+		<category>Gear</category>
+		<type>Ranged</type>
+		<conceal>-2</conceal>
+		<accuracy>0</accuracy>
+		<reach>0</reach>
+		<damage>16P</damage>
+		<ap>-2</ap>
+		<mode>0</mode>
+		<rc>0</rc>
+		<ammo>0</ammo>
+		<avail>14F</avail>
+		<cost>200</cost>
+		<source>SR5</source>
+		<page>5</page>
+		<range>50</range>
+		<spec>Grenade Launcher</spec>
+		<useskill>Heavy Weapons</useskill>
+	</weapon>
+
+	<weapon>
+		<id>74e8e337-9870-4a26-8cac-c8a95fe16e8e</id>
+		<name>FN AAL Gyrojet Carbine</name>
+		<category>Carbines</category>
+		<type>Ranged</type>
+		<conceal>+2</conceal>
+		<accuracy>7</accuracy>
+		<reach>0</reach>
+		<damage>10P</damage>
+		<ap>-2</ap>
+		<mode>SA/BF</mode>
+		<rc>2</rc>
+		<ammo>20(c)</ammo>
+		<avail>14F</avail>
+		<cost>3000</cost>
+		<source>SR5</source>
+		<page>5</page>
+		<accessorymounts>
+			<mount>Stock</mount>
+			<mount>Side</mount>
+			<mount>Internal</mount>
+			<mount>Barrel</mount>
+			<mount>Under</mount>
+			<mount>Top</mount>
+		</accessorymounts>
+	</weapon>
+
+	<weapon>
+		<id>fc150779-4a3c-4cf0-ae67-85f72b17c1cc</id>
+		<name>Minigrenade: Spinrad Spiraling Death</name>
+		<category>Gear</category>
+		<type>Ranged</type>
+		<conceal>-2</conceal>
+		<accuracy>0</accuracy>
+		<reach>0</reach>
+		<damage>12P (4 meter cylinder)</damage>
+		<ap>-8</ap>
+		<mode>0</mode>
+		<rc>0</rc>
+		<ammo>0</ammo>
+		<avail>18F</avail>
+		<cost>1000</cost>
+		<source>SR5</source>
+		<page>5</page>
+		<range>50</range>
+		<spec>Grenade Launcher</spec>
+		<useskill>Heavy Weapons</useskill>
+	</weapon>
+
+	<weapon>
+		<id>b66f38d1-a756-4104-a141-aa44db1a1e48</id>
+		<name>Neon Nightslayer 1H</name>
+		<category>Exotic Blades</category>
+		<type>Melee</type>
+		<conceal>+4</conceal>
+		<accuracy>4</accuracy>
+		<reach>1</reach>
+		<damage>8P(f)</damage>
+		<ap>-10</ap>
+		<mode>0</mode>
+		<avail>14F</avail>
+		<cost>7500</cost>
+		<source>SR5</source>
+		<page>5</page>
+		<spec>Neon Nightslayer</spec>
+		<useskill>Blades</useskill>
+	</weapon>
+
+	<weapon>
+		<id>e7ea5e34-bc04-4af7-8f75-582018e1af13</id>
+		<name>Neon Nightslayer 2H</name>
+		<category>Exotic Blades</category>
+		<type>Melee</type>
+		<conceal>+4</conceal>
+		<accuracy>6</accuracy>
+		<reach>2</reach>
+		<damage>{STR}P(f)</damage>
+		<ap>-10</ap>
+		<mode>0</mode>
+		<avail>16F</avail>
+		<cost>11500</cost>
+		<source>SR5</source>
+		<page>5</page>
+		<spec>Neon Nightslayer</spec>
+		<useskill>Blades</useskill>
+	</weapon>
+
+	<weapon>
+		<id>807afcb7-5463-430e-b0a8-c9b7ea040a2d</id>
+		<name>Neon Nightslayer 2H</name>
+		<category>Exotic Blades</category>
+		<type>Melee</type>
+		<conceal>+4</conceal>
+		<accuracy>6</accuracy>
+		<reach>2</reach>
+		<damage>{STR}P(f)</damage>
+		<ap>-10</ap>
+		<mode>0</mode>
+		<avail>16F</avail>
+		<cost>11500</cost>
+		<source>SR5</source>
+		<page>5</page>
+		<spec>Neon Nightslayer</spec>
+		<useskill>Blades</useskill>
+	</weapon>
+
+	<weapon>
+		<id>e0f8ade0-4a98-466c-9ef4-32382b17d8cf</id>
+		<name>Sling</name>
+		<category>Gear</category>
+		<type>Ranged</type>
+		<conceal>-10</conceal>
+		<accuracy>Physical</accuracy>
+		<reach>0</reach>
+		<damage>({STR}+2)P</damage>
+		<ap>0</ap>
+		<mode>0</mode>
+		<rc>0</rc>
+		<ammo>0</ammo>
+		<avail>0F</avail>
+		<cost>5</cost>
+		<source>SR5</source>
+		<page>5</page>
+		<range>50</range>
+		<spec>Sling</spec>
+		<useskill>Throwing Weapons</useskill>
+	</weapon>
+
+	<weapon>
+		<id>347064b3-d3d3-4641-9967-92f761484453</id>
+		<name>Blue Halo Baton</name>
+		<category>Clubs</category>
+		<type>Melee</type>
+		<conceal>0</conceal>
+		<accuracy>6</accuracy>
+		<reach>2</reach>
+		<damage>({STR}+3)P</damage>
+		<ap>-1</ap>
+		<mode>0</mode>
+		<avail>10R</avail>
+		<cost>2500</cost>
+		<source>SR5</source>
+		<page>5</page>
+		<spec>Batons</spec>
+		<useskill>Clubs</useskill>
+	</weapon>
+
+	<weapon>
+		<id>61a1147f-b16a-4d03-a8ff-558da9eae109</id>
+		<name>Sonic Hammer</name>
+		<category>Clubs</category>
+		<type>Melee</type>
+		<conceal>0</conceal>
+		<accuracy>6</accuracy>
+		<reach>1</reach>
+		<damage>({STR}+1)P</damage>
+		<ap>-3</ap>
+		<mode>0</mode>
+		<avail>10F</avail>
+		<cost>3000</cost>
+		<source>SR5</source>
+		<page>5</page>
+		<spec>Hammer</spec>
+		<useskill>Clubs</useskill>
+	</weapon>
+
+	<weapon>
+		<id>6ae699e8-7a2b-4abf-8164-723150a6ff75</id>
+		<name>Microwire Garrotte</name>
+		<category>Exotic Blades</category>
+		<type>Melee</type>
+		<conceal>0</conceal>
+		<accuracy>5</accuracy>
+		<reach>0</reach>
+		<damage>({STR}+4)P</damage>
+		<ap>-8</ap>
+		<mode>0</mode>
+		<avail>4</avail>
+		<cost>0</cost>
+		<source>SR5</source>
+		<page>5</page>
+		<spec>Microwire Garrotte</spec>
+		<useskill>Blades</useskill>
+	</weapon>
+
+	<weapon>
+		<id>b21b6d7c-1920-4ed1-a2fd-832e47c6c429</id>
+		<name>HK Urban Legend</name>
+		<category>Holdouts</category>
+		<type>Ranged</type>
+		<conceal>-4</conceal>
+		<accuracy>4</accuracy>
+		<damage>5P</damage>
+		<ap>0</ap>
+		<mode>SA</mode>
+		<rc>0</rc>
+		<ammo>4(c)</ammo>
+		<avail>20F</avail>
+		<cost>4000</cost>
+		<source>SR5</source>
+		<page>5</page>
+		<spec>Holdouts</spec>
+		<useskill>Pistols</useskill>,  	  
+		<range>Holdouts</range>  
+	</weapon>
+
+	<weapon>
+		<id>d4c7f82e-5850-485a-94ef-dd02ba6f683a</id>
+		<name>HK Pike 141</name>
+		<category>Assault Rifles</category>
+		<type>Ranged</type>
+		<conceal>+6</conceal>
+		<accuracy>5</accuracy>
+		<damage>9P</damage>
+		<ap>-6</ap>
+		<mode>SA/BF/FA</mode>
+		<rc>-1</rc>
+		<ammo>20(c)</ammo>
+		<avail>8R</avail>
+		<cost>2500</cost>
+		<source>SR5</source>
+		<page>5</page>
+		<spec>Assault Rifles</spec>
+		<useskill>Automatics</useskill>,  	  
+		<range>Automatics</range>  
+	</weapon>
+
+	<weapon>
+		<id>cd7f14bf-8ad3-4dd4-8f4f-e6a58eed7e07</id>
+		<name>Ares Exactitude</name>
+		<category>Assault Rifles</category>
+		<type>Ranged</type>
+		<conceal>+6</conceal>
+		<accuracy>7</accuracy>
+		<damage>6P</damage>
+		<ap>-6</ap>
+		<mode>SA</mode>
+		<rc>5</rc>
+		<ammo>10(c)</ammo>
+		<avail>20R</avail>
+		<cost>8500</cost>
+		<source>SR5</source>
+		<page>5</page>
+		<spec>Semi-Automatics</spec>
+		<useskill>Pistols</useskill>,  	  
+		<range>Light Pistols</range>  
+	</weapon>
+
+	<!-- END Assorted EOTWA2 Weapons -->
+
 	<weapon>
 		<id>d2b0b55b-d3fc-4e08-8d39-3fbdbf1ed286</id>
 		<name>Audex Fang</name>
@@ -998,6 +1521,135 @@
   
   <!-- Accessories -->
 <accessories>
+  <!-- START Assorted EOTWA2 Accessories -->
+
+	<accessory>
+		<id>487ae8d8-f45b-4133-a79f-c831a6b6a651</id>
+		<name>Ultraviolet Flashlight</name>
+		<mount>Top/Under/Side</mount>
+		<avail>2</avail>
+		<cost>150</cost>
+		<source>SR5</source>
+		<page>5</page>
+		<rating>0</rating>
+	</accessory>
+
+	<accessory>
+		<id>5e1835ea-ef7a-48b0-961e-d0df9640f26a</id>
+		<name>Twinned Swords</name>
+		<mount />
+		<required>
+			<weapondetails>
+				<category>Blades</category>
+			</weapondetails>
+		</required>			  
+		<avail>12R</avail>
+		<cost>1500</cost>
+		<source>SR5</source>
+		<page>5</page>
+	</accessory>
+
+	<accessory>
+		<id>958c5aad-cc67-4863-9c3b-341d66ece47d</id>
+		<name>Laser UV Module</name>
+		<mount />	
+		<required>
+			<weapondetails>
+				<category>Laser Weapons</category>
+			</weapondetails>
+		</required>  
+		<avail>16F</avail>
+		<cost>3000</cost>
+		<source>SR5</source>
+		<page>5</page>	  
+	</accessory>
+
+	<accessory>
+		<id>848fa65c-ccf8-4fae-bc2f-5300ef1442de</id>
+		<name>Laser UV Module</name>
+		<mount />	
+		<required>
+			<weapondetails>
+				<category>Laser Weapons</category>	
+			</weapondetails>
+		</required>  
+		<avail>16F</avail>
+		<cost>3000</cost>
+		<source>SR5</source>
+		<page>5</page>	  
+	</accessory>
+
+	<accessory>
+		<id>090b740b-6d90-4233-9d51-32604208f28d</id>
+		<name>Lonestar Pushback</name>
+		<mount>Top/Under</mount>
+		<avail>8R</avail>
+		<cost>800</cost>
+		<source>SR5</source>
+		<page>5</page>
+		<rating>0</rating>
+		<required>
+			<weapondetails>
+				<conceal operation="greaterthan">0</conceal>
+			</weapondetails>
+		</required>
+	</accessory>
+
+	<accessory>
+		<id>d1ab3abe-8a4b-4989-8a02-5356a92444ec</id>
+		<name>Snap-Back System</name>
+		<mount></mount>
+		<avail>14F</avail>
+		<cost>500</cost>
+		<source>SR5</source>
+		<page>5</page>
+		<rating>0</rating>
+		<weaponbonus>
+		<accuracy>-1</accuracy>
+		</weaponbonus>
+		<required>
+			<weapondetails>
+				<category>Thrown Weapons</category>	
+			</weapondetails>
+		</required>
+	</accessory>
+
+	<accessory>
+		<id>e1f5c034-0ffc-43fa-85e2-d3c6d27ebe9c</id>
+		<name>Dawnbreaker Infusion</name>
+		<mount />
+		<required>
+			<weapondetails>
+				<OR>
+					<category>Blades</category>
+					<category>Clubs</category>
+					<category>Unarmed</category>			
+				</OR>
+			</weapondetails>
+		</required>			  
+		<avail>24F</avail>
+		<cost>24000</cost>
+		<source>SR5</source>
+		<page>5</page>
+	</accessory>
+
+	<accessory>
+		<id>00a24760-907a-41f6-b7c7-ba5bfdad2e60</id>
+		<name>Tube Speed Loader</name>
+		<mount />	
+		<required>
+			<weapondetails>
+				<category>Shotguns</category>	
+			</weapondetails>
+		</required>  
+		<avail>2</avail>
+		<cost>75</cost>
+		<source>SR5</source>
+		<page>5</page>	  
+	</accessory>
+
+  <!-- END Assorted EOTWA2 Accessories -->
+
     <accessory>
       <id>24f555f8-d153-4da6-aed1-40dbaa921a9c</id>
       <name>Edge Alignment Optimizers</name>

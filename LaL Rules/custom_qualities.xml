@@ -1352,6 +1352,36 @@
 
 <!--End of the World Almanac-->
 <!-- Mundane Mastery -->
+
+<quality>
+    <id>63257aff-e7fa-448f-833f-4c370d124ac4</id>
+      <name>Master Remains Natural</name>
+      <karma>25</karma>
+      <category>Positive</category>
+	  <doublecareer>False</doublecareer>
+      <bonus>
+        <selectskill>
+          <bonus>1</bonus>
+        </selectskill>
+      </bonus>
+	  <forbidden>
+        <oneof>
+		  <ess grade="Used">0.0001</ess>
+		  <ess grade="Standard">0.0001</ess>
+		  <ess grade="Alphaware">0.0001</ess>
+		  <ess grade="Betaware">0.0001</ess>
+		  <ess grade="Deltaware">0.0001</ess>
+		  <ess grade="Gammaware">0.0001</ess>
+		  <ess grade="Omegaware">0.0001</ess>
+		  <magenabled />
+          <resenabled />
+          <depenabled />
+        </oneof>
+	  </forbidden>
+      <source>SR5</source>
+      <page>5</page>
+</quality>
+
 <quality>
     <id>63257aff-e7fa-448f-833f-4c370d124ac4</id>
       <name>Chemical Attunement</name>
@@ -2506,7 +2536,40 @@
     <page>5</page>
 </quality>
 
+<quality>
+    <id>dc335d03-94aa-409c-bd06-e7167576b0aa</id>
+      <name>Arunian Ripple</name>
+      <karma>10</karma>
+      <category>Positive</category>
+      <source>SR5</source>
+		<required>
+			<allof>
+            <skill>
+              <name>spellcasting</name>
+              <val>8</val>
+            </skill>
+			</allof>
+		</required>	  
+    <page>5</page>
+</quality>
+
 <!-- Awakened Mastery Qualities-->
+
+<quality>
+    <id>d4c7f82e-5850-485a-94ef-dd02ba6f683a</id>
+      <name>Subtle Astral Infiltrator</name>
+      <karma>5</karma>
+      <category>Positive</category>
+	  <canbuywithspellpoints>True</canbuywithspellpoints>
+	  <required>
+		  <allof>
+			<quality>Astral Infiltrator</quality>
+		  </allof>
+	  </required>
+	  <doublecareer>False</doublecareer>
+      <source>SR5</source>
+    <page>5</page>
+</quality>
 
 <quality>
   <id>b1eb7906-0edf-430e-b308-62bd543bd3e3</id>

@@ -4496,6 +4496,115 @@
 	<!-- Normal Vehicle Mods -->
 
     <mod>
+		<id>f0312189-0da6-4fe0-8a0d-40f56db1a0b2</id>
+		<name>VAPE Scaffolding</name>
+		<page>5</page>
+		<source>SR5</source>
+		<avail>6</avail>
+		<category>Body</category>
+		<cost>5000</cost>
+		<slots>2</slots>
+		<notes>Add VAPEs to the vehicle itself</notes>
+    </mod>
+
+    <mod>
+      <id>785c47bc-ee42-46d4-a07d-29c7fb36e2db</id>
+      <name>Fashion VAPEs</name>
+      <page>5</page>
+      <source>SR5</source>
+      <avail>6</avail>
+      <category>Body</category>
+      <cost>100*Body</cost>
+      <rating>2</rating>
+      <slots>0</slots>
+    </mod>
+
+    <mod>
+      <id>0f1538f1-56e9-4b49-8d8a-888f2b99a5b2</id>
+      <name>Civilian VAPEs</name>
+      <page>5</page>
+      <source>SR5</source>
+      <avail>6</avail>
+      <category>Body</category>
+      <cost>150*Body</cost>
+      <rating>2</rating>
+      <slots>0</slots>
+      <required>
+        <vehicledetails>
+          <body operation="morethanequals">6</body>
+        </vehicledetails>
+      </required>
+    </mod>
+
+    <mod>
+      <id>3a408bfd-afc5-4d8f-a0b8-7af9ab47de38</id>
+      <name>Corpsec VAPEs</name>
+      <page>5</page>
+      <source>SR5</source>
+      <avail>6</avail>
+      <category>Body</category>
+      <cost>200*Body</cost>
+      <rating>2</rating>
+      <slots>0</slots>
+      <required>
+        <vehicledetails>
+          <body operation="morethanequals">9</body>
+        </vehicledetails>
+      </required>
+    </mod>
+
+    <mod>
+      <id>b94a2fab-ad3e-4327-b6b6-8f12d2f5c786</id>
+      <name>Stealth Corpsec VAPEs</name>
+      <page>5</page>
+      <source>SR5</source>
+      <avail>6</avail>
+      <category>Body</category>
+      <cost>300*Body</cost>
+      <rating>2</rating>
+      <slots>0</slots>
+      <required>
+        <vehicledetails>
+          <body operation="morethanequals">9</body>
+        </vehicledetails>
+      </required>
+    </mod>
+
+    <mod>
+      <id>2ea0587b-c62c-4280-b03e-4cbade908f45</id>
+      <name>Milspec VAPEs</name>
+      <page>5</page>
+      <source>SR5</source>
+      <avail>6</avail>
+      <category>Body</category>
+      <cost>250*Body</cost>
+      <rating>2</rating>
+      <slots>0</slots>
+      <required>
+        <vehicledetails>
+          <body operation="morethanequals">16</body>
+        </vehicledetails>
+      </required>
+    </mod>
+
+    <mod>
+      <id>fd194747-f023-4a10-b557-2f0e40b0487b</id>
+      <name>Stealth Milspec VAPEs</name>
+      <page>5</page>
+      <source>SR5</source>
+      <avail>6</avail>
+      <category>Body</category>
+      <cost>350	*Body</cost>
+      <rating>2</rating>
+      <slots>0</slots>
+      <required>
+        <vehicledetails>
+          <body operation="morethanequals">16</body>
+        </vehicledetails>
+      </required>
+    </mod>
+
+    <mod>
 		<id>4341e055-e9c5-49fd-a0bb-809f6632f2c5</id>
 		<name>Special Armor Modification: Grey Mana</name>
 		<page>5</page>

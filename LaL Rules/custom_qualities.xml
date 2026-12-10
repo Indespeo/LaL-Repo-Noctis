@@ -3345,6 +3345,36 @@
 	<!-- Additional Positive SURGE Qualities -->
 
 	<quality>
+      <id>645c31b0-e684-461e-9f34-4cc0b3f984c7</id>
+      <name>Taur Body</name>
+      <karma>15</karma>
+      <category>Positive</category>
+      <metagenic>True</metagenic>
+      <required>
+        <oneof>
+          <quality>Changeling (Class I SURGE)</qua lity>
+          <quality>Changeling (Class II SURGE)</quality>
+          <quality>Changeling (Class III SURGE)</quality>
+        </oneof>
+      </required>
+	  <forbidden>
+		<quality>Satyr Legs</quality>
+		<quality>Celerity</quality>
+		<quality>Lamia Body</quality>
+	  </forbidden>
+	  <bonus>
+	    <movementreplace>
+          <category>Ground</category>
+          <speed>run</speed>
+          <val>6</val>
+        </movementreplace>
+      </bonus>
+      <metagenic>True</metagenic>
+      <source>SR5</source>
+      <page>5</page>
+    </quality>
+
+	<quality>
       <id>0d4115c1-df81-4fe1-a176-19e871712b19</id>
       <name>Lone Mutation</name>
       <karma>5</karma>

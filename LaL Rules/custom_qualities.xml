@@ -1295,6 +1295,24 @@
 </quality>
 
 <quality>
+	<id>6f108733-2883-4396-8705-3276fd6901d7</id>
+	<name>Billy Bully</name>
+	<karma>4</karma>
+	<category>Positive</category>
+	<required>
+		<allof>
+          <skill>
+            <name>Clubs</name>
+            <val>4</val>
+          </skill>
+		</allof>
+	</required>
+    <limit>4</limit>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
 	<id>de967e63-a1c6-45bc-8396-b0ca46e39e32</id>
 	<name>Nomad</name>
 	<karma>10</karma>

@@ -3352,7 +3352,7 @@
       <metagenic>True</metagenic>
       <required>
         <oneof>
-          <quality>Changeling (Class I SURGE)</qua lity>
+          <quality>Changeling (Class I SURGE)</quality>
           <quality>Changeling (Class II SURGE)</quality>
           <quality>Changeling (Class III SURGE)</quality>
         </oneof>

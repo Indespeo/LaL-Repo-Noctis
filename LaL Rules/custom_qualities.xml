@@ -1313,6 +1313,42 @@
 </quality>
 
 <quality>
+	<id>9eef1ed5-21ea-4041-8c92-2028fe97af23</id>
+	<name>Free Runner</name>
+	<karma>8</karma>
+	<category>Positive</category>
+	<required>
+		<allof>
+		  <quality>Natural Athlete</quality>
+          <skill>
+            <name>Gymnastics</name>
+            <val>6</val>
+          </skill>
+          <skill>
+            <name>Running</name>
+            <val>6</val>
+          </skill>
+          <skill>
+            <name>Swimming</name>
+            <val>6</val>
+          </skill>
+		</allof>
+		<oneof>
+			<martialart>Parkour</martialart>
+			<martialart>Urban Brawl Parkour</martialart>
+		</oneof>
+		<oneof>
+			<martialtechnique>Kip-Up</martialtechnique>
+			<martialtechnique>Leaping Mantis</martialtechnique>
+			<martialtechnique>Monkey Climb</martialtechnique>
+			<martialtechnique>Rolling Cloud</martialtechnique>
+		</oneof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+<quality>
 	<id>de967e63-a1c6-45bc-8396-b0ca46e39e32</id>
 	<name>Nomad</name>
 	<karma>10</karma>

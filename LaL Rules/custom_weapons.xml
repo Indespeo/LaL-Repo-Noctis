@@ -1570,21 +1570,6 @@
 	</accessory>
 
 	<accessory>
-		<id>848fa65c-ccf8-4fae-bc2f-5300ef1442de</id>
-		<name>Laser UV Module</name>
-		<mount />	
-		<required>
-			<weapondetails>
-				<category>Laser Weapons</category>	
-			</weapondetails>
-		</required>  
-		<avail>16F</avail>
-		<cost>3000</cost>
-		<source>SR5</source>
-		<page>5</page>	  
-	</accessory>
-
-	<accessory>
 		<id>090b740b-6d90-4233-9d51-32604208f28d</id>
 		<name>Lonestar Pushback</name>
 		<mount>Top/Under</mount>

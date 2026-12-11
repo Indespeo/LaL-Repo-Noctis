@@ -97,6 +97,45 @@
 		  <notes>Ballistic Shield (Cyberware) has to be added manually.</notes>
 		</cyberware>
 
+
+				<cyberware>
+		  <id>6602af99-6693-418d-a112-41ef7f3cbded</id>
+		  <name>Gecko Tips/Gecko Sole</name>
+		  <limit>{arm}</limit>
+		  <category>Cyberlimb Enhancement</category>
+		  <ess>0.2</ess>
+		  <capacity>[1]</capacity>
+		  <avail>8R</avail>
+		  <cost>500</cost>
+		  <source>SR5</source>
+		  <page>5</page>
+		  <blocksmounts>wrist,elbow,shoulder</blocksmounts>
+		  <required>
+			<parentdetails>
+			  <OR>
+				<NONE />
+				<name operation="contains">Full Arm</name>
+				<name operation="contains">Lower Arm</name>
+				<name operation="contains">Drone Arm</name>
+			  </OR>
+			</parentdetails>
+		  </required>
+		  <notes>May require manual installation</notes>
+		</cyberware>
+
+	<cyberware>
+		<id>b9e0cb08-7a65-4bc3-b3fc-4192aa05310b</id>
+		<name>Biogene Bionic Heart</name>
+		<category>Bodyware</category>
+		<ess>0.5</ess>
+		<capacity>0</capacity>
+		<avail>4</avail>
+		<cost>8000</cost>
+		<rating>0</rating>
+		<source>SR5</source>
+		<page>5</page>
+	</cyberware>
+		
 	    <cyberware>
 	      <id>0b0f5a50-4136-43c9-b019-de06b1128115</id>
 	      <name>Keypad Sequencing Fingers</name>

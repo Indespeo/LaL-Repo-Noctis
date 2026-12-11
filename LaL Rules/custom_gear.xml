@@ -33,6 +33,17 @@
 	</gear>
 
 	<gear>
+      <id>d968c7d3-7e2b-4b33-b235-adfc101a3179</id>
+      <name>ArmoredSaddle</name>
+      <category>Survival Gear</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>14T</avail>
+      <cost>5500</cost>
+	</gear>
+
+	<gear>
       <id>687bfd08-bf6e-492b-b693-2ea12e2cfdbb</id>
       <name>Saddle Bird-chute</name>
       <category>Survival Gear</category>

@@ -4537,6 +4537,59 @@
     </mod>
 
     <mod>
+      <id>0f1538f1-56e9-4b49-8d8a-888f2b99a5b2</id>
+      <name>Civilian VAPEs</name>
+      <page>5</page>
+      <source>SR5</source>
+      <avail>6</avail>
+      <category>Body</category>
+      <cost>150*Body</cost>
+      <rating>2</rating>
+      <slots>0</slots>
+      <required>
+        <vehicledetails>
+			<OR>
+				<body>6</body>
+				<body>7</body>
+				<body>8</body>
+				<body>9</body>
+				<body>10</body>
+				<body>11</body>
+				<body>12</body>
+				<body>13</body>
+				<body>14</body>
+				<body>15</body>
+				<body>16</body>
+				<body>17</body>
+				<body>18</body>
+				<body>19</body>
+				<body>20</body>
+				<body>21</body>
+				<body>22</body>
+				<body>23</body>
+				<body>24</body>
+				<body>25</body>
+				<body>26</body>
+				<body>27</body>
+				<body>28</body>
+				<body>29</body>
+				<body>30</body>
+				<body>31</body>
+				<body>32</body>
+				<body>33</body>
+				<body>34</body>
+				<body>35</body>
+				<body>36</body>
+				<body>37</body>
+				<body>38</body>
+				<body>39</body>
+				<body>40</body>
+			</OR>
+        </vehicledetails>
+      </required>
+    </mod>
+
+    <mod>
       <id>3a408bfd-afc5-4d8f-a0b8-7af9ab47de38</id>
       <name>Corpsec VAPEs</name>
       <page>5</page>
@@ -4548,7 +4601,40 @@
       <slots>0</slots>
       <required>
         <vehicledetails>
-          <body operation="morethanequals">9</body>
+			<OR>
+				<body>9</body>
+				<body>10</body>
+				<body>11</body>
+				<body>12</body>
+				<body>13</body>
+				<body>14</body>
+				<body>15</body>
+				<body>16</body>
+				<body>17</body>
+				<body>18</body>
+				<body>19</body>
+				<body>20</body>
+				<body>21</body>
+				<body>22</body>
+				<body>23</body>
+				<body>24</body>
+				<body>25</body>
+				<body>26</body>
+				<body>27</body>
+				<body>28</body>
+				<body>29</body>
+				<body>30</body>
+				<body>31</body>
+				<body>32</body>
+				<body>33</body>
+				<body>34</body>
+				<body>35</body>
+				<body>36</body>
+				<body>37</body>
+				<body>38</body>
+				<body>39</body>
+				<body>40</body>
+			</OR>
         </vehicledetails>
       </required>
     </mod>
@@ -4565,7 +4651,40 @@
       <slots>0</slots>
       <required>
         <vehicledetails>
-          <body operation="morethanequals">9</body>
+			<OR>
+				<body>9</body>
+				<body>10</body>
+				<body>11</body>
+				<body>12</body>
+				<body>13</body>
+				<body>14</body>
+				<body>15</body>
+				<body>16</body>
+				<body>17</body>
+				<body>18</body>
+				<body>19</body>
+				<body>20</body>
+				<body>21</body>
+				<body>22</body>
+				<body>23</body>
+				<body>24</body>
+				<body>25</body>
+				<body>26</body>
+				<body>27</body>
+				<body>28</body>
+				<body>29</body>
+				<body>30</body>
+				<body>31</body>
+				<body>32</body>
+				<body>33</body>
+				<body>34</body>
+				<body>35</body>
+				<body>36</body>
+				<body>37</body>
+				<body>38</body>
+				<body>39</body>
+				<body>40</body>
+			</OR>
         </vehicledetails>
       </required>
     </mod>
@@ -4582,7 +4701,33 @@
       <slots>0</slots>
       <required>
         <vehicledetails>
-          <body operation="morethanequals">16</body>
+			<OR>
+				<body>16</body>
+				<body>17</body>
+				<body>18</body>
+				<body>19</body>
+				<body>20</body>
+				<body>21</body>
+				<body>22</body>
+				<body>23</body>
+				<body>24</body>
+				<body>25</body>
+				<body>26</body>
+				<body>27</body>
+				<body>28</body>
+				<body>29</body>
+				<body>30</body>
+				<body>31</body>
+				<body>32</body>
+				<body>33</body>
+				<body>34</body>
+				<body>35</body>
+				<body>36</body>
+				<body>37</body>
+				<body>38</body>
+				<body>39</body>
+				<body>40</body>
+			</OR>
         </vehicledetails>
       </required>
     </mod>
@@ -4599,7 +4744,33 @@
       <slots>0</slots>
       <required>
         <vehicledetails>
-          <body operation="morethanequals">16</body>
+			<OR>
+				<body>16</body>
+				<body>17</body>
+				<body>18</body>
+				<body>19</body>
+				<body>20</body>
+				<body>21</body>
+				<body>22</body>
+				<body>23</body>
+				<body>24</body>
+				<body>25</body>
+				<body>26</body>
+				<body>27</body>
+				<body>28</body>
+				<body>29</body>
+				<body>30</body>
+				<body>31</body>
+				<body>32</body>
+				<body>33</body>
+				<body>34</body>
+				<body>35</body>
+				<body>36</body>
+				<body>37</body>
+				<body>38</body>
+				<body>39</body>
+				<body>40</body>
+			</OR>
         </vehicledetails>
       </required>
     </mod>

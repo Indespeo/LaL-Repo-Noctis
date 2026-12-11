@@ -25,7 +25,8 @@
   <weapons>
 
 	<!-- START Assorted EOTWA2 Weapons -->
-	<id>8a4958cc-00f3-4fef-9ad0-828e3ddfac15</id>
+	<weapon>
+		<id>8a4958cc-00f3-4fef-9ad0-828e3ddfac15</id>
 		<name>Ares Hyperborean Fire Extinguisher </name>
 		<category>Flamethrowers</category>
 		<type>Ranged</type>

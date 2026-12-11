@@ -501,13 +501,6 @@
 	<category>Positive</category>
 	<doublecareer>False</doublecareer>
 	<limit>5</limit>
-	<forbidden>
-		<oneof>
-			<magenabled/>
-			<resenabled/>
-			<depenabled/>
-		</oneof>
-	</forbidden>
 	<required>
 		<allof>
 			<quality>Handyman</quality>
@@ -1001,7 +994,7 @@
 
 <quality>
 	<id>d804dd96-b2ec-45fd-b5aa-0c78d87ace82</id>
-	<name>Atmospheric Tunnelling</name>
+	<name>Stalwart Companion</name>
 	<karma>15</karma>
 	<category>Positive</category>
 	<required>
@@ -1046,7 +1039,8 @@
 		</allof>
 	</required>
 	<source>SR5</source>
-<page>5</page>
+	<page>5</page>
+</quality>
 
 <quality>
 	<id>6a64e57b-5a17-4e06-9c97-70605e23d9a2</id>
@@ -1065,7 +1059,7 @@
 <quality>
 	<id>51620c67-9447-4961-b5cb-05fd56f27683</id>
 	<name>Crystalline Integration</name>
-	<karma>5</karma>
+	<karma>25</karma>
 	<category>Positive</category>
 	<required>
 		<allof>
@@ -1222,7 +1216,7 @@
 <quality>
 	<id>17c7e79b-de37-4548-9f30-a443f8ed6109</id>
 	<name>Echoes of the Astral Beast</name>
-	<karma>5</karma>
+	<karma>10</karma>
 	<doublecareer>False</doublecareer>
 	<category>Positive</category>
 	<required>
@@ -4376,7 +4370,7 @@
 <quality>
 	<id>84646ee0-bd10-4114-b3e2-037d70cac02f</id>
 	<name>Born This Way</name>
-	<karma>-4</karma>
+	<karma>-5</karma>
 	<category>Negative</category>
 	<limit>False</limit>
 	<required>

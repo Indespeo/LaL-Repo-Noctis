@@ -1924,6 +1924,32 @@
       <useskill>Throwing Weapons</useskill>
     </weapon>	
 
+<gear>
+	<id>ee286266-669e-4c13-bb57-3543f61ec678</id>
+	<name>Arrow: Shattering Shaft</name>
+	<category>Ammunition</category>
+	<rating>12</rating>
+	<source>SR5</source>
+	<page>5</page>
+	<avail>13</avail>
+	<cost>(Rating * 30)</cost>
+	<costfor>1</costfor>
+	<ammoforweapontype>bow</ammoforweapontype>
+</gear>
+
+<gear>
+	<id>58113868-5bcb-4630-87c8-994ad6cc66f4</id>
+	<name>Bolt: Shattering Shaft</name>
+	<category>Ammunition</category>
+	<rating>0</rating>
+	<source>SR5</source>
+	<page>5</page>
+	<avail>13</avail>
+	<cost>(Rating * 30)</cost>
+	<costfor>1</costfor>
+	<ammoforweapontype>bow</ammoforweapontype>
+</gear>
+
 <!-- Vehicle Weapons	
 
     <weapon>

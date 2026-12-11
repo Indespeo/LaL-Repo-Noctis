@@ -409,25 +409,6 @@
 	</weapon>
 
 	<weapon>
-		<id>807afcb7-5463-430e-b0a8-c9b7ea040a2d</id>
-		<name>Neon Nightslayer 2H</name>
-		<category>Exotic Blades</category>
-		<type>Melee</type>
-		<conceal>+4</conceal>
-		<accuracy>6</accuracy>
-		<reach>2</reach>
-		<damage>{STR}P(f)</damage>
-		<ap>-10</ap>
-		<mode>0</mode>
-		<avail>16F</avail>
-		<cost>11500</cost>
-		<source>SR5</source>
-		<page>5</page>
-		<spec>Neon Nightslayer</spec>
-		<useskill>Blades</useskill>
-	</weapon>
-
-	<weapon>
 		<id>e0f8ade0-4a98-466c-9ef4-32382b17d8cf</id>
 		<name>Sling</name>
 		<category>Gear</category>

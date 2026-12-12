@@ -1294,12 +1294,12 @@
 	<karma>4</karma>
 	<category>Positive</category>
 	<required>
-		<allof>
+		<oneof>
           <skill>
             <name>Clubs</name>
             <val>4</val>
           </skill>
-		</allof>
+		</oneof>
 	</required>
     <limit>4</limit>
 	<source>SR5</source>

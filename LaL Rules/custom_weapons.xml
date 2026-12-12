@@ -118,7 +118,7 @@
 	<weapon>
 		<id>f917aef4-720a-41a5-9d1e-d47e041a58f8</id>
 		<name>Monoedge Gyro-scythe</name>
-		<category>Ammunition</category>
+		<category>Gear</category>
 		<type>Ranged</type>
 		<conceal>-4</conceal>
 		<accuracy>Physical</accuracy>

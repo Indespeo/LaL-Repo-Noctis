@@ -73,6 +73,24 @@
 	<page>5</page>
 </quality>
 
+
+<quality>
+	<id>d6b13981-fbc0-4cfe-a1d1-81434d73e5c7</id>
+	<name>The Master Remains Natural</name>
+	<karma>25</karma>
+	<category>Positive</category>
+	<doublecareer>False</doublecareer>
+	<forbidden>
+		<oneof>
+			<magenabled/>
+			<resenabled/>
+			<depenabled/>
+		</oneof>
+	</forbidden>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
 <quality>
 	<id>d6b13981-fbc0-4cfe-a1d1-81434d73e5c7</id>
 	<name>I Shot First </name>

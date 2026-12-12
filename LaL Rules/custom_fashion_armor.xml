@@ -202,26 +202,6 @@
       <source>SR5</source>
       <page>5</page>
     </armor>
-    	<armor>
-		<id>0c0f8152-04eb-4db7-857c-f0139a4f027b</id>
-		<name>Chroma-Cling Interface Helmet </name>
-		<category>Armor/category>
-		<armor>+2</armor>
-		<armorcapacity>6</armorcapacity>
-		<avail>13R</avail>
-		<cost>100</cost>
-		<mods>
-			<name>Custom Fit</name>
-			<name>Electrochromatic Clothing</name>
-			<name>Faraday Pocket</name>
-			<name>Biofiber Pocket</name>
-			<name>Gear Access</name>
-			<name>Biomonitor</name>
-		</mods>
-		<source>SR5</source>
-		<page>5</page>
-	</armor>
-  </armors>
   <mods> 
     <mod>
       <id>981a3e4b-18ca-48a2-8183-669be3b31ac2</id>

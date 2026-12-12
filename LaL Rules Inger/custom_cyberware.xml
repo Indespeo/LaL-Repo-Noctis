@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!--This file is part of Chummer5a.
+
+    Chummer5a is free software: you can redistribute it and/or modify
+    it under the terms of the GNU General Public License as published by
+    the Free Software Foundation, either version 3 of the License, or
+    (at your option) any later version.
+
+    Chummer5a is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU General Public License for more details.
+
+    You should have received a copy of the GNU General Public License
+    along with Chummer5a.  If not, see <http://www.gnu.org/licenses/>.
+
+    You can obtain the full source code for Chummer5a at
+    https://github.com/chummer5a/chummer5a
+-->
+<chummer>
+	<cyberwares>
+
+	<cyberware>
+		<id>4eeaaadc-61f6-475f-a33d-95395593ecc4</id>
+		<name>Implanted RCC</name>
+		<limit>False</limit>
+		<category>Headware</category>
+		<ess>0.6</ess>
+		<capacity>[5]</capacity>
+		<avail>8R</avail>
+		<cost>8000 + RCC</cost>
+		<source>SR5</source>
+		<page>5</page>
+	</cyberware>
+
+	<cyberware>
+		<id>cd025a86-4ccf-4dae-ab92-a157c83812c1</id>
+		<name>Gastric Pulverizer</name>
+		<limit>False</limit>
+		<category>Bodyware</category>
+		<ess>0.2</ess>
+		<avail>8R</avail>
+		<cost>2000</cost>
+		<source>SR5</source>
+		<page>5</page>
+	</cyberware>
+
+		<cyberware>
+		  <id>29679a2b-c231-4d07-a279-e14c1f5f79ba</id>
+		  <name>Offline Marksman Suite</name>
+		  <category>Headware</category>
+		  <inheritattributes />
+		  <ess>0.25</ess>
+		  <capacity>0</capacity>
+		  <avail>12R</avail>
+		  <cost>10000</cost>
+		  <source>SR5</source>
+		  <page>5</page>
+		  <required>
+			<allof>
+			  <cyberware>Cybereyes Basic System</cyberware>
+			  <cyberware>Cyberears</cyberware>
+			  <cyberware>Internal Router</cyberware>
+			  <cyberware>Math SPU</cyberware>
+			  <cyberware>Orientation System</cyberware>
+			  <cyberware>Smartlink</cyberware>
+			</allof>
+			<oneof>
+			  <cyberware>Datajack</cyberware>
+			  <cyberware>Datajack Plus</cyberware>
+			</oneof>
+		  </required>
+		</cyberware>
+
+		<cyberware>
+		  <id>7e731946-cc35-49e8-8a66-851cf4e3e8f4</id>
+		  <name>Ballistic Shield</name>
+		  <limit>{arm}</limit>
+		  <category>Cyberlimb Enhancement</category>
+		  <ess>0.5</ess>
+		  <capacity>[10]</capacity>
+		  <avail>12R</avail>
+		  <cost>2000</cost>
+		  <source>SR5</source>
+		  <page>5</page>
+		  <blocksmounts>wrist,elbow,shoulder</blocksmounts>
+		  <required>
+			<parentdetails>
+			  <OR>
+				<NONE />
+				<name operation="contains">Full Arm</name>
+				<name operation="contains">Lower Arm</name>
+				<name operation="contains">Drone Arm</name>
+			  </OR>
+			</parentdetails>
+		  </required>
+		  <notes>Ballistic Shield (Cyberware) has to be added manually.</notes>
+		</cyberware>
+
+		<cyberware>
+		  <id>0b0f5a50-4136-43c9-b019-de06b1128115</id>
+		  <name>Keypad Sequencing Fingers</name>
+		  <limit>{arm}</limit>
+		  <category>Cyberlimb Enhancement</category>
+		  <ess>0.3</ess>
+		  <capacity>[4]</capacity>
+		  <avail>(Rating * 4)F</avail>
+		  <cost>Rating * 1000</cost>
+		  <source>SR5</source>
+		  <page>5</page>
+		  <blocksmounts>wrist,elbow,shoulder</blocksmounts>
+		  <required>
+			<parentdetails>
+			  <OR>
+				<NONE />
+				<name operation="contains">Full Arm</name>
+				<name operation="contains">Lower Arm</name>
+				<name operation="contains">Hand</name>
+				<name operation="contains">Drone Arm</name>
+			  </OR>
+			</parentdetails>
+		  </required>
+		<rating>6</rating>
+		</cyberware>
+
+		<cyberware>
+			<id>0cc3dea9-c47f-457a-a42f-31f1d388493a</id>
+			<name>W.I.N.G.S</name>
+			<limit>False</limit>
+			<category>Bodyware</category>
+			<ess>2.00</ess>
+			<capacity>[6]</capacity>
+			<avail>14</avail>
+			<cost>50000</cost>
+			<source>SR5</source>
+			<page>5</page>
+			<requireparent />
+			<required>
+				<parentdetails>
+				<OR>
+					<name>Obvious Torso</name>
+					<name>Synthetic Torso</name>
+				</OR>
+				</parentdetails>
+			</required>
+		</cyberware>
+
+		<cyberware>
+		<id>7854712f-9d78-47b5-9aaf-4cc92881e297</id>
+		<name>EVO I.C.E.P.I.C.K.</name>
+		<limit>False</limit>
+		<category>Cyber Implant Weapon</category>
+		<ess>0.00</ess>
+		<capacity>[4]</capacity>
+		<avail>16F</avail>
+		<cost>10000</cost>
+		<source>SR5</source>
+		<page>5</page>
+		<addweapon>EVO I.C.E.P.I.C.K.</addweapon>
+		<allowsubsystems>
+			<category>Cyber Implant Weapon Accessory</category>
+		</allowsubsystems>
+		</cyberware>
+		
+		<cyberware>
+		<id>a0cc0141-a36b-4633-a9c8-e458149b1096</id>
+		<name>Mitsuhama Retrorocket Ascent System</name>
+		<limit>False</limit>
+      <category>Cyberlimb Accessory</category>
+		<ess>0.00</ess>
+		<capacity>[2]</capacity>
+		<avail>10</avail>
+		<cost>5000</cost>
+		<source>SR5</source>
+		<page>5</page>
+		</cyberware>
+
+		<cyberware>
+		<id>d4fa7db8-3d8c-4d79-8b9b-3ce1d0bc754b</id>
+		<name>ARES Daybreak</name>
+		<limit>False</limit>
+		<category>Cyber Implant Weapon</category>
+		<ess>0.50</ess>
+		<capacity>[4]</capacity>
+		<avail>22F</avail>
+		<cost>42000</cost>
+		<source>SR5</source>
+		<page>5</page>
+		<addweapon>ARES Daybreak</addweapon>
+		<allowsubsystems>
+			<category>Cyber Implant Weapon Accessory</category>
+		</allowsubsystems>
+		</cyberware>
+		
+		<cyberware>
+		<id>28056dd2-6349-497a-b604-71a31740de66</id>
+		<name>Horizon SHELLSHOCK</name>
+		<limit>False</limit>
+		<category>Headware</category>
+		<ess>0.30</ess>
+		<capacity>[1]</capacity>
+		<avail>22F</avail>
+		<cost>20000</cost>
+		<source>SR5</source>
+		<page>5</page>
+		<addweapon>Horizon SHELLSHOCK</addweapon>
+		<allowsubsystems>
+			<category>Cyber Implant Weapon Accessory</category>
+		</allowsubsystems>
+		</cyberware>
+
+	<cyberware>
+		<id>4c131482-3f01-490f-bade-f261f63995f6</id>
+		<name>Legion-Link</name>
+		<limit>False</limit>
+		<category>Headware</category>
+	  <required>
+	  <allof>
+		<cyberware>
+		<name>Control Rig</name>
+		</cyberware>
+	  </allof>
+	  </required>		
+		<ess>0.5</ess>
+		<capacity>[4]</capacity>
+		<avail>12R</avail>
+		<cost>100000</cost>
+		<source>SR5</source>
+		<page>5</page>
+		</cyberware>			
+
+    <cyberware>
+      <id>12c08a4b-0029-47f2-a9a4-18bcb353d651</id>
+      <name>Small Cybermount</name>
+      <category>Cyberlimb Enhancement</category>
+      <ess>0.5</ess>
+      <capacity>[9]</capacity>
+      <avail>12R</avail>
+      <cost>9000</cost>
+      <source>SR5</source>
+      <page>5</page>
+    </cyberware>
+	
+    <cyberware>
+      <id>1ec77330-b376-47e5-a590-91bffb3340ab</id>
+      <name>Mini Cybermount</name>
+      <category>Cyberlimb Enhancement</category>
+      <ess>0.3</ess>
+      <capacity>[6]</capacity>
+      <avail>12R</avail>
+      <cost>6000</cost>
+      <source>SR5</source>
+      <page>5</page>
+    </cyberware>	
+
+    <cyberware>
+      <id>6f6cb305-0dc9-4810-9c27-36fabfa74649</id>
+      <name>Micro Cybermount</name>
+      <category>Cyberlimb Enhancement</category>
+      <ess>0.2</ess>
+      <capacity>[3]</capacity>
+      <avail>12R</avail>
+      <cost>3000</cost>
+      <source>SR5</source>
+      <page>5</page>
+    </cyberware>
+		
+	</cyberwares>	
+</chummer>

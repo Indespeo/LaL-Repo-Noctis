@@ -1,0 +1,1034 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!--This file is part of Chummer5a.
+
+    Chummer5a is free software: you can redistribute it and/or modify
+    it under the terms of the GNU General Public License as published by
+    the Free Software Foundation, either version 3 of the License, or
+    (at your option) any later version.
+
+    Chummer5a is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU General Public License for more details.
+
+    You should have received a copy of the GNU General Public License
+    along with Chummer5a.  If not, see <http://www.gnu.org/licenses/>.
+
+    You can obtain the full source code for Chummer5a at
+    https://github.com/chummer5a/chummer5a
+-->
+<chummer>
+	<gears>
+
+	<!-- Assorted EOTWA2 -->
+	<gear>
+      <id>e629c107-9f4d-411a-969e-5d970a6e8e75</id>
+      <name>Saddle</name>
+      <category>Survival Gear</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>8</avail>
+      <cost>3500</cost>
+	</gear>
+
+	<gear>
+      <id>687bfd08-bf6e-492b-b693-2ea12e2cfdbb</id>
+      <name>Saddle Bird-chute</name>
+      <category>Survival Gear</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>8</avail>
+      <cost>2500</cost>
+	</gear>
+
+	<gear>
+      <id>6723748f-5e54-4b35-82b3-9d01d0b448dd</id>
+      <name>Assisted Ascension Gear</name>
+      <category>Survival Gear</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>12R</avail>
+      <cost>500</cost>
+	</gear>
+
+	<gear>
+      <id>2bae9d30-cf8c-4b7a-966e-144774fb4b03</id>
+      <name>Ares V-Grav</name>
+      <category>Survival Gear</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>18F</avail>
+      <cost>8000</cost>
+	</gear>
+
+	<gear>
+      <id>9c55e0ad-4e18-40ce-b879-aadd9f2c70df</id>
+      <name>Rappelling Clips</name>
+      <category>Survival Gear</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>14F</avail>
+      <cost>200</cost>
+	</gear>
+
+	<gear>
+      <id>fa421f48-4774-4eb8-9252-28cdb94cf15e</id>
+      <name>Leech Construct</name>
+      <category>Survival Gear</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>5</avail>
+      <cost>300</cost>
+	</gear>
+
+	<gear>
+      <id>31b43407-d88b-4c98-af8b-4b9d62034963</id>
+      <name>Target Explosives</name>
+      <category>Explosives</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>4</avail>
+      <cost>100</cost>
+	</gear>
+
+	<gear>
+      <id>7f113072-517f-4218-b2dc-d071d9c6b909</id>
+      <name>Target Explosives (Home Cooked)</name>
+      <category>Explosives</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>4</avail>
+      <cost>100</cost>
+	</gear>
+
+	<gear>
+      <id>cd65570f-8966-438a-bbb5-f8303ad54fd1</id>
+      <name>Ammo: Death Fire Sands</name>
+      <category>Ammunition</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>14</avail>
+      <cost>500</cost>
+      <costfor>10</costfor>
+    </gear>
+
+	<gear>
+      <id>1f1740e5-ab1b-44a9-82e7-db0a19f3c6b9</id>
+      <name>Ammo: Grenade Arrow</name>
+      <category>Ammunition</category>
+      <rating>12</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>As minigrenade +2</avail>
+      <cost>(Rating * 25</cost>
+      <costfor>1</costfor>
+      <ammoforweapontype>bow</ammoforweapontype>
+    </gear>
+
+	<gear>
+      <id>2d0023a0-35eb-4ae9-872f-565ac7e4a04f</id>
+      <name>Crackshot Arms Regulator Gun Gauntlet</name>
+      <category>Tools of the Trade</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>10R</avail>
+      <cost>850</cost>
+    </gear>
+
+    <gear>
+      <id>008721db-4865-49e5-b94d-90c337fd6425</id>
+      <name>Ammo: Anti-Personnel Rounds</name>
+      <category>Ammunition</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>15F</avail>
+      <cost>1000</cost>
+      <costfor>10</costfor>
+      <weaponbonus>
+        <ap>+5</ap>
+	<damage>+2</damage>
+      </weaponbonus>	  
+      <ammoforweapontype>cannon</ammoforweapontype>
+    </gear>	
+
+	<gear>
+      <id>f917aef4-720a-41a5-9d1e-d47e041a58f8</id>
+      <name>Monoedge Gyro-scythe</name>
+      <category>Ammunition</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>16F</avail>
+      <addweapon>Monoedge Gyro-scythe</addweapon>
+      <cost>500</cost>
+    </gear>
+
+    <gear>
+      <id>3ebc193c-534b-461e-a78b-25a263cf3adc</id>
+      <name>Sunburst Infusion</name>
+      <category>Ammunition</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>5R</avail>
+      <addweapon>Sunburst Infusion</addweapon>
+      <cost>5000</cost>
+      <costfor>1</costfor>
+    </gear>
+
+	<gear>
+		  <id>19a0001b-45db-4b3e-880d-be69424e0324</id>
+		  <name>LoneStar QuikCatch Restraints (Plastic)</name>
+		  <category>Security Devices</category>
+		  <rating>0</rating>
+		  <source>SR5</source>
+		  <page>5</page>
+		  <avail>4R</avail>
+		  <cost>15</cost>
+		  <costfor>10</costfor>
+	</gear>
+
+	<gear>
+		  <id>d468d320-f6d0-42d2-85cc-47fa1fdaf2e3</id>
+		  <name>LoneStar QuikCatch Restraints (Metal)</name>
+		  <category>Security Devices</category>
+		  <rating>0</rating>
+		  <source>SR5</source>
+		  <page>5</page>
+		  <avail>4R</avail>
+		  <cost>60</cost>
+	</gear>
+
+	<gear>
+		  <id>ef30f135-ebbc-4a06-8f76-7bcd1ee7e41b</id>
+		  <name>LoneStar QuikCatch Restraints (Plasteel)</name>
+		  <category>Security Devices</category>
+		  <rating>0</rating>
+		  <source>SR5</source>
+		  <page>5</page>
+		  <avail>10R</avail>
+		  <cost>150</cost>
+	</gear>
+
+	<gear>
+		  <id>0cc80d0c-ec15-45f2-aaf9-e8f120fee414</id>
+		  <name>LoneStar QuikCatch Restraints (Containment Manacles)</name>
+		  <category>Security Devices</category>
+		  <rating>0</rating>
+		  <source>SR5</source>
+		  <page>5</page>
+		  <avail>10R</avail>
+		  <cost>750</cost>
+	</gear>
+
+	<gear>
+		  <id>622c5d92-a2a3-4270-9b12-23270372b2ff</id>
+		  <name>LoneStar QuikCatch Restraints (Magecuff)</name>
+		  <category>Security Devices</category>
+		  <rating>0</rating>
+		  <source>SR5</source>
+		  <page>5</page>
+		  <avail>9R</avail>
+		  <cost>3000</cost>
+	</gear>
+
+	<gear>
+		  <id>7383cef4-9f04-483f-842d-1dae34c69300</id>
+		  <name>LoneStar QuikCatch Restraints (Magemask)</name>
+		  <category>Security Devices</category>
+		  <rating>0</rating>
+		  <source>SR5</source>
+		  <page>5</page>
+		  <avail>6R</avail>
+		  <cost>600</cost>
+	</gear>
+
+	<gear>
+      <id>d3eeccec-669f-41f1-88db-2dbc67c4e3b7</id>
+      <name>Ammo:Incendiary </name>
+      <category>Ammunition</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>15F</avail>
+      <cost>600</cost>
+      <costfor>10</costfor>
+      <weaponbonus>
+	<damagetype>P(f)</damagetype>		  
+	<damage>-2</damage>
+        <ap>-6</ap>
+      </weaponbonus>	  
+      <ammoforweapontype>cannon</ammoforweapontype>
+    </gear>
+
+	<gear>
+		  <id>8be7283a-7182-43b8-baae-6441c58de375</id>
+		  <name>Glammergold </name>
+		  <category>Drugs</category>
+		  <rating>0</rating>
+		  <source>SR5</source>
+		  <page>5</page>
+		  <avail>16</avail>
+		  <cost>4000</cost>
+	</gear>
+
+	<gear>
+		  <id>14965f45-d3a1-4b7f-b116-b4d51ef5084d</id>
+		  <name>Tactical Box (Fragile)</name>
+		  <category>Breaking and Entering Gear</category>
+		  <rating>0</rating>
+		  <source>SR5</source>
+		  <page>5</page>
+		  <avail>0</avail>
+		  <cost>50</cost>
+	</gear>
+
+	<gear>
+		  <id>3a11fa85-aa85-447d-86d0-e09aedb4df5b</id>
+		  <name>Tactical Box (Fragile) XL</name>
+		  <category>Breaking and Entering Gear</category>
+		  <rating>0</rating>
+		  <source>SR5</source>
+		  <page>5</page>
+		  <avail>0</avail>
+		  <cost>100</cost>
+	</gear>
+
+	<gear>
+		  <id>4d3a2903-3e0b-4891-aa96-82b1905a717e</id>
+		  <name>Tactical Box (Cheap Material)</name>
+		  <category>Breaking and Entering Gear</category>
+		  <rating>0</rating>
+		  <source>SR5</source>
+		  <page>5</page>
+		  <avail>3</avail>
+		  <cost>200</cost>
+	</gear>
+
+	<gear>
+		  <id>e11bbc4c-4bfe-4614-bad4-c000dc154e26</id>
+		  <name>Tactical Box (Cheap Material) XL</name>
+		  <category>Breaking and Entering Gear</category>
+		  <rating>0</rating>
+		  <source>SR5</source>
+		  <page>5</page>
+		  <avail>2</avail>
+		  <cost>350</cost>
+	</gear>
+
+	<gear>
+		  <id>d7cd806e-bf6a-4246-843e-e9f6c535e104</id>
+		  <name>Tactical Box (Average Material)</name>
+		  <category>Breaking and Entering Gear</category>
+		  <rating>0</rating>
+		  <source>SR5</source>
+		  <page>5</page>
+		  <avail>6</avail>
+		  <cost>800</cost>
+	</gear>
+
+	<gear>
+		  <id>9556dac4-dafa-4fdc-8898-e71d3ddaa2fd</id>
+		  <name>Tactical Box (Average Material)) XL</name>
+		  <category>Breaking and Entering Gear</category>
+		  <rating>0</rating>
+		  <source>SR5</source>
+		  <page>5</page>
+		  <avail>6</avail>
+		  <cost>1000</cost>
+	</gear>
+
+	<gear>
+		  <id>92b8a89d-688d-4ff8-b1a4-4224cc4c4c7d</id>
+		  <name>Tactical Box (Heavy Material)</name>
+		  <category>Breaking and Entering Gear</category>
+		  <rating>0</rating>
+		  <source>SR5</source>
+		  <page>5</page>
+		  <avail>12</avail>
+		  <cost>1600</cost>
+	</gear>
+
+	<gear>
+		  <id>786cf0f6-b255-4b41-b509-20d8c92cf195</id>
+		  <name>Tactical Box (Heavy Material) XL</name>
+		  <category>Breaking and Entering Gear</category>
+		  <rating>0</rating>
+		  <source>SR5</source>
+		  <page>5</page>
+		  <avail>12</avail>
+		  <cost>2000</cost>
+	</gear>
+
+	<gear>
+      <id>e784acf9-6aec-4ef7-8f0c-9d91338e69e3</id>
+      <name>HK Urban Assassin clips</name>
+      <category>Ammunition</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>14F</avail>
+      <cost>150</cost>
+    </gear>
+
+    <gear>
+      <id>0032bf92-3cba-470e-ba30-b52797c0fe06</id>
+      <name>Ammo: Death Venin Rounds </name>
+      <category>Ammunition</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>14F</avail>
+      <cost>300</cost>
+      <costfor>10</costfor>
+      <weaponbonus>
+        <ap>-2</ap>
+        <accuracy>-1</accuracy>
+        <damagetype>P</damagetype>
+      </weaponbonus>
+      <ammoforweapontype>gun</ammoforweapontype>
+    </gear>
+
+    <gear>
+      <id>81a8afda-b77f-4596-9c8a-10294c2ed981</id>
+      <name>Ammo: Hyper Penetrator</name>
+      <category>Ammunition</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>20F</avail>
+      <cost>2000</cost>
+      <costfor>10</costfor>
+      <weaponbonus>
+        <ap>-8</ap>
+      </weaponbonus>	  
+      <ammoforweapontype>cannon</ammoforweapontype>
+    </gear>	
+
+	<gear>
+      <id>01dd39cf-0e66-4f58-8ac0-8675f3d930c4</id>
+      <name>Grenade: HEAT Grenade</name>
+      <category>Ammunition</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>14F</avail>
+      <addweapon>Grenade: HEAT Grenade</addweapon>
+      <cost>100</cost>
+      <costfor>1</costfor>
+    </gear>
+
+	<gear>
+      <id>81967e16-261d-4e7f-8623-dd01c527340a</id>
+      <name>Minigrenade: HEAT</name>
+      <category>Ammunition</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>14F</avail>
+      <addweapon>Minigrenade: HEDP</addweapon>
+      <cost>100</cost>
+      <costfor>1</costfor>
+    </gear>
+
+	<gear>
+      <id>9c19fd44-0805-430a-9d1b-e35e692d691a</id>
+      <name>Grenade: HESH Grenade</name>
+      <category>Ammunition</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>14F</avail>
+      <addweapon>Grenade: HESH Grenade</addweapon>
+      <cost>200</cost>
+      <costfor>1</costfor>
+    </gear>
+
+	<gear>
+      <id>2e74f69c-669e-41d5-8d9b-80f26875f584</id>
+      <name>Minigrenade: HESH</name>
+      <category>Ammunition</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>14F</avail>
+      <addweapon>Minigrenade: HEDP</addweapon>
+      <cost>200</cost>
+      <costfor>1</costfor>
+    </gear>
+
+	<gear>
+      <id>f792dfe1-cf58-4f7e-92cd-b98e39c0efa7</id>
+      <name>Grenade: HEDP Grenade</name>
+      <category>Ammunition</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>14F</avail>
+      <addweapon>Grenade: HESH Grenade</addweapon>
+      <cost>200</cost>
+      <costfor>1</costfor>
+    </gear>
+
+	<gear>
+      <id>5af1c15e-b5df-4454-a777-6fc760a8872b</id>
+      <name>Minigrenade: HEDP</name>
+      <category>Ammunition</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>14F</avail>
+      <addweapon>Minigrenade: HEDP</addweapon>
+      <cost>200</cost>
+      <costfor>1</costfor>
+    </gear>
+
+	<gear>
+      <id>0602a9a0-ae42-4375-9f9d-e1226d09ac26</id>
+      <name>Minigrenade: Spinrad Spiraling Death</name>
+      <category>Ammunition</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>18F</avail>
+      <addweapon>Minigrenade: Spinrad Spiraling Death</addweapon>
+      <cost>1000</cost>
+      <ammoforweapontype noextra="True">glauncher</ammoforweapontype>
+    </gear>
+
+	<gear>
+      <id>b4d8f7e0-ea0e-433e-93d0-f69dc9316d6a</id>
+      <name>Grenade: SpinRad SpinRazor</name>
+      <category>Ammunition</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>14F</avail>
+      <addweapon>Grenade: SpinRad SpinRazor</addweapon>
+      <cost>1,000</cost>
+      <costfor>1</costfor>
+    </gear>
+
+	<gear>
+      <id>e7ecd568-3608-49d0-bc2d-d5b936f61b76</id>
+      <name>Ammo: Grenade Bolt</name>
+      <category>Ammunition</category>
+      <rating>12</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>As minigrenade +2</avail>
+      <cost>(Rating * 25</cost>
+      <costfor>1</costfor>
+      <ammoforweapontype>crossbow</ammoforweapontype>
+    </gear>
+
+	<gear>
+      <id>9e0e72a2-a07b-4600-bfff-a7fea267dc2b</id>
+      <name>Ammo: Sling Stones</name>
+      <category>Ammunition</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>0</avail>
+      <cost>5</cost>
+      <costfor>10</costfor>
+    </gear>
+
+	<gear>
+      <id>b11f8156-2c51-4c0e-8ceb-d87965375cc8</id>
+      <name>Snap Back System</name>
+      <category>Tools of the Trade</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>14F</avail>
+      <cost>3750</cost>
+    </gear>
+
+	<gear>
+      <id>7f03e9df-0066-42ff-9ea5-900697be5fdc</id>
+      <name>Ammo: Grenade Bolt</name>
+      <category>Ammunition</category>
+      <rating>12</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>13</avail>
+      <cost>(Rating * 30</cost>
+      <costfor>1</costfor>
+      <ammoforweapontype>bow</ammoforweapontype>
+    </gear>
+
+	<gear>
+      <id>f6f36936-7be5-43c4-a951-cf1401fa9b04</id>
+      <name>Ammo: Grenade Bolt</name>
+      <category>Ammunition</category>
+      <rating>12</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>13</avail>
+      <cost>(Rating * 30</cost>
+      <costfor>1</costfor>
+      <ammoforweapontype>crossbow</ammoforweapontype>
+    </gear>
+
+	<!-- Ammo -->
+	
+	<gear>
+      <id>e5cc8543-a57b-4f2d-9ce1-5170bd836d02</id>
+      <name>Ammo: Witch Hunter</name>
+      <category>Ammunition</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>14F</avail>
+      <cost>160</cost>
+      <costfor>10</costfor>
+      <weaponbonus>
+        <ap>-3</ap>
+      </weaponbonus>
+      <ammoforweapontype>gun</ammoforweapontype>
+    </gear>
+
+    <gear>
+      <id>464b924d-5299-4a56-ad60-cfc281d5fffe</id>
+      <name>Ammo: Dragon's Breath</name>
+      <category>Ammunition</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>11F</avail>
+      <cost>90</cost>
+      <costfor>10</costfor>
+      <weaponbonus>
+        <apreplace>-6</apreplace>
+        <accuracy>-1</accuracy>
+        <damage>-1</damage>
+        <damagetype>P(f)</damagetype>
+      </weaponbonus>
+      <ammoforweapontype>gun</ammoforweapontype>
+    </gear>
+
+	<gear>
+      <id>1ef512f3-cf83-4da3-bf3c-214069611a6b</id>
+      <name>Ammo: Wooden Bullet</name>
+      <category>Ammunition</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>6R</avail>
+      <cost>50</cost>
+      <costfor>10</costfor>
+      <weaponbonus>
+        <damagetype>S</damagetype>		  
+	  <damage>-1</damage>
+        <ap>+2</ap>
+      </weaponbonus>
+      <ammoforweapontype>gun</ammoforweapontype>
+    </gear>
+
+    <gear>
+      <id>87134c9c-96e3-4b16-a1eb-0ca8a895060d</id>
+      <name>Ammo: Witch Hunter Cannon</name>
+      <category>Ammunition</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>434</page>
+      <avail>12F</avail>
+      <cost>532</cost>
+      <costfor>10</costfor>
+      <weaponbonus>
+        <ap>-3</ap>
+      </weaponbonus>	  
+      <ammoforweapontype>cannon</ammoforweapontype>
+    </gear>	
+	
+	<!-- B&E -->
+
+	<gear>
+      <id>f147d736-6a53-4d3d-9638-53f547cffb19</id>
+      <name>Spectral Viewers</name>
+      <category>Breaking and Entering Gear</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>10R</avail>
+      <cost>3000</cost>
+    </gear>
+
+	<gear>
+      <id>5d94a87c-602f-4758-9b63-8354ec89890d</id>
+      <name>Alchemisol</name>
+      <category>Breaking and Entering Gear</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>8</avail>
+      <cost>70</cost>
+    </gear>	
+
+	<!-- NOT!BDSM GEAR -->
+	
+	<gear>
+      <id>08f15612-8913-454c-9baf-bcf55bbd0037</id>
+      <name>Hoodwink Helmet</name>
+      <category>Breaking and Entering Gear</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>8</avail>
+      <cost>5000</cost>
+    </gear>
+
+	<!-- Software -->
+
+    <gear>
+      <id>b6c9f531-59ca-4d9e-8bd5-4759a1939998</id>
+      <name>Accessibility Software</name>
+      <category>Common Programs</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>0</avail>
+      <cost>200</cost>
+    </gear>
+
+	<!-- Commlink Accessories -->
+	
+    <gear>
+      <id>48105758-e867-455a-9a61-0cc7daef3b10</id>
+      <name>RS-Marlboro Lactifer</name>
+      <category>Commlink Accessories</category>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>0</avail>
+      <cost>180</cost>
+      <devicerating>0</devicerating>
+      <required>
+        <geardetails>
+          <OR>
+            <category>Commlinks</category>
+            <category>Cyberterminals</category>
+            <category>Custom</category>
+          </OR>
+        </geardetails>
+      </required>
+    </gear>
+
+    <gear>
+      <id>05464256-d39d-4714-8995-f1462f01f091</id>
+      <name>Lactifer Pod</name>
+      <category>Commlink Accessories</category>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>0</avail>
+      <cost>5</cost>
+    </gear>	
+	
+	<!-- Cyberdecks -->
+	
+	<gear>
+      <id>583d4f65-4de7-4298-a54c-a98d05d59447</id>
+      <name>Shiawase Genjitsu</name>
+      <category>Cyberdecks</category>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>10R</avail>
+      <cost>154700</cost>
+      <devicerating>3</devicerating>
+     <attributearray>6,6,4,2</attributearray>	  
+      <programs>3</programs>
+      <canformpersona>Self</canformpersona>
+      <gears>
+        <usegear>
+          <name>Sim Module, Hot</name>
+          <category>Commlink Accessories</category>
+        </usegear>
+        <usegear>
+          <name>Universal Connector Cord (Meter)</name>
+          <category>Tools</category>
+        </usegear>
+        <usegear>
+          <name>Commlink Functionality</name>
+          <category>Electronics Accessories</category>
+        </usegear>
+      </gears>
+    </gear>	
+	<!-- Drugs --> 
+	
+	<gear>
+      <id>d0a8ad77-4811-46f6-8785-d5c2f764411c</id>
+      <name>Himbo</name>
+      <category>Drugs</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>4</avail>
+      <cost>75</cost>
+    </gear>	
+	
+	<gear>
+      <id>0b5f8444-13b5-4035-bc9c-047d5d9fc24e</id>
+      <name>Sex1B@ck</name>
+      <category>BTLs</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>10F</avail>
+      <cost>200</cost>
+    </gear>
+	
+	<gear>
+      <id>058f2eaa-e2a0-486e-84d3-f73e905462b4</id>
+      <name>Healthy You</name>
+      <category>BTLs</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>4</avail>
+      <cost>100</cost>
+    </gear>	
+	
+	<gear>
+      <id>7111fc9e-0eeb-41f5-9fb6-c0582859cded</id>
+      <name>Kinbaku Specialized</name>
+      <category>BTLs</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>10F</avail>
+      <cost>200</cost>
+    </gear>
+
+	<gear>
+      <id>ee417df4-2c1d-4895-aeef-4d6c377a5329</id>
+      <name>Boost</name>
+      <category>Drugs</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>10F</avail>
+      <cost>120</cost>
+    </gear>
+
+	<gear>
+      <id>89e3e754-fe50-47db-9ff0-f3248d36187e</id>
+      <name>Death Lotus</name>
+      <category>Drugs</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>14F</avail>
+      <cost>300</cost>
+    </gear>	
+	
+	<!-- Thrown -->
+	
+    <gear>
+      <id>2c1e2ae9-ae98-4c8e-8779-cf664d732964</id>
+      <name>Stick 'n' Shock Darts</name>
+      <category>Ammunition</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>6R</avail>
+      <addweapon>Stick n' Shock Darts</addweapon>
+      <cost>50</cost>
+    </gear>
+
+    <gear>
+      <id>fc55667e-f9bc-4a21-b276-b60c09a81b0d</id>
+      <name>Static Shaft</name>
+      <category>Ammunition</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>6R</avail>
+      <addweapon>Static Shaft</addweapon>
+      <cost>100</cost>
+    </gear>		
+
+	<!-- RCC's -->
+	
+	<gear>
+      <id>d0a00ba7-536c-446b-8870-26f9893c779a</id>
+      <name>Maersk Conqueror</name>
+      <category>Rigger Command Consoles</category>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>24F</avail>
+      <cost>160000</cost>
+      <devicerating>7</devicerating>
+	  <sleaze>6</sleaze>
+      <dataprocessing>9</dataprocessing>
+      <firewall>8</firewall>
+      <programs>7</programs>
+      <canformpersona>Self</canformpersona>
+      <gears>
+        <usegear>
+          <name>Commlink Functionality</name>
+          <category>Electronics Accessories</category>
+        </usegear>
+      </gears>	  
+    </gear>	
+	
+	<!-- Explosives -->
+	
+	<gear>
+      <id>f1f1f529-78c7-45a5-bbed-39977ecac810</id>
+      <name>Blast Pak</name>
+      <category>Explosives</category>
+      <rating>0</rating>
+	  <capacity>1</capacity>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>12R</avail>
+      <cost>1000</cost>
+    </gear>
+
+	<gear>
+      <id>666522c9-f6d3-4610-afd5-5b58939fdbea</id>
+      <name>Turbo Blast Pak</name>
+      <category>Explosives</category>
+      <rating>0</rating>
+	  <capacity>1</capacity>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>12R</avail>
+      <cost>2000</cost>
+    </gear>	
+
+	<gear>
+      <id>43d75d26-29fa-47e5-856f-cabf2283b5ad</id>
+      <name>Krime Blast Pak (Addon Only)</name>
+      <category>Explosives</category>
+      <rating>0</rating>
+	  <capacity>[1]</capacity>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>+2</avail>
+      <cost>1000</cost>
+    </gear>
+
+	<!-- Toxins -->
+
+    <gear>
+      <id>13d575ea-dd09-431f-bb66-06a634d3063b</id>
+      <name>Atrolysin</name>
+      <category>Toxins</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>14F</avail>
+      <cost>200</cost>
+	</gear>  
+
+    <gear>
+      <id>2ef09756-1417-433e-8c87-6ede603dcaef</id>
+      <name>Bungarotoxin</name>
+      <category>Toxins</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>18F</avail>
+      <cost>800</cost>
+	</gear>  
+	
+    <gear>
+      <id>3fcef1eb-662f-44ba-84e1-88e464fb1e30</id>
+      <name>Ochratoxin</name>
+      <category>Toxins</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>12F</avail>
+      <cost>180</cost>		  
+	</gear>  
+	
+	<!-- Misc -->
+	
+	<gear>
+      <id>9ca3fa37-8e11-483c-8c46-fa5f3d64b1d3</id>
+      <name>Limb Padding</name>
+      <category>Survival Gear</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>0</avail>
+      <cost>50</cost>
+    </gear>
+	
+    <gear>
+      <id>343e8dd1-9014-4f91-a78a-f022681c965a</id>
+      <name>Synthlink (Vision Enhancement)</name>
+      <category>Vision Enhancements</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>+2</avail>
+      <armorcapacity>[1]</armorcapacity>
+      <bonus>
+        <limitmodifier>
+          <limit>Social</limit>
+          <value>2</value>
+          <condition>LimitCondition_SkillsActivePerformanceSynthtrument</condition>
+        </limitmodifier>        
+      </bonus>
+      <capacity>[1]</capacity>
+      <requireparent />
+      <cost>2000</cost>
+    </gear>	
+
+	<!-- Grenades -->
+	
+    <gear>
+      <id>3d4fff74-9692-403a-bf57-233a6f6dd26a</id>
+      <name>Grenade: Rubber Grenade</name>
+      <category>Ammunition</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>5R</avail>
+      <addweapon>Grenade: Rubber Grenade</addweapon>
+      <cost>80</cost>
+      <costfor>1</costfor>
+    </gear>
+
+    <gear>
+      <id>f473dc4c-7c4c-492d-ac82-c115f7458ec8</id>
+      <name>Grenade: Rubber Grenade (Aerodynamic)</name>
+      <category>Ammunition</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>5R</avail>
+      <addweapon>Grenade: Rubber Grenade (Aerodynamic)</addweapon>
+      <cost>80</cost>
+      <costfor>1</costfor>
+    </gear>		
+
+    <gear>
+      <id>6a84eadb-d6b0-4f05-8344-2d9ce5ecc800</id>
+      <name>Minigrenade: Spinrad Spiraling Death</name>
+      <category>Ammunition</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>18F</avail>
+      <addweapon>Minigrenade: Spinrad Spiraling Death</addweapon>
+      <cost>1000</cost>
+      <ammoforweapontype noextra="True">glauncher</ammoforweapontype>
+    </gear>
+
+	</gears>
+</chummer>

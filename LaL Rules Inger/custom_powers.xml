@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--This file is part of Chummer5a.
+
+    Chummer5a is free software: you can redistribute it and/or modify
+    it under the terms of the GNU General Public License as published by
+    the Free Software Foundation, either version 3 of the License, or
+    (at your option) any later version.
+
+    Chummer5a is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU General Public License for more details.
+
+    You should have received a copy of the GNU General Public License
+    along with Chummer5a.  If not, see <http://www.gnu.org/licenses/>.
+
+    You can obtain the full source code for Chummer5a at
+    https://github.com/chummer5a/chummer5a
+-->
+<chummer xmlns="" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2001/XMLSchema powers.xsd">
+
+  <powers>
+    <!-- Region SR5 -->
+    <power>
+      <id>62c8f0eb-d5e7-4431-a7a4-af7eb93cc02a</id>
+      <name>Ritual Aid</name>
+      <points>0.25</points>
+      <levels>True</levels>
+      <limit>1</limit>
+      <source>SR5</source>
+      <page>5</page>
+    </power>
+	
+    <power>
+      <id>ced2c0ae-c6f6-46dc-9d9c-6f7734edb9a0</id>
+      <name>Fortitude</name>
+      <points>0.5</points>
+      <levels>True</levels>
+      <limit>1</limit>
+      <source>SR5</source>
+      <page>5</page>
+      <maxlevels>2</maxlevels>	  
+    </power>	
+
+	<power>
+      <id>427d0b02-c251-49c8-9387-9c7a8f9cbef3</id>
+      <name>Adept Preparation</name>
+      <points>0.5</points>
+      <levels>False</levels>
+      <limit>1</limit>
+      <source>SR5</source>
+      <page>5</page>
+      <adeptway>0.25</adeptway>
+      <bonus>
+        <selectspell ignorerequirements="True" />
+        <unlockskills name="Alchemy">Name</unlockskills>
+      </bonus>
+    </power>
+
+	<power>
+      <id>c411eb67-8cbc-4c5b-9e25-c1ec325ed9cf</id>
+      <name>Ringing Weapon</name>
+      <points>0.5</points>
+      <levels>False</levels>
+      <limit>1</limit>
+      <source>SR5</source>
+      <page>5</page>
+      <adeptway>0.25</adeptway>
+      <action>Simple</action>
+    </power>
+
+	<power>
+      <id>cb5d494b-858f-4871-8a93-680aa06646e8</id>
+      <name>Siphon</name>
+      <points>1</points>
+      <levels>False</levels>
+      <limit>1</limit>
+      <source>SR5</source>
+      <page>5</page>
+      <adeptway>0.5</adeptway>
+	  <required>
+		<oneof>
+			<metamagic>Cannibalize</metamagic>
+		</oneof>
+	  </required>
+    </power>
+
+	<power>
+      <id>707f5f49-10de-4b8e-a5af-e4477015603e</id>
+      <name>Adrenaline Leech</name>
+      <points>0.75</points>
+      <levels>False</levels>
+      <limit>1</limit>
+      <source>SR5</source>
+      <page>5</page>
+	  <required>
+		<oneof>
+			<metamagic>Cannibalize</metamagic>
+		</oneof>
+	  </required>
+    </power>
+
+	<power>
+      <id>f27a1836-149f-4888-aa0b-c2bb452e6cf3</id>
+      <name>Coagulant Armor</name>
+      <points>0.25</points>
+      <levels>True</levels>
+      <limit>1</limit>
+      <source>SR5</source>
+      <page>5</page>
+	  <required>
+		<oneof>
+			<metamagic>Cannibalize</metamagic>
+		</oneof>
+	  </required>
+    </power>
+
+	<power>
+      <id>3510da5c-70da-4126-b1ce-1461d6de0eed</id>
+      <name>Dash</name>
+      <points>0.25</points>
+      <levels>True</levels>
+      <limit>1</limit>
+      <source>SR5</source>
+      <page>5</page>
+    </power>
+
+	<power>
+      <id>d6d1c838-8730-479b-a7bb-1672c33daa55</id>
+      <name>Heart of the Blade</name>
+      <points>0.5</points>
+      <levels>False</levels>
+      <limit>1</limit>
+      <source>SR5</source>
+      <page>5</page>
+      <adeptway>0.25</adeptway>
+	  <required>
+		<oneof>
+			<metamagic>Cannibalize</metamagic>
+		</oneof>
+	  </required>
+	  <forbidden>
+		<oneof>
+			<quality>Mystic Adept</quality>
+		</oneof>
+	  </forbidden>
+    </power>
+
+	<power>
+      <id>bfd4b512-513e-4ea4-b99d-9ee8c61ed6a3</id>
+      <name>Sanguine Web</name>
+      <points>0.5</points>
+      <levels>False</levels>
+      <limit>1</limit>
+      <source>SR5</source>
+      <page>5</page>
+      <adeptway>0.25</adeptway>
+	  <required>
+		<oneof>
+			<metamagic>Cannibalize</metamagic>
+		</oneof>
+	  </required>
+    </power>
+
+	<power>
+      <id>033daf81-943c-465f-b9b9-0d8748d750c1</id>
+      <name>Sunlit Strike</name>
+      <points>0.75</points>
+      <levels>True</levels>
+      <limit>1</limit>
+      <source>SR5</source>
+      <page>5</page>
+      <action>Simple</action>
+	  <required>
+		<oneof>
+			<power>Killing Hands</power>
+		</oneof>
+	  </required>
+    </power>
+
+	<power>
+      <id>ed630c31-eacc-4bab-8c60-047ce9b8bd12</id>
+      <name>Inhuman Speech</name>
+      <points>0.5</points>
+      <levels>True</levels>
+      <limit>1</limit>
+      <source>SR5</source>
+      <page>5</page>
+      <adeptway>0.25</adeptway>
+	  <required>
+		<oneof>
+			<power>Voice Control</power>
+		</oneof>
+	  </required>
+    </power>
+
+    <power>
+      <id>d7f59965-2bbb-40ad-89aa-bbaf99f627d4</id>
+      <name>Improved Mental Attribute</name>
+      <points>1</points>
+      <levels>True</levels>
+      <limit>12</limit>
+      <source>SR5</source>
+      <page>309</page>
+      <adeptway>0.5</adeptway>
+      <bonus>
+        <selectattribute>
+          <attribute>CHA</attribute>
+          <attribute>INT</attribute>
+          <attribute>LOG</attribute>
+          <attribute>WIL</attribute>
+          <val>Rating</val>
+        </selectattribute>
+      </bonus>
+    </power>
+
+  </powers>
+
+  <enhancements>
+		<enhancement>
+			<id>0868d0ed-80da-49d2-b3a6-0fbbe161edbf</id>
+			<name>Would You Kindly</name>
+			<power>Commanding Voice</power>
+			<required>
+				<allof>
+					<power>Commanding Voice</power>
+					<quality>The Speaker's Way</quality>
+				</allof>
+			</required>
+			<source>SR5</source>
+			<page>5</page>
+		</enhancement>
+  </enhancements>
+</chummer>

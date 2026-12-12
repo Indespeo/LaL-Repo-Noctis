@@ -32,6 +32,34 @@
 		<source>SR5</source>
 		<page>5</page>
 	</cyberware>
+
+	<cyberware>
+		  <id>29679a2b-c231-4d07-a279-e14c1f5f79ba</id>
+		  <name>Offline Marksman Suite</name>
+		  <category>Headware</category>
+		  <inheritattributes />
+		  <ess>0.25</ess>
+		  <capacity>0</capacity>
+		  <avail>12R</avail>
+		  <cost>10000</cost>
+		  <source>SR5</source>
+		  <page>5</page>
+		  <required>
+			<allof>
+			  <cyberware>Cybereyes Basic System</cyberware>
+			  <cyberware>Cyberears</cyberware>
+			  <cyberware>Internal Router</cyberware>
+			  <cyberware>Math SPU</cyberware>
+			  <cyberware>Orientation System</cyberware>
+			  <cyberware>Smartlink</cyberware>
+			</allof>
+			<oneof>
+			  <cyberware>Datajack</cyberware>
+			  <cyberware>Datajack Plus</cyberware>
+			</oneof>
+		  </required>
+		</cyberware>
+
 		
 	<cyberware>
 		  <id>6602af99-6693-418d-a112-41ef7f3cbded</id>

@@ -128,6 +128,31 @@
 	<page>5</page>
 </quality>
 
+	<quality>
+	<id>aa6d240d-43c3-402e-bff4-8fc00981a9c2</id>
+	<name>Can't get Away from Me</name>
+	<karma>15</karma>
+	<category>Positive</category>
+	<doublecareer>False</doublecareer>
+	<forbidden>
+		<oneof>
+			<magenabled/>
+			<resenabled/>
+			<depenabled/>
+		</oneof>
+	</forbidden>
+	<required>
+		<oneof>
+			<skill>
+				<name>Heavy Weapons</name>
+				<val>8</val>
+			</skill>
+		</oneof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
 <quality>
 	<id>ec239c8e-cb9f-49bd-8271-f0f42764b715</id>
 	<name>Skeet Shooting</name>

@@ -2718,11 +2718,11 @@
       <category>Positive</category>
 	  <canbuywithspellpoints>True</canbuywithspellpoints>
 	  <required>
-		  <allof>
+		  <oneof>
 			<quality>Aware</quality>
 			<quality>Explorer</quality>
 			<quality>Seer</quality>
-		  </allof>
+		  </oneof>
 	  </required>
 	  <doublecareer>False</doublecareer>
       <source>SR5</source>

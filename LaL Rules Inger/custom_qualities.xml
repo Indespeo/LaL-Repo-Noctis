@@ -1386,6 +1386,7 @@
 	<name>Nomad</name>
 	<karma>10</karma>
 	<category>Positive</category>
+	<doublecareer>False</doublecareer>
 	<required>
 		<allof>
 			<quality>Tunnel Ghost</quality>

@@ -116,8 +116,8 @@
       <rating>0</rating>
       <source>SR5</source>
       <page>5</page>
-      <avail>4</avail>
-      <cost>100</cost>
+      <avail>5</avail>
+      <cost>85</cost>
 	</gear>
 
 	<gear>
@@ -1027,19 +1027,6 @@
       <cost>80</cost>
       <costfor>1</costfor>
     </gear>		
-
-    <gear>
-      <id>6a84eadb-d6b0-4f05-8344-2d9ce5ecc800</id>
-      <name>Minigrenade: Spinrad Spiraling Death</name>
-      <category>Ammunition</category>
-      <rating>0</rating>
-      <source>SR5</source>
-      <page>5</page>
-      <avail>18F</avail>
-      <addweapon>Minigrenade: Spinrad Spiraling Death</addweapon>
-      <cost>1000</cost>
-      <ammoforweapontype noextra="True">glauncher</ammoforweapontype>
-    </gear>
 
 	</gears>
 </chummer>

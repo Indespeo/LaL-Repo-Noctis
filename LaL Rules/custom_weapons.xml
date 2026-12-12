@@ -125,7 +125,7 @@
 		<damage>{STR}P</damage>
 		<ap>-8</ap>
 		<mode>0</mode>
-		<avail>6R</avail>
+		<avail>16F</avail>
 		<source>SR5</source>
 		<page>5</page>
 		<spec>Aerodynamic</spec>

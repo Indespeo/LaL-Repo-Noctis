@@ -46,19 +46,6 @@
 		<page>5</page>
 	</bioware>
 
-	<bioware>
-		<id>f8f02013-2d2b-4412-8359-36fe329db3e6</id>
-		<name>Biogene Bionic Heart</name>
-		<category>Cultured Bioware</category>
-		<ess>0.5</ess>
-		<capacity>0</capacity>
-		<avail>4</avail>
-		<cost>8000</cost>
-		<rating>0</rating>
-		<source>SR5</source>
-		<page>5</page>
-	</bioware>
-
     <bioware>
       <id>46e8a137-5b40-4a56-b994-2cc783faf975</id>
       <name>Spicy Red</name>

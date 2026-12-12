@@ -1401,6 +1401,7 @@
 	<name>Billy Bully</name>
 	<karma>4</karma>
 	<category>Positive</category>
+	<doublecareer>False</doublecareer>
 	<required>
 		<allof>
           <skill>

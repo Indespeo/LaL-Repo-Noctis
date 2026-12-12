@@ -1032,12 +1032,12 @@
 		</specificattribute>
 	</bonus>
 	<required>
-		<allof>
+		<oneof>
 			<attribute>
 				<name>MAG</name>
 				<total>1</total>
 			</attribute>
-		</allof>
+		</oneof>
 	</required>
 	<source>SR5</source>
 	<page>5</page>

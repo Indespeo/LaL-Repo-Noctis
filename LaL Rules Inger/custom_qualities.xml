@@ -129,7 +129,7 @@
 </quality>
 
 	<quality>
-	<id>aa6d240d-43c3-402e-bff4-8fc00981a9c2</id>
+	<id>b511ebb5-9d82-473a-a720-d625f21398fd</id>
 	<name>Can't get Away from Me</name>
 	<karma>15</karma>
 	<category>Positive</category>
@@ -205,6 +205,33 @@
 	<page>5</page>
 </quality>
 
+<quality>
+	<id>6cf717dd-0160-41bf-8b44-76c786b3f587</id>
+	<name>Supernatural Pursuer</name>
+	<karma>10</karma>
+	<category>Positive</category>
+	<doublecareer>False</doublecareer>
+	<forbidden>
+		<oneof>
+			<magenabled/>
+			<resenabled/>
+			<depenabled/>
+		</oneof>
+	</forbidden>
+	<required>
+		<allof>
+			<quality>Big Game Hunter</quality>
+			<skill>
+				<name>Longarms</name>
+				<val>12</val>
+			</skill>
+		</allof>
+	</required>
+	<source>SR5</source>
+	<page>5</page>
+</quality>
+
+	
 <quality>
 	<id>f87a39ec-f45a-4861-998a-28996f8f9b5d</id>
 	<name>The Most Dangerous Game</name>

@@ -133,19 +133,6 @@
     </gear>
 
 	<gear>
-      <id>1f1740e5-ab1b-44a9-82e7-db0a19f3c6b9</id>
-      <name>Ammo: Grenade Arrow</name>
-      <category>Ammunition</category>
-      <rating>12</rating>
-      <source>SR5</source>
-      <page>5</page>
-      <avail>As minigrenade +2</avail>
-      <cost>(Rating * 25</cost>
-      <costfor>1</costfor>
-      <ammoforweapontype>bow</ammoforweapontype>
-    </gear>
-
-	<gear>
       <id>2d0023a0-35eb-4ae9-872f-565ac7e4a04f</id>
       <name>Crackshot Arms Regulator Gun Gauntlet</name>
       <category>Tools of the Trade</category>
@@ -539,7 +526,7 @@
       <source>SR5</source>
       <page>5</page>
       <avail>As minigrenade +2</avail>
-      <cost>(Rating * 25</cost>
+      <cost>(Rating * 25)</cost>
       <costfor>1</costfor>
       <ammoforweapontype>crossbow</ammoforweapontype>
     </gear>
@@ -565,19 +552,6 @@
       <page>5</page>
       <avail>14F</avail>
       <cost>3750</cost>
-    </gear>
-
-	<gear>
-      <id>7f03e9df-0066-42ff-9ea5-900697be5fdc</id>
-      <name>Ammo: Grenade Bolt</name>
-      <category>Ammunition</category>
-      <rating>12</rating>
-      <source>SR5</source>
-      <page>5</page>
-      <avail>13</avail>
-      <cost>(Rating * 30</cost>
-      <costfor>1</costfor>
-      <ammoforweapontype>bow</ammoforweapontype>
     </gear>
 
 	<gear>

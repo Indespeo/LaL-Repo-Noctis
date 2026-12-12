@@ -545,13 +545,24 @@
 
 	<gear>
       <id>b11f8156-2c51-4c0e-8ceb-d87965375cc8</id>
-      <name>Snap Back System</name>
+      <name>Snap Back System Gauntlet</name>
       <category>Tools of the Trade</category>
       <rating>0</rating>
       <source>SR5</source>
       <page>5</page>
       <avail>14F</avail>
       <cost>3750</cost>
+    </gear>
+
+	<gear>
+      <id>b11f8156-2c51-4c0e-8ceb-d87965375cc8</id>
+      <name>Snap Back System mod</name>
+      <category>Tools of the Trade</category>
+      <rating>0</rating>
+      <source>SR5</source>
+      <page>5</page>
+      <avail>14F</avail>
+      <cost>500</cost>
     </gear>
 
 	<gear>

@@ -662,7 +662,33 @@
         <ap>-3</ap>
       </weaponbonus>	  
       <ammoforweapontype>cannon</ammoforweapontype>
-    </gear>	
+    </gear>
+
+		<gear>
+	<id>a7536b36-9b73-46b6-b772-085fb6ee6880</id>
+	<name>Arrow: Shattering Shaft</name>
+	<category>Ammunition</category>
+	<rating>12</rating>
+	<source>SR5</source>
+	<page>5</page>
+	<avail>13</avail>
+	<cost>(Rating * 30)</cost>
+	<costfor>1</costfor>
+	<ammoforweapontype>bow</ammoforweapontype>
+</gear>
+
+<gear>
+	<id>aaf45673-cdf4-47bf-866c-1cc18a9efd87</id>
+	<name>Bolt: Shattering Shaft</name>
+	<category>Ammunition</category>
+	<rating>0</rating>
+	<source>SR5</source>
+	<page>5</page>
+	<avail>13</avail>
+	<cost>(Rating * 30)</cost>
+	<costfor>1</costfor>
+	<ammoforweapontype>bow</ammoforweapontype>
+</gear>
 	
 	<!-- B&E -->
 

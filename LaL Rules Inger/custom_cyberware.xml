@@ -34,6 +34,19 @@
 	</cyberware>
 
 	<cyberware>
+		<id>b9e0cb08-7a65-4bc3-b3fc-4192aa05310b</id>
+		<name>Biogene Bionic Heart</name>
+		<category>Bodyware</category>
+		<ess>0.5</ess>
+		<capacity>0</capacity>
+		<avail>4</avail>
+		<cost>8000</cost>
+		<rating>0</rating>
+		<source>SR5</source>
+		<page>5</page>
+	</cyberware>
+
+	<cyberware>
 		<id>cd025a86-4ccf-4dae-ab92-a157c83812c1</id>
 		<name>Gastric Pulverizer</name>
 		<limit>False</limit>

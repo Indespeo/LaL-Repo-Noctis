@@ -132,9 +132,9 @@
 		<cost>500</cost>
 		<source>SR5</source>
 		<page>5</page>
+		<range>Thrown Knife</range>  
 		<spec>Aerodynamic</spec>
 		<useskill>Throwing Weapons</useskill>
-		<range>Thrown Knife</range>  
 	</weapon>
 
 	<weapon>

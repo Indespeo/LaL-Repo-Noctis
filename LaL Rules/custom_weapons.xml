@@ -385,6 +385,11 @@
 		<cost>7500</cost>
 		<source>SR5</source>
 		<page>5</page>
+		<accessory>
+        <name>Powered Minimization</name>
+        <mount>Internal</mount>
+        </accessory>
+      </accessories>
 		<spec>Neon Nightslayer</spec>
 		<useskill>Blades</useskill>
 	</weapon>
@@ -404,6 +409,10 @@
 		<cost>11500</cost>
 		<source>SR5</source>
 		<page>5</page>
+		<accessory>
+        <name>Powered Minimization</name>
+        <mount>Internal</mount>
+        </accessory>
 		<spec>Neon Nightslayer</spec>
 		<useskill>Blades</useskill>
 	</weapon>
@@ -561,7 +570,7 @@
 		<accuracy>8</accuracy>
 		<reach>3</reach>
 		<damage>18P</damage>
-		<ap>-5</ap>
+		<ap>-4</ap>
 		<source>SR5</source>
 		<page>5</page>
 		<spec>Audex Fang</spec>

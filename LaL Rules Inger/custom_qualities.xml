@@ -1031,6 +1031,12 @@
 			<depenabled/>
 		</oneof>
 	</forbidden>
+		<required>
+		<oneof>
+			<quality>Changeling (Class I SURGE)</quality>
+			<quality>Changeling (Class II SURGE)</quality>
+			<quality>Changeling (Class III SURGE)</quality>
+		</oneof
 	<source>SR5</source>
 	<page>5</page>
 </quality>
@@ -1047,6 +1053,12 @@
 			<resenabled/>
 		</oneof>
 	</required>
+		<required>
+		<oneof>
+			<quality>Changeling (Class I SURGE)</quality>
+			<quality>Changeling (Class II SURGE)</quality>
+			<quality>Changeling (Class III SURGE)</quality>
+		</oneof
 	<source>SR5</source>
 	<page>5</page>
 </quality>

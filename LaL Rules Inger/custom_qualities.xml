@@ -1339,7 +1339,8 @@
 	<category>Positive</category>
 	<forbidden>
 		<oneof>
-			<quality>Pacifist</quality>
+			<quality>Pacifist I</quality>
+			<quality>Pacifist II</quality>
 		</oneof>
 	</forbidden>
 	<source>SR5</source>

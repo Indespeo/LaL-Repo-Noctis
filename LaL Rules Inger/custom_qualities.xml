@@ -1098,37 +1098,40 @@
 	<page>5</page>
 </quality>
 
-<id>096e273a-d2b8-4d66-be0b-d69f87aa243d</id>
-	<name>Crystal Heart</name>
-	<karma>10</karma>
-	<category>Positive</category>
-	<contributetolimit>False</contributetolimit>
-	<doublecareer>False</doublecareer>
-	<limit>False</limit>
-	<bonus>
-		<conditionmonitor>
-		<physical>-1</physical>
-		<stun>-1</stun>
-		</conditionmonitor>
-		<essencepenaltyt100>-100</essencepenaltyt100>
-		<essencepenaltymagonlyt100>100</essencepenaltymagonlyt100>
-		<fatigueresist>2</fatigueresist>
-		<armor>1</armor>
-		<specificattribute>
-			<name>BOD</name>
-			<val>1</val>
-		</specificattribute>
-	</bonus>
-	<required>
-		<allof>
-			<attribute>
-				<name>MAG</name>
-				<total>1</total>
-			</attribute>
-		</allof>
-	</required>
-	<source>SR5</source>
-<page>5</page>
+<quality>
+<id>c2b4f018-7b14-4e04-aab9-71c891dd0a18</id>
+<name>Crystal Heart/name>
+<karma>5</karma>
+<category>Positive</category>
+<contributetolimit>False</contributetolimit>
+<doublecareer>False</doublecareer>
+<bonus>
+<specificattribute>
+<name>BOD</name>
+<max>1</max>
+<min>1</min>
+</specificattribute>
+<conditionmonitor>
+<physical>-1</physical>
+<stun>-1</stun>
+</conditionmonitor>
+<armor>1</armor>
+<essencepenaltyt100>-100</essencepenaltyt100>
+<essencepenaltymagonlyt100>100</essencepenaltymagonlyt100>
+<fatigueresist>1</fatigueresist>
+<toxininhalationresist>2</toxininhalationresist>
+</bonus>
+<required>
+<allof>
+<attribute>
+<name>MAG</name>
+<total>1</total>
+</attribute>
+</allof>
+</required>
+<source>FA</source>
+<page>132</page>
+</quality
 
 <quality>
 	<id>6a64e57b-5a17-4e06-9c97-70605e23d9a2</id>

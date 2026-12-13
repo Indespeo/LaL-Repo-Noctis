@@ -1009,14 +1009,13 @@
 	<page>5</page>
 </quality>
 
-<id>096e273a-d2b8-4d66-be0b-d69f87aa243d</id>
 	<quality>
+	<id>096e273a-d2b8-4d66-be0b-d69f87aa243d</id>
 	<name>Crystal Heart</name>
 	<karma>10</karma>
 	<category>Positive</category>
 	<contributetolimit>False</contributetolimit>
 	<doublecareer>False</doublecareer>
-	<limit>False</limit>
 	<bonus>
 		<conditionmonitor>
 		<physical>-1</physical>

@@ -36,7 +36,7 @@
 		<damage>10P(c)</damage>
 		<ap>-6</ap>
 		<mode>SS</mode>
-		<rc>-6</rc>
+		<rc>-2</rc>
 		<ammo>4(c)</ammo>
 		<avail>15R</avail>
 		<cost>5000</cost>
@@ -90,7 +90,7 @@
 		<damage>7P</damage>
 		<ap>0</ap>
 		<mode>SA</mode>
-		<rc>0</rc>
+		<rc>1</rc>
 		<ammo>8(c)</ammo>
 		<avail>18F</avail>
 		<cost>3000</cost>
@@ -125,7 +125,8 @@
 		<damage>{STR}P</damage>
 		<ap>-8</ap>
 		<mode>0</mode>
-		<avail>6R</avail>
+		<cost>500</cost>
+		<avail>16R</avail>
 		<source>SR5</source>
 		<page>5</page>
 		<spec>Aerodynamic</spec>
@@ -163,7 +164,7 @@
 			<mount>Top</mount>
 			<mount>Under</mount>
 		</accessorymounts>	  
-		<range>Light Pistols</range>  
+		<range>Heavy Pistols</range>  
 	</weapon>
 
 <gear>
@@ -397,7 +398,7 @@
 		<name>Neon Nightslayer 2H</name>
 		<category>Exotic Blades</category>
 		<type>Melee</type>
-		<conceal>+4</conceal>
+		<conceal>+6</conceal>
 		<accuracy>6</accuracy>
 		<reach>2</reach>
 		<damage>{STR}P(f)</damage>
@@ -537,7 +538,7 @@
 		<name>Ares Exactitude</name>
 		<category>Assault Rifles</category>
 		<type>Ranged</type>
-		<conceal>+6</conceal>
+		<conceal>-1</conceal>
 		<accuracy>7</accuracy>
 		<damage>6P</damage>
 		<ap>-1</ap>

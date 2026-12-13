@@ -47,9 +47,9 @@
       <spirits>
         <spiritcombat>Spirit of Fire</spiritcombat>
         <spiritdetection>Guidance Spirit</spiritdetection>
-        <spirithealth>Task Spirit</spirithealth>
-        <spiritillusion>Plant Spirit</spiritillusion>
-        <spiritmanipulation>Spirit of Water</spiritmanipulation>
+        <spirithealth>Plant Spirit</spirithealth>
+        <spiritillusion>Spirit of Water</spiritillusion>
+        <spiritmanipulation>Spirit of Earth</spiritmanipulation>
       </spirits>
     </tradition>
 

@@ -1060,6 +1060,7 @@
 			<quality>Changeling (Class II SURGE)</quality>
 			<quality>Changeling (Class III SURGE)</quality>
 		</oneof>
+		</required>
 	<source>SR5</source>
 	<page>5</page>
 </quality>

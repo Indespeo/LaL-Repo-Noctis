@@ -1211,7 +1211,7 @@
 	<required>
 		<oneof>
 			<metatype>Human</metatype>
-			<quality>Human Looking</quality>
+			<quality>Human-Looking</quality>
 		</oneof>
 	</required>
 	<source>SR5</source>

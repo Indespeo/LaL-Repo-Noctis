@@ -90,24 +90,6 @@
 	<page>5</page>
 </quality>
 
-
-<quality>
-	<id>0cb9c1b3-4bf5-40b0-b845-2c59433fc379</id>
-	<name>The Master Remains Natural</name>
-	<karma>25</karma>
-	<category>Positive</category>
-	<doublecareer>False</doublecareer>
-	<forbidden>
-		<oneof>
-			<magenabled/>
-			<resenabled/>
-			<depenabled/>
-		</oneof>
-	</forbidden>
-	<source>SR5</source>
-	<page>5</page>
-</quality>
-
 <quality>
 	<id>8be7283a-7182-43b8-baae-6441c58de375</id>
 	<name>I Shot First </name>
@@ -258,7 +240,7 @@
 			<quality>Big Game Hunter</quality>
 			<skill>
 				<name>Longarms</name>
-				<val>12</val>
+				<val>10</val>
 			</skill>
 		</allof>
 	</required>
@@ -373,43 +355,18 @@
 		</oneof>
 	</forbidden>
 	<required>
-		<allof>
-			<skill>
-				<name>Heavy Weapons</name>
-				<val>8</val>
-			<spec>Energy Weapons</spec>
-			</skill>
-			<skill>
-				<name>Heavy Weapons</name>
-				<val>8</val>
-			<spec>Lasers</spec>
-			</skill>
-		</allof>
-	</required>
-	<source>SR5</source>
-	<page>5</page>
-</quality>
-
-<quality>
-	<id>11dca903-afd5-49e9-ba26-a1eeceda6bab</id>
-	<name>Overcharge</name>
-	<karma>15</karma>
-	<category>Positive</category>
-	<doublecareer>False</doublecareer>
-	<forbidden>
 		<oneof>
-			<magenabled/>
-			<resenabled/>
-			<depenabled/>
-		</oneof>
-	</forbidden>
-	<required>
-		<allof>
 			<skill>
 				<name>Heavy Weapons</name>
 				<val>8</val>
+				<spec>Energy Weapons</spec>
 			</skill>
-		</allof>
+			<skill>
+				<name>Heavy Weapons</name>
+				<val>8</val>
+				<spec>Lasers</spec>
+			</skill>
+		</oneof>
 	</required>
 	<source>SR5</source>
 	<page>5</page>
@@ -582,7 +539,7 @@
 </quality>
 
 <quality>
-	<id>42e32e59-6cc0-456f-8894-4a1b07419b8e	</id>
+	<id>42e32e59-6cc0-456f-8894-4a1b07419b8e</id>
 	<name>Of Course I can Fly it, I designed it</name>
 	<karma>10</karma>
 	<category>Positive</category>
@@ -620,7 +577,7 @@
 	<required>
 		<allof>
 			<skill>
-				<name>Gunnery 8</name>
+				<name>Gunnery</name>
 				<val>8</val>
 			</skill>
 		</allof>
@@ -2236,8 +2193,8 @@
 	  <replaceattribute>
 		<name>INT</name>
 		<min>1</min>
-		<max>6</max>
-		<aug>10</aug>
+		<max>7</max>
+		<aug>11</aug>
 	  </replaceattribute>
 	  <replaceattribute>
 		<name>CHA</name>
@@ -2739,14 +2696,7 @@
       <category>Positive</category>
 	  <canbuywithspellpoints>True</canbuywithspellpoints>
 	  <required>
-		  <allof>
-		    <skill>
-              <name>Counterspelling</name>
-              <val>1</val>
-            </skill>
-		  </allof>
 		  <oneof>
-			<quality>Aspected Magician</quality>
 			<quality>Null Wizard</quality>
 			<tradition>Pariah</tradition>
 		  </oneof>
@@ -2769,11 +2719,11 @@
       <category>Positive</category>
 	  <canbuywithspellpoints>True</canbuywithspellpoints>
 	  <required>
-		  <allof>
+		  <oneof>
 			<quality>Aware</quality>
 			<quality>Explorer</quality>
 			<quality>Seer</quality>
-		  </allof>
+		  </oneof>
 	  </required>
 	  <doublecareer>False</doublecareer>
       <source>SR5</source>
@@ -2799,7 +2749,7 @@
 <quality>
     <id>2c5b12f9-22a8-4386-aa28-bcb25aca47d7</id>
       <name>Unraveling</name>
-      <karma>5</karma>
+      <karma>8</karma>
       <category>Positive</category>
 	  <canbuywithspellpoints>True</canbuywithspellpoints>
 	  <required>
@@ -2816,7 +2766,7 @@
 <quality>
     <id>d8b93f2c-eebd-4158-86a6-e73bb5526c58</id>
       <name>Scouring</name>
-      <karma>5</karma>
+      <karma>8</karma>
       <category>Positive</category>
 	  <canbuywithspellpoints>True</canbuywithspellpoints>
 	  <required>
@@ -2837,11 +2787,11 @@
       <category>Positive</category>
 	  <canbuywithspellpoints>True</canbuywithspellpoints>
 	  <required>
-		  <allof>
+		  <oneof>
 			<quality>Aware</quality>
 			<quality>Explorer</quality>
 			<quality>Seer</quality>
-		  </allof>
+		  </oneof>
 	  </required>
 	  <doublecareer>False</doublecareer>
       <source>SR5</source>

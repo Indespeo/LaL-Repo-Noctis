@@ -1099,11 +1099,25 @@
 	<page>5</page>
 </quality>
 
-	<quality>
+<quality>
 	<id>fecdea00-2627-4dc6-9b72-b0e8b8ee4c6b</id>
 	<name>Crystal Heart</name>
 	<karma>10</karma>
 	<category>Positive</category>
+	<bonus>
+		<conditionmonitor>
+		<physical>-1</physical>
+		<stun>-1</stun>
+		</conditionmonitor>
+		<essencepenaltyt100>-100</essencepenaltyt100>
+		<essencepenaltymagonlyt100>100</essencepenaltymagonlyt100>
+		<fatigueresist>2</fatigueresist>
+		<armor>1</armor>
+		<specificattribute>
+			<name>BOD</name>
+			<val>1</val>
+		</specificattribute>
+	</bonus>
 	<required>
 		<oneof>
 			<attribute>

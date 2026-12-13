@@ -4187,6 +4187,13 @@
 	<name>Essence Loss (Blood Crystal)</name>
 	<karma>-20</karma>
 	<category>Negative</category>
+	  <required>
+	<allof>
+	  <attribute>
+		<name>MAG</name>
+		<total>1</total>
+	  </attribute>
+	</allof>
 	<source>SR5</source>
 	<page>5</page>
 </quality>

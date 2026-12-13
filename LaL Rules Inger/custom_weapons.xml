@@ -166,6 +166,32 @@
 		<range>Light Pistols</range>  
 	</weapon>
 
+<gear>
+	<id>ee286266-669e-4c13-bb57-3543f61ec678</id>
+	<name>Arrow: Shattering Shaft</name>
+	<category>Ammunition</category>
+	<rating>12</rating>
+	<source>SR5</source>
+	<page>5</page>
+	<avail>13</avail>
+	<cost>(Rating * 30)</cost>
+	<costfor>1</costfor>
+	<ammoforweapontype>bow</ammoforweapontype>
+</gear>
+
+<gear>
+	<id>58113868-5bcb-4630-87c8-994ad6cc66f4</id>
+	<name>Bolt: Shattering Shaft</name>
+	<category>Ammunition</category>
+	<rating>0</rating>
+	<source>SR5</source>
+	<page>5</page>
+	<avail>13</avail>
+	<cost>(Rating * 30)</cost>
+	<costfor>1</costfor>
+	<ammoforweapontype>bow</ammoforweapontype>
+</gear>
+	  
 	<weapon>
 		<id>c1a4c325-00e4-47f7-9775-b9ccf8ee060e</id>
 		<name>Grenade: HEAT Grenade</name>
@@ -1589,21 +1615,6 @@
 		<required>
 			<weapondetails>
 				<category>Laser Weapons</category>
-			</weapondetails>
-		</required>  
-		<avail>16F</avail>
-		<cost>3000</cost>
-		<source>SR5</source>
-		<page>5</page>	  
-	</accessory>
-
-	<accessory>
-		<id>848fa65c-ccf8-4fae-bc2f-5300ef1442de</id>
-		<name>Laser UV Module</name>
-		<mount />	
-		<required>
-			<weapondetails>
-				<category>Laser Weapons</category>	
 			</weapondetails>
 		</required>  
 		<avail>16F</avail>

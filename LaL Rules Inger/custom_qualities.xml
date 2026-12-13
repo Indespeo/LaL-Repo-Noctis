@@ -1103,16 +1103,6 @@
 	<name>Crystal Heart</name>
 	<karma>10</karma>
 	<category>Positive</category>
-	<contributetolimit>False</contributetolimit>
-	<doublecareer>False</doublecareer>
-	<bonus>
-		<conditionmonitor>
-		<physical>-1</physical>
-		<stun>-1</stun>
-		</conditionmonitor>
-		<essencepenaltyt100>-100</essencepenaltyt100>
-		<essencepenaltymagonlyt100>100</essencepenaltymagonlyt100>
-	</bonus>
 	<required>
 		<oneof>
 			<attribute>

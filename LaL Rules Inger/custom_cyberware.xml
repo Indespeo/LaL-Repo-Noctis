@@ -113,33 +113,6 @@
 	</cyberware>
 
 		<cyberware>
-		  <id>29679a2b-c231-4d07-a279-e14c1f5f79ba</id>
-		  <name>Offline Marksman Suite</name>
-		  <category>Headware</category>
-		  <inheritattributes />
-		  <ess>0.25</ess>
-		  <capacity>0</capacity>
-		  <avail>12R</avail>
-		  <cost>10000</cost>
-		  <source>SR5</source>
-		  <page>5</page>
-		  <required>
-			<allof>
-			  <cyberware>Cybereyes Basic System</cyberware>
-			  <cyberware>Cyberears</cyberware>
-			  <cyberware>Internal Router</cyberware>
-			  <cyberware>Math SPU</cyberware>
-			  <cyberware>Orientation System</cyberware>
-			  <cyberware>Smartlink</cyberware>
-			</allof>
-			<oneof>
-			  <cyberware>Datajack</cyberware>
-			  <cyberware>Datajack Plus</cyberware>
-			</oneof>
-		  </required>
-		</cyberware>
-
-		<cyberware>
 		  <id>7e731946-cc35-49e8-8a66-851cf4e3e8f4</id>
 		  <name>Ballistic Shield</name>
 		  <limit>{arm}</limit>

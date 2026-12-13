@@ -4430,8 +4430,8 @@
 <quality>
 	<id>84646ee0-bd10-4114-b3e2-037d70cac02f</id>
 	<name>Born This Way</name>
-	<karma>5</karma>
-	<category>Negative</category>
+	<karma>-5</karma>
+	<category>Positive</category>
 	<limit>False</limit>
 	<required>
 		<oneof>

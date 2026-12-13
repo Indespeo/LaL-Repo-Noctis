@@ -1106,11 +1106,6 @@
 <contributetolimit>False</contributetolimit>
 <doublecareer>False</doublecareer>
 <bonus>
-<specificattribute>
-<name>BOD</name>
-<max>1</max>
-<min>1</min>
-</specificattribute>
 <conditionmonitor>
 <physical>-1</physical>
 <stun>-1</stun>

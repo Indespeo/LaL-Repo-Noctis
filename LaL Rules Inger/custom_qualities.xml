@@ -4186,7 +4186,7 @@
 	<required>
 		<allof>
 			<skill>
-				<name>spellcasting</name>
+				<name>Spellcasting</name>
 				<val>4</val>
 			</skill>
 		</allof>

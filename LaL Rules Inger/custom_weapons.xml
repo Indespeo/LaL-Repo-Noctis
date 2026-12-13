@@ -533,7 +533,7 @@
 		<conceal>+6</conceal>
 		<accuracy>7</accuracy>
 		<damage>6P</damage>
-		<ap>-6</ap>
+		<ap>-1</ap>
 		<mode>SA</mode>
 		<rc>5</rc>
 		<ammo>10(c)</ammo>
@@ -541,6 +541,11 @@
 		<cost>8500</cost>
 		<source>SR5</source>
 		<page>5</page>
+		<accessories>
+			<accessory>
+				<name>Smartgun System, Internal</name>
+			</accessory>
+		</accessories>
 		<spec>Semi-Automatics</spec>
 		<useskill>Pistols</useskill>,  	  
 		<range>Light Pistols</range>  

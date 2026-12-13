@@ -166,7 +166,7 @@
       <id>033daf81-943c-465f-b9b9-0d8748d750c1</id>
       <name>Sunlit Strike</name>
       <points>0.75</points>
-      <levels>True</levels>
+      <levels>False</levels>
       <limit>1</limit>
       <source>SR5</source>
       <page>5</page>

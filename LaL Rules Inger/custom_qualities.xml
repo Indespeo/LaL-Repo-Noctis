@@ -20,6 +20,48 @@
 	<page>5</page>
 </quality>
 
+	<quality>
+      <id>c5921dbd-145d-4f49-967b-ef5d8bd0edf4</id>
+      <name>Stiff Body</name>
+      <karma>-6</karma>
+      <category>Negative</category>
+	  <metagenic>True</metagenic>
+	  <costdiscount>
+        <required>
+          <oneof>
+			  <metatype>Dwarf</metatype>
+			  <metatype>Troll</metatype>
+          </oneof>
+        </required>
+        <value>4</value>
+      </costdiscount>
+	  <bonus>
+        <movementreplace>
+          <category>Ground</category>
+          <speed>walk</speed>
+          <val>1</val>
+        </movementreplace>
+        <movementreplace>
+          <category>Ground</category>
+          <speed>run</speed>
+          <val>3</val>
+        </movementreplace>
+        <specificskill>
+          <name>Running</name>
+          <bonus>-2</bonus>
+        </specificskill>
+      </bonus>
+      <required>
+        <oneof>
+          <quality>Changeling (Class I SURGE)</quality>
+          <quality>Changeling (Class II SURGE)</quality>
+          <quality>Changeling (Class III SURGE)</quality>
+        </oneof>
+      </required>
+      <source>SR5</source>
+      <page>5</page>
+    </quality>
+
 <quality>
 	<id>7635c01f-f2d7-4f64-b5b8-f14631dda6ad</id>
 	<name>Tentacles (Prehensile Tentacle)</name>

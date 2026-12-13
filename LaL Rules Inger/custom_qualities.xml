@@ -1086,23 +1086,6 @@
 	<page>5</page>
 </quality>
 
-<quality>
-	<id>d804dd96-b2ec-45fd-b5aa-0c78d87ace82</id>
-	<name>Atmospheric Tunnelling</name>
-	<karma>15</karma>
-	<category>Positive</category>
-	<required>
-		<allof>
-			<skill>
-				<name>Animal Handling</name>
-				<val>6</val>
-			</skill>
-		</allof>
-	</required>
-	<source>SR5</source>
-	<page>5</page>
-</quality>
-
 <id>096e273a-d2b8-4d66-be0b-d69f87aa243d</id>
 	<name>Crystal Heart</name>
 	<karma>10</karma>

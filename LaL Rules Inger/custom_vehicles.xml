@@ -16,7 +16,7 @@
 		<avail>20F</avail>
 		<body>8</body>
 		<category>Walker</category>
-		<cost>150000</cost>
+		<cost>80000</cost>
 		<handling>8</handling>
 		<pilot>1</pilot>
 		<sensor>5</sensor>
@@ -4766,7 +4766,7 @@
 		<avail>10F</avail>
 		<category>Protection</category>
 		<cost>Rating * 2500</cost>
-		<rating>body</rating>
+		<rating>6</rating>
 		<slots>2</slots>
     </mod>
 

@@ -4180,6 +4180,7 @@
 		<name>MAG</name>
 		<total>1</total>
 	  </attribute>
+	</required>
 	</allof>
 	<source>SR5</source>
 	<page>5</page>
